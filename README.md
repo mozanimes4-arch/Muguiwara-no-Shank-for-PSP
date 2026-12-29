@@ -71,7 +71,19 @@ your Steam copy --> extract --> convert for the PSP --> translate the logic to C
 | `codigo/portateis/psp/motor` | PSP-specific code |
 
 ## Tested
+<p align="center">
+  <img src="01_4a_adega.jpg" width="24%">
+  <img src="02_1c_frigorifico.jpg" width="24%">
+  <img src="03_1a_faroeste.jpg" width="24%">
+  <img src="04_2b_bordel.jpg" width="24%">
+</p>
 
+<p align="center">
+  <img src="05_2c_zona_vermelha.jpg" width="24%">
+  <img src="06_1b_trem.jpg" width="24%">
+  <img src="foto_real_1.jpg" width="24%">
+  <img src="foto_real_2.jpg" width="24%">
+</p>
 - Played on a real PSP Go. The last speed log received from it, one version earlier, showed about 55 frames per second in the first level.
 - 111 checkpoints across the campaign give the same result in the PSP and 3DS versions.
 - The whole build was run from scratch from an original copy on one Windows PC. Not tested: automatic Steam detection on other PCs, Linux and macOS.
