@@ -56,7 +56,7 @@ def acha_nav():
     else: L += [shutil.which(n) for n in ('google-chrome', 'chromium', 'chromium-browser', 'microsoft-edge')] + ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
     return next((p for p in L if p and os.path.exists(p)), None)
 def no_wsl(p): p = os.path.abspath(p); return '/mnt/' + p[0].lower() + p[2:].replace('\\', '/')
-def compilador(): return ['wsl.exe', '-d', DISTRO, '-u', 'root', '--', 'sh'] if WIN else ['sh']
+def compilador(): return ['wsl.exe', '-d', DISTRO, '-u', 'root', '-e', 'sh'] if WIN else ['sh']
 def ferramentas():
     falta = []
     for m, n in (('numpy', 'numpy'), ('PIL', 'pillow')):

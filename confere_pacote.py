@@ -2,7 +2,7 @@
 """Confere que nenhum arquivo do jogo entrou no pacote, antes de o publicar: python confere_pacote.py [--jogo "pasta do Shank"]
 Com --jogo compara tambem o conteudo com cada arquivo do original."""
 import hashlib, os, re, sys
-A = os.path.dirname(os.path.abspath(__file__)); FORA = {'trabalho', 'PARA_A_PSP', 'baixados', '.git', '__pycache__'}; TEXTO = ('.py', '.js', '.c', '.h', '.ps1', '.sh', '.md', '.txt', '.json', '.html', '.gitignore'); mau = []; S = {}; tam = 0
+A = os.path.dirname(os.path.abspath(__file__)); FORA = {'trabalho', 'PARA_A_PSP', 'baixados', '.git', '__pycache__'}; TEXTO = ('.py', '.js', '.c', '.h', '.ps1', '.sh', '.md', '.txt', '.json', '.html', '.gitignore', '.gitattributes'); mau = []; S = {}; tam = 0
 for r, ds, fs in os.walk(A):
     if r == A: ds[:] = [d for d in ds if d not in FORA]
     ds[:] = [d for d in ds if d != '__pycache__']

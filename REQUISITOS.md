@@ -32,7 +32,7 @@ Os 8 GB são uma sugestão com base nessa medição; não foi testado num PC com
 | Ferramenta | Mínimo | Versão testada | Instalada por |
 |---|---|---|---|
 | [Python](https://www.python.org/) | 3.9 | 3.12.10 | winget `Python.Python.3.12` |
-| [numpy](https://numpy.org/) | 1.26 | 2.5.5 | pip |
+| [numpy](https://numpy.org/) | 1.26 | 2.5.5, 2.6.0 | pip |
 | [Pillow](https://python-pillow.org/) | 10.1 | 13.0.0 | pip |
 | [Node.js](https://nodejs.org/) | — | 26.13.0 (LTS) | winget `OpenJS.NodeJS.LTS` |
 | [FFmpeg (ffmpeg + ffprobe)](https://ffmpeg.org/) | — | 9.1 | winget `Gyan.FFmpeg` |
@@ -96,5 +96,6 @@ wsl.exe -d shank-psp -u root -- /usr/local/pspdev/bin/psp-gcc --version
 ## 7. O que não foi testado
 
 - Outros PCs além do de cima, Windows 10, Linux e macOS
-- Instalar todas as ferramentas do zero, num PC limpo, com o `1_preparar.ps1`
+- Instalar o Node.js e ligar o WSL com o `1_preparar.ps1`; ambos já estavam no PC de teste. O Python, o numpy, o FFmpeg, o Linux privado e o pspdev foram removidos e instalados de novo pelo script em 2026-12-29 (5 min 25 s), e a montagem completa terminou depois em 16 minutos
+- WSL 2, que o script só tenta se o WSL 1 não estiver disponível
 - Versões diferentes das listadas
