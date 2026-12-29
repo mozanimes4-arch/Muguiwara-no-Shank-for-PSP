@@ -19,6 +19,8 @@ Adaptation by **Nameless99_Afro, Malolo**.
 - A homebrew-enabled **PSP 2000, 3000 or Go** with 550 MB free (the PSP 1000 does not have enough memory)
 - Windows 10 or 11 with 5 GB free
 
+Exact versions of every tool and development kit, disk space and memory: **[REQUIREMENTS.md](REQUIREMENTS.md)**.
+
 ## Build it (Windows)
 
 Download this repository (*Code > Download ZIP*), extract it, and open PowerShell in that folder.

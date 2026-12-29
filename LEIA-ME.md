@@ -13,6 +13,8 @@ Adaptação: **Nameless99_Afro, Malolo**.
 - **PSP 2000, 3000 ou Go** desbloqueada (a PSP 1000 não tem memória que chegue), com 550 MB livres
 - Windows 10 ou 11, com 5 GB livres
 
+Versões exatas de cada ferramenta e kit de desenvolvimento, espaço e memória: **[REQUISITOS.md](REQUISITOS.md)**.
+
 ## Montar (Windows)
 
 Abra o PowerShell na pasta do pacote.
