@@ -1,0 +1,5090 @@
+{
+"data/campaigns.lua": [
+11949,
+"1145fd516b9eee572023ac5d88f66535fb769001"
+],
+"data/commonpresentation.lua": [
+69393,
+"21aadd0b30e17b8bf714c049380798b8365df03c"
+],
+"data/data.zip": [
+20537261,
+""
+],
+"data/ui/gamescreen.gfx": [
+108326,
+"cfb9f48781aa41a0007c1341e2715569ae7f6cf9"
+],
+"data/ui/levelselectscreen.gfx": [
+65953,
+"195aae4bd25765f404edf31bdcdd135aeaa80ca0"
+],
+"data/bootstrap/movies/introtomain.usm": [
+13149440,
+""
+],
+"data-pc/bootstrap/sound/shank.fev": [
+237173,
+"b0d60707cb559d85bca5b1788afad810387d1a35"
+],
+"data-pc/bootstrap/sound/effects.fsb": [
+12344704,
+""
+],
+"data-pc/bootstrap/sound/streaming_bank.fsb": [
+62207968,
+""
+],
+"data-pc/levels/campaign_1a_wrestlingring/campaign_1a_wrestlingring.lua": [
+212863,
+"150d4f6f4f7043767a29a6a7a2a4d700f02146b4"
+],
+"data-pc/levels/campaign_1a_wrestlingring/campaign_1a_wrestlingring.slev": [
+36495,
+"5330231d5ba1325916b30209b9bdb773f4a934a4"
+],
+"data-pc/levels/campaign_1a_wrestlingring/campaign_1a_wrestlingring.vlev": [
+78624,
+"419d76c01d63603abe2b768240022064514448b9"
+],
+"data-pc/levels/campaign_1a_wrestlingring/tiles.zip": [
+7773999,
+""
+],
+"data-pc/levels/campaign_1b_pretrain/campaign_1b_pretrain.lua": [
+209404,
+"e1feebc0a58788ba0b825631237b14aaf3678a43"
+],
+"data-pc/levels/campaign_1b_pretrain/campaign_1b_pretrain.slev": [
+10362,
+"d620bc836fb749bba0d44363d1d713b134d75132"
+],
+"data-pc/levels/campaign_1b_pretrain/campaign_1b_pretrain.vlev": [
+78691,
+"c5794684d2740aec81a941a37b43114021bf1cd6"
+],
+"data-pc/levels/campaign_1b_pretrain/tiles.zip": [
+9603110,
+""
+],
+"data-pc/levels/campaign_1b_train/campaign_1b_train.lua": [
+223412,
+"4a5b4f0da795d1a95a9f9750144b0c1abf4e01d6"
+],
+"data-pc/levels/campaign_1b_train/campaign_1b_train.slev": [
+37416,
+"fe986cdf3614c1f7e6fe2164c151441921c91ea3"
+],
+"data-pc/levels/campaign_1b_train/campaign_1b_train.vlev": [
+40468,
+"9e3cfff6027c832f2e41e7c0dcf8ca68eb85c095"
+],
+"data-pc/levels/campaign_1b_train/tiles.zip": [
+4123823,
+""
+],
+"data-pc/levels/campaign_1c_meatpacking/campaign_1c_meatpacking.lua": [
+212519,
+"9fe283e9fc54d1d2325d60242bd8c2bfe630b7c4"
+],
+"data-pc/levels/campaign_1c_meatpacking/campaign_1c_meatpacking.slev": [
+135638,
+"e9501f9a1783398a73ed3e5844008f66416e4de6"
+],
+"data-pc/levels/campaign_1c_meatpacking/campaign_1c_meatpacking.vlev": [
+173994,
+"e2e501efef8d78a674f622d3b19907bd60f58548"
+],
+"data-pc/levels/campaign_1c_meatpacking/tiles.zip": [
+28603670,
+""
+],
+"data-pc/levels/campaign_2a_brothel/campaign_2a_brothel.lua": [
+32041,
+"bd6028470139a9ece64da554a13a81266822acac"
+],
+"data-pc/levels/campaign_2a_brothel/campaign_2a_brothel.slev": [
+2273,
+"70268ac3895773fade8280b67cb84e64eae31bda"
+],
+"data-pc/levels/campaign_2a_brothel/campaign_2a_brothel.vlev": [
+32432,
+"a1da52118b7e02734347eab9ee2761cc7fb9a1e5"
+],
+"data-pc/levels/campaign_2a_brothel/tiles.zip": [
+3603092,
+""
+],
+"data-pc/levels/campaign_2b_lovehotel/campaign_2b_lovehotel.lua": [
+256277,
+"52fd180067878b3b56846b6c1fdd0705a060eecb"
+],
+"data-pc/levels/campaign_2b_lovehotel/campaign_2b_lovehotel.slev": [
+136088,
+"142ad8220beea81deb0aac35630ad0b306921442"
+],
+"data-pc/levels/campaign_2b_lovehotel/campaign_2b_lovehotel.vlev": [
+208221,
+"a598bb7cfcd19b212aee6d77a3c3a4becd1c1c00"
+],
+"data-pc/levels/campaign_2b_lovehotel/tiles.zip": [
+21014788,
+""
+],
+"data-pc/levels/campaign_2c_redlight/campaign_2c_redlight.lua": [
+291091,
+"7e036b69958d033683df2cca761b21559e2d7c6d"
+],
+"data-pc/levels/campaign_2c_redlight/campaign_2c_redlight.slev": [
+20086,
+"2b742dc7a0a315e67fdd00bf2d9142f2cb962e69"
+],
+"data-pc/levels/campaign_2c_redlight/campaign_2c_redlight.vlev": [
+185588,
+"e867d5da48d9df1560386c49f6d45227995fd07b"
+],
+"data-pc/levels/campaign_2c_redlight/tiles.zip": [
+21198427,
+""
+],
+"data-pc/levels/campaign_3c_church/campaign_3c_church.lua": [
+285753,
+"0eea58eed06cbcd0988c4fb8437792f74b61056d"
+],
+"data-pc/levels/campaign_3c_church/campaign_3c_church.slev": [
+326227,
+"21f9c7651aa21613859da3ce941cc2a465544b2a"
+],
+"data-pc/levels/campaign_3c_church/campaign_3c_church.vlev": [
+159710,
+"f01ed147b6613cb443747e78732e4a87a24f23e1"
+],
+"data-pc/levels/campaign_3c_church/tiles.zip": [
+20243615,
+""
+],
+"data-pc/levels/campaign_4a_winecellar/campaign_4a_winecellar.lua": [
+357322,
+"988fbdb236f380c8383b6158db8d023418217096"
+],
+"data-pc/levels/campaign_4a_winecellar/campaign_4a_winecellar.slev": [
+155375,
+"6c46e7c13bea266ccc862de630c87b8f2d1f30cb"
+],
+"data-pc/levels/campaign_4a_winecellar/campaign_4a_winecellar.vlev": [
+353564,
+"97942aa745de28cdfc84cbc84b724abe8ac1a65d"
+],
+"data-pc/levels/campaign_4a_winecellar/tiles.zip": [
+19491635,
+""
+],
+"data-pc/levels/campaign_4c_thevilla/campaign_4c_thevilla.lua": [
+246731,
+"eb0dc0c7fb68686817e51b6a2cac5583999835ad"
+],
+"data-pc/levels/campaign_4c_thevilla/campaign_4c_thevilla.slev": [
+5954,
+"665baccffd8d409cc9b0d45a7b3e1f5ca746ca25"
+],
+"data-pc/levels/campaign_4c_thevilla/campaign_4c_thevilla.vlev": [
+159413,
+"07e90168deb5ac01c09a5426da68a511305bc681"
+],
+"data-pc/levels/campaign_4c_thevilla/tiles.zip": [
+23670936,
+""
+],
+"data-pc/levels/coop3_5c_church/coop3_5c_church.lua": [
+322953,
+"e1da53e81fce61a75548d777fbcfaf108f206082"
+],
+"data-pc/levels/coop3_5c_church/coop3_5c_church.slev": [
+38405,
+"34f384c7dfea4a0624ad117c7b3cae14cfb623a3"
+],
+"data-pc/levels/coop3_5c_church/coop3_5c_church.vlev": [
+112007,
+"ba278c6fc3d15619c7076c41bb24170a297e5f34"
+],
+"data-pc/levels/coop_1_bikersinabrothel/coop_1_bikersinabrothel.lua": [
+177232,
+"75eec6ba9ef3b84ad668b9d7d16e8623924be86f"
+],
+"data-pc/levels/coop_1_bikersinabrothel/coop_1_bikersinabrothel.slev": [
+24758,
+"51398ab54c8eeb884119a76dbdba82ef7ae26424"
+],
+"data-pc/levels/coop_1_bikersinabrothel/coop_1_bikersinabrothel.vlev": [
+92842,
+"6e1cd37f84e30ce912824031e2f9982ad7fb1c44"
+],
+"data-pc/levels/coop_1_getthosebikerboys/coop_1_getthosebikerboys.lua": [
+303275,
+"204500ec23ffe8a39d2c6ae7d146c4efbc687f0c"
+],
+"data-pc/levels/coop_1_getthosebikerboys/coop_1_getthosebikerboys.slev": [
+68717,
+"006d464f54acaf0cee0447dbdc261c4674672a57"
+],
+"data-pc/levels/coop_1_getthosebikerboys/coop_1_getthosebikerboys.vlev": [
+173273,
+"707257a11726fb2156cd73f0b22a9ee8f31a8a57"
+],
+"data-pc/levels/coop_5b_retrobutcher/coop_5b_retrobutcher.lua": [
+299866,
+"620ed0e7ada9f0cf9275ecb7b4f9769931749e2e"
+],
+"data-pc/levels/coop_5b_retrobutcher/coop_5b_retrobutcher.slev": [
+8504,
+"aa207f3f3f546e3708311a8423a2a8e62b601c10"
+],
+"data-pc/levels/coop_5b_retrobutcher/coop_5b_retrobutcher.vlev": [
+117187,
+"afaddfa324ebcac5c698292178b459fe6eabbb06"
+],
+"data-pc/levels/coop_5d_themark/coop_5d_themark.lua": [
+371955,
+"b2b6fee5cb78a8cf7590a3b11ba86937c68ee93e"
+],
+"data-pc/levels/coop_5d_themark/coop_5d_themark.slev": [
+18264,
+"862c51649b2bc1ed9d106d6a53f686f7edf8458e"
+],
+"data-pc/levels/coop_5d_themark/coop_5d_themark.vlev": [
+112217,
+"aae188ae9ed1540b02e75005cef1c154003f8699"
+],
+"data/animations/ak_47_commando.canim": [
+404,
+"2beaa57584a5396c39eaf29379c69f51e0eebb42"
+],
+"data/animations/barrel_break.canim": [
+23782,
+"7049c5bd67d00ee68a82dbf29807c7efe90f3371"
+],
+"data/animations/barrelflaming.canim": [
+50826,
+"c270cdfd44055a78c3b1bd51c2a50ecc46a0bda1"
+],
+"data/animations/barrier.canim": [
+8823,
+"d1634b5cbded02f559d702db7ada4aa6d80f0f76"
+],
+"data/animations/barrier_break.canim": [
+5397,
+"87d4d0edd29bd4970833d1cc93b5b51b09371f5a"
+],
+"data/animations/bat_explode.canim": [
+58009,
+"73c0b22486a72e6c9b24262d2060ba96c4bcd61f"
+],
+"data/animations/bat_explode_source.canim": [
+7836,
+"1efcebc49e22257785824bc7d8a5c199a0a11faf"
+],
+"data/animations/beam.canim": [
+434,
+"1577af18e8e912d88e9f07a8749d31d8d3dbf2b9"
+],
+"data/animations/beartrap.canim": [
+1715,
+"532ce324de63a2dd36559919484c0c3719ed4a54"
+],
+"data/animations/benelli.canim": [
+114,
+"edba7962fb101fd7bfab31ad66f2f4464ed63e4c"
+],
+"data/animations/biggoon_source.canim": [
+44226,
+"16425113b78a36a7c6ed4f784c4e416ca3769d67"
+],
+"data/animations/bird.canim": [
+375039,
+"df7650f861d6f4b9ef240870bb4551d8859c7a76"
+],
+"data/animations/blood_hit_source.canim": [
+8227,
+"b77d45c914fcc7ce5d5ba173f4280e705f6b9336"
+],
+"data/animations/bloodhit_grapple.canim": [
+2072,
+"3fefe329d89fe56734de61ca67ab45c80f0d514c"
+],
+"data/animations/bloodhit_grd.canim": [
+4334,
+"7e2e02d7464f0259fb1604f774d8bf8c525fc5e0"
+],
+"data/animations/bloodhit_ground_splatter.canim": [
+1453,
+"adb23ee01c2e89846519fe981085cdfbc4f9664f"
+],
+"data/animations/bloodhit_gun_gush.canim": [
+2796,
+"73b52ebb8b3dec13e89431a0d63fe025399ad1cc"
+],
+"data/animations/bloodhit_gun_shot.canim": [
+1834,
+"0fe5c96933d7ade9aba4f7ac88c3dea5771074e3"
+],
+"data/animations/bloodhit_knife_slash.canim": [
+3023,
+"07eed0ed63e052700623522902f0cc41fe8447a2"
+],
+"data/animations/bloodhit_knife_slash2.canim": [
+2042,
+"43dd0d36816bf1d05cac6edfe619da0adc070c8f"
+],
+"data/animations/bloodhit_knife_splat.canim": [
+4671,
+"5531aba2935b9563d5fe6988f59642af7f04ee1b"
+],
+"data/animations/bloodhit_knife_splat_tor.canim": [
+5957,
+"9b131e0080cf71a356d4f8fefe938ff1fa931443"
+],
+"data/animations/bloodhit_rocket_explode.canim": [
+32437,
+"ee2012515d57eaa138835e330c7093680750ac1f"
+],
+"data/animations/bloodhit_saw_gush.canim": [
+11270,
+"e1df88b54f7844db88dc22a21a0ac1d39ab6f9d8"
+],
+"data/animations/bloodhit_saw_gush_tor.canim": [
+11380,
+"370b7d8a97f0dab9da3f0f315265b04b6897ddbc"
+],
+"data/animations/bloodhit_saw_slash.canim": [
+4744,
+"9d206e049355e42601eb8bf3fc4af660a52e2f2b"
+],
+"data/animations/bloodsplatter1.canim": [
+872,
+"e3e64c0c1e132ca299e0728a57e1419b4afdc8fb"
+],
+"data/animations/bloodsplatter10.canim": [
+549,
+"b56ebf4e658c4f7d953836444950732fa7f2c99f"
+],
+"data/animations/bloodsplatter2.canim": [
+40,
+"3a051e66dcacdb60e383456472f2d260bb68154a"
+],
+"data/animations/bloodsplatter5.canim": [
+632,
+"7f3cccf3242e47a3335b5f874626234fc6a28761"
+],
+"data/animations/bloodspray1.canim": [
+563,
+"00fc09d01644579e5dbe7be474435c5c83f605b4"
+],
+"data/animations/bloodspray2.canim": [
+40,
+"2a55a691f8a5659e99036530fea8ffeec55afb02"
+],
+"data/animations/bloodspray3.canim": [
+40,
+"2ae1762ffb04f20b9b29d5a3e24db7b349e0631e"
+],
+"data/animations/bloodspray4.canim": [
+40,
+"928dd2a7a8283078333c71454d003eea4df2bf02"
+],
+"data/animations/bloodspray5.canim": [
+40,
+"63c15be89d6500b2f71243df1de10f5bb5a08811"
+],
+"data/animations/bloodswipe1.canim": [
+40,
+"09c1ee1af97632617671f1f4af5cda54d01763cf"
+],
+"data/animations/boatsmuggler1_source.canim": [
+45037,
+"9ca7b40019e76cebc2ac7d571d47ee3af59c1c39"
+],
+"data/animations/boatsmuggler2_source.canim": [
+45187,
+"1ebdb5aaadd6cd1fbfae5e99439e9a12a0fe35d8"
+],
+"data/animations/boatsmuggler3_source.canim": [
+44463,
+"9919c48111fe220c49fa6dc08098a1573527d3d1"
+],
+"data/animations/boatsmuggler4.canim": [
+41745,
+"45ee42f047c88d717b820bbd98c88c5a6d79cf3e"
+],
+"data/animations/bodyguard_basic.canim": [
+1109540,
+"e4b0250cc3be45fe97d37479163425f438446fb7"
+],
+"data/animations/bodyguard_source.canim": [
+43189,
+"14f026bcda8230c96712cdab1f24b9bed2b59a30"
+],
+"data/animations/bombtest.canim": [
+817,
+"669a89f411b2ce191cae4b6413d6cb71a16fa34d"
+],
+"data/animations/bottlebreak.canim": [
+5294,
+"e1f1be8751cdcd635591a119768b0b6509fb80e0"
+],
+"data/animations/brushaxe.canim": [
+116,
+"7726d7911da654089eb947032fb0c1286a20964b"
+],
+"data/animations/bullet.canim": [
+230,
+"7472b16ce6eeecca101d050e7072d6b59c62b5da"
+],
+"data/animations/butcher_basic.canim": [
+1046748,
+"2b54201003ee1502ea3d9ff8d39f3f168e2a4639"
+],
+"data/animations/butcher_source.canim": [
+39522,
+"d3951271e2cdc5436a269a7772aa5dc01e9079b5"
+],
+"data/animations/button_arrow.canim": [
+220,
+"e88a6b3297ed7b35850e6ff963e781c6960d27e1"
+],
+"data/animations/button_l1.canim": [
+116,
+"a056069836ac90fb41dcc96bdd08e60e07a12c15"
+],
+"data/animations/button_lt.canim": [
+1037,
+"012b313b0fe086423e335fd1cdcb1b4eb88986da"
+],
+"data/animations/button_r1.canim": [
+116,
+"3a6d5e27b560c3c7a4c99d19a915a1c169abfec4"
+],
+"data/animations/button_rt.canim": [
+1037,
+"4c845e7a1d0156dc515ea0f10ea32002d3f67ba5"
+],
+"data/animations/button_source.canim": [
+1572,
+"0343871a7d6f04b8220ad4580e5b08c20a2cebe9"
+],
+"data/animations/buttons-arrows.canim": [
+5039,
+"72df35c993407c64abe019de28dc03554e7e7ea5"
+],
+"data/animations/candles_church.canim": [
+36250,
+"915a3c651736187c836d919a25b64cc25cc299cc"
+],
+"data/animations/candles_redlight.canim": [
+36514,
+"6bdedbdcdd87f0a49d330012e67b11e09a4897e1"
+],
+"data/animations/carbine.canim": [
+334,
+"c730e1223ea29ad83051bc32cbe745b7f8d9be52"
+],
+"data/animations/cassandra_basic.canim": [
+992835,
+"880e241e74a3556c78749f94a8d7237b6845e8fb"
+],
+"data/animations/cassandra_source.canim": [
+34010,
+"dcb68bd73b7791b708445c3958f5ac67822189ad"
+],
+"data/animations/ceiling_breaking.canim": [
+18911,
+"d1d6bc80c61ba0a2bd0c8c1a91d6b2afafaa324d"
+],
+"data/animations/cesar_basic.canim": [
+1432653,
+"b5c77dc119e5d1f1d39b32572eddc00ea6059a2a"
+],
+"data/animations/cesar_source.canim": [
+43757,
+"87fa4694728ee5d1c4581d59facdcc15eeaf264e"
+],
+"data/animations/chimney_smoke.canim": [
+9805,
+"b64fe59a19bcdf1406fbdb763974942cab3bce41"
+],
+"data/animations/church_box_breaking.canim": [
+91573,
+"b7cb5b72781150805d878f1559b74dbd3c75afea"
+],
+"data/animations/church_fire.canim": [
+7011,
+"1dd83627f2ba3f311e3a856559f1dac0785b3162"
+],
+"data/animations/church_tower_collapse.canim": [
+80669,
+"487fb3f5b73fa0a6e80ab283bc955e84e82a0d0c"
+],
+"data/animations/civilian_crowd_fg.canim": [
+99264,
+"1e77bb686c10d85ae6d9db29b25b839e72c23ad2"
+],
+"data/animations/cleaver.canim": [
+114,
+"76e9ee3453cdf09fd393e7753bb89bad7f4eec92"
+],
+"data/animations/colt.canim": [
+208,
+"880767daf480d2521f69c757318aee6f06acd7d9"
+],
+"data/animations/corpsetrap.canim": [
+14590,
+"a041cb434edd5362cea29cc272c06d90f4ef4c39"
+],
+"data/animations/crate.canim": [
+103155,
+"666c787b05804a6c205f583d0299f7084f4d9d54"
+],
+"data/animations/deagle.canim": [
+220,
+"17cfc8186396e2665b3f81fa857ca391eaaf7910"
+],
+"data/animations/debris2.canim": [
+1372,
+"1be4f370abeba0c03cf5c919369ad42ff993d7ad"
+],
+"data/animations/debrisfalling.canim": [
+75095,
+"838dbc36bec72b139279eee7fca75f956cf7d9d1"
+],
+"data/animations/diablo_crate.canim": [
+101885,
+"60d01da0b52525f28e6b4137cd66839429f66a36"
+],
+"data/animations/diablo_crate2.canim": [
+103653,
+"97c62764576d335fa9ac84aaf6f964a1e9c5a247"
+],
+"data/animations/dog_black.canim": [
+18997,
+"d6a91d9e64d11141c261a1b6017d0cdc823bfef7"
+],
+"data/animations/dog_brown.canim": [
+18997,
+"ad12022565ab9096c7ab9995ce8be8832d9701d7"
+],
+"data/animations/dog_generic_attacks.canim": [
+665714,
+"2c736238dab3f8cf694967ef41e41836ab12a146"
+],
+"data/animations/dog_generic_grappled.canim": [
+71588,
+"675258e3ef46d31556db661b7a5072c33d4a8270"
+],
+"data/animations/dog_gray.canim": [
+18759,
+"ef033ae967bfdf794ef6c89782396e41a145fcd1"
+],
+"data/animations/dog_lightbrown.canim": [
+20187,
+"36cae2ac3d0990017d1117a3249f0087beda9083"
+],
+"data/animations/dog_template.canim": [
+20541,
+"9d2742547a183df872c80148aecfe11f77230f60"
+],
+"data/animations/dome_breaking.canim": [
+12114,
+"69b1cbafe12abe95472616cdbd9dd9c1a4177171"
+],
+"data/animations/door_bar.canim": [
+2106,
+"76f3462cfb4b9084e02ed36feceaf2bb214231f5"
+],
+"data/animations/doorbreakopen.canim": [
+13382,
+"310d9f3dabd0c11bdc7aad473a9542237325fa70"
+],
+"data/animations/dot.canim": [
+100,
+"d4c9364093aebe9fe1689aeb40ce2f1720851275"
+],
+"data/animations/double_jump.canim": [
+665,
+"d1fb166e09b29b08e43b7685625f7c5ba6f2cf47"
+],
+"data/animations/dove_explode.canim": [
+373453,
+"1b5abee7e7e103ae869442168296686850895701"
+],
+"data/animations/dove_explode_source.canim": [
+7744,
+"dbc9a70a04b7483808c166eb06468668ebe25320"
+],
+"data/animations/drapes.canim": [
+2808,
+"db50ce97a64161719686403fb24ab2e842ae38dd"
+],
+"data/animations/dust.canim": [
+1113,
+"9ad5d3700b4adce60c5bbcdd594360cacd24c9e2"
+],
+"data/animations/dustbillow1.canim": [
+1519,
+"ff4ce31de348a760a372fa9543293f88e3d61aa8"
+],
+"data/animations/dustbillow2.canim": [
+760,
+"97d16d148dbca2cd9bd3100d1d36a2676678238b"
+],
+"data/animations/dustcolumn.canim": [
+1298,
+"efdd203f49bb2c5b9cd9dfc6072d6c20352aec2c"
+],
+"data/animations/dustparticle1.canim": [
+1750,
+"47de6246c86c4ce925a43b3a106d2a177d8a1a87"
+],
+"data/animations/dustparticle2.canim": [
+1750,
+"fd435333c3ad2f883fe3112ed0a5ef261822ac2f"
+],
+"data/animations/dustparticle3.canim": [
+1482,
+"1491b2b37fcd5cf0a8ba991b4be3b25d7ae81f73"
+],
+"data/animations/dynamite.canim": [
+465,
+"93afa77068217c0ae2a618afc194310f69a04d45"
+],
+"data/animations/dynamiterock.canim": [
+503,
+"0d038c90aba6ef330df958f6886abcd27a1964b3"
+],
+"data/animations/electricity.canim": [
+2782,
+"6fbbe220cbcb22a200a54f865e0b38d68379ee7c"
+],
+"data/animations/emark.canim": [
+110,
+"e91179f9849992951d6ac2b1e10f72d6b1ddb724"
+],
+"data/animations/explosaion_bigfire.canim": [
+11387,
+"fbbe68f38c30a67cdee54f1268f4df986cbbfc92"
+],
+"data/animations/explosion_bigfire.canim": [
+19714,
+"0b57954ce8c1b42a45c23c4fd661c269589fcd2f"
+],
+"data/animations/explosion_bigfire_horizontal.canim": [
+6585,
+"fb8f656848713d3e178b4b87b1e3abbbf656b07f"
+],
+"data/animations/explosions_source.canim": [
+8685,
+"c1c8bd60a6366afd179fc7720e79e45aa5fcc740"
+],
+"data/animations/explosive.canim": [
+664,
+"b8b85b15d177f27ad48ac3728e989f88d338931d"
+],
+"data/animations/explosive_barrel.canim": [
+199,
+"f94de31f864d2a5059fc02a07db4736b04459347"
+],
+"data/animations/fake_butcher_panther_source.canim": [
+57970,
+"adfb53ae5a9db189a12bf05cfe5a3f451627996e"
+],
+"data/animations/fakebutcher_basic.canim": [
+966149,
+"445ed43de53c61fae1283fff9c57e0affcaab6c7"
+],
+"data/animations/fakebutcher_source.canim": [
+42258,
+"8a05c3caecbb20601e3fbaa89be3d2380c49229e"
+],
+"data/animations/falcone_basic.canim": [
+258316,
+"c7c5c642a87397dbf0fe30b852192e27dca3e59e"
+],
+"data/animations/falcone_source.canim": [
+162173,
+"d5d44dab01b14eb3abcb17a744f274d7f65c3891"
+],
+"data/animations/fall_hazard.canim": [
+494,
+"114c3638033b9be4d315ee964a03c7431b696a4f"
+],
+"data/animations/fatbiker_basic.canim": [
+919096,
+"029b5f7ebf3275f9651fc4f117137648fe901cf4"
+],
+"data/animations/fatbiker_source.canim": [
+37094,
+"dfd492909de4ef4b75787f004c1916c5acea4d2c"
+],
+"data/animations/female_citizen_1.canim": [
+1898637,
+"84f46bf82b96cf1e074f508898353ca3be15e9d2"
+],
+"data/animations/fire.canim": [
+1385,
+"23d3de012f113e5ea57fc58dde605d63800f17e8"
+],
+"data/animations/fire1.canim": [
+3111,
+"d4f00470b67285109634bb44b19dd7b36f32e29f"
+],
+"data/animations/fire2.canim": [
+14454,
+"3854517dd154027b92703cbcd57fdbc396355c97"
+],
+"data/animations/fire2_right.canim": [
+40,
+"ec0ca42dad7ed6193a0114a8333cb56c3c1745e7"
+],
+"data/animations/fire_new.canim": [
+976,
+"2853748b3c0f1502e03268d35b01541e4b8ff75a"
+],
+"data/animations/fire_source.canim": [
+22192,
+"86e15f6a2b3214479f635e162138fbd606928907"
+],
+"data/animations/fire_test6.canim": [
+8502,
+"05e06f02bc3a12c406559b378f982adbc339134f"
+],
+"data/animations/flames.canim": [
+6214,
+"08d2730de3bf00ed10ae946f551ccdbd740314ec"
+],
+"data/animations/flaming_barrel.canim": [
+6800,
+"360d802974c3017ab6d9d75cb81845604dd808b1"
+],
+"data/animations/flaming_barrel_rusted.canim": [
+7239,
+"fe2427dada84d5defd54980b11837b8c12dfd789"
+],
+"data/animations/french_door_breaking.canim": [
+185642,
+"8c23bbd21bde027ce52ad46d57ce55630917a739"
+],
+"data/animations/ft_base.canim": [
+1309,
+"34a1bd071b895d4d65d1c5f3d113f4a18f45fe30"
+],
+"data/animations/ft_base2.canim": [
+11449,
+"ab4f9d1eec3b03f37a745d61b23c2bc412932c71"
+],
+"data/animations/ft_base2_resized.canim": [
+11467,
+"bc125f34ee6ebcc6255b4af348374ed721deb7dd"
+],
+"data/animations/ft_base3.canim": [
+12239,
+"f4d77bd13dae21bd43a9b85efb0199d7f8bc4224"
+],
+"data/animations/ft_flame.canim": [
+3022,
+"b4406b5e84d79377fff3fa3f484e1e69b5e6f936"
+],
+"data/animations/gargoyle.canim": [
+6628,
+"921669283f7567610fa17e02ee2cfd5c9f7004a2"
+],
+"data/animations/gimp_basic.canim": [
+669001,
+"b9b2921c19412d9c87a13ac1d00b53a59181f250"
+],
+"data/animations/gimp_basic_slobber.canim": [
+675766,
+"72c4619795fcea80739857be25b3eec47721298d"
+],
+"data/animations/gimp_cage.canim": [
+27684,
+"9f1979894ca3aa66f9661438cb911444355cd626"
+],
+"data/animations/gimp_source.canim": [
+24591,
+"1867192207b9c38c54117161ca2eb47777c7d5d8"
+],
+"data/animations/gimp_teddybear_3.canim": [
+60441,
+"6af3b7ac0518c97c3dc3866e92b1733198e880ea"
+],
+"data/animations/girl_biker_blondeleather.canim": [
+31089,
+"59946009ce323f2a4513b9ca70fc81162cc708d5"
+],
+"data/animations/girl_bo_attacks.canim": [
+169726,
+"a75228dafe1bcb7448d3056e9d4efd10deb6692c"
+],
+"data/animations/girl_bo_basic.canim": [
+711620,
+"f0caaf1a462345e0471e0881abbcaa9ea707507a"
+],
+"data/animations/girl_bo_grappled.canim": [
+727912,
+"4ed4e5135b073f74c4541ff9c5077e328c85460c"
+],
+"data/animations/girl_bo_grappled_ground.canim": [
+679748,
+"428bb02832e88b92ed01ed390db8eff0b0e91623"
+],
+"data/animations/girl_bo_hits.canim": [
+1243799,
+"fcd3fb055997d5e81ec32f1fe57adfa137797f80"
+],
+"data/animations/girl_bo_source.canim": [
+54780,
+"f092baf79bea1298fa265f4af9ae08a91f1b3c97"
+],
+"data/animations/girl_civilian_blondenew.canim": [
+56217,
+"36f1eff4bbd31519836de5e192d6f9d3f89ac592"
+],
+"data/animations/girl_civilian_dancerblonderedpink.canim": [
+62096,
+"8c657b825dcb344dd4056192178d1fbeb169b5a8"
+],
+"data/animations/girl_civilian_redheadgreentop.canim": [
+59282,
+"d2ffb2f5c680fc59d015050ed92f99eda42f7e37"
+],
+"data/animations/girl_civillian_browntankjeans.canim": [
+58463,
+"dba5a9e12028630d6dc9fa34a32954cc9d45fb66"
+],
+"data/animations/girl_generic_idle.canim": [
+701649,
+"c231a642d4e6a68e2eafe1e4d0baf25eca009df5"
+],
+"data/animations/girl_mob_blondebrownsuit.canim": [
+57138,
+"befe1dc1f7550dd02a8f9f365cfbb5f516eb908f"
+],
+"data/animations/girl_mob_blondegreysuit.canim": [
+55293,
+"0561947543209181ece7a2a14a4fc8c683f3da04"
+],
+"data/animations/girl_template.canim": [
+54706,
+"9eb98f9f378044e8283bad68b0bee7968fef0051"
+],
+"data/animations/girl_thug_brownbikinipurple.canim": [
+54335,
+"c5c1f02b48b6d918dac090d2f3f81b51fe176c97"
+],
+"data/animations/girl_uzi_attacks.canim": [
+150891,
+"f7cbb478c81464bf51f8be8fe03eabd9c2852e98"
+],
+"data/animations/girl_uzi_basic.canim": [
+689256,
+"6345ca27716cfaaa7ce4771fdf2aacbcfe8da698"
+],
+"data/animations/girl_uzi_grappled.canim": [
+725316,
+"728e812fa847668ee80d0325fda3020130e8896d"
+],
+"data/animations/girl_uzi_grappled_ground.canim": [
+612836,
+"60fadfa9c9368c6388a27aa97d0584ccaf086f9f"
+],
+"data/animations/girl_uzi_hits.canim": [
+1236131,
+"01ea0f8f30e988864f6cadc9ad611ec00b96609e"
+],
+"data/animations/girl_viper_hot.canim": [
+51465,
+"1c9ee2b813025290aeaf1123b2340cb5ce9ce72c"
+],
+"data/animations/girl_viper_poison.canim": [
+51497,
+"fc9564770eebf92b25caad4f2f336d3e1505e3f8"
+],
+"data/animations/glock.canim": [
+214,
+"94da0c51e11674b2a9f43eea11f9b05b5b1a82cc"
+],
+"data/animations/goon_weapon_source.canim": [
+837,
+"a1ef477f4501532cfd857ac0f9ed9faace5a4e31"
+],
+"data/animations/grass.canim": [
+62917,
+"8b667d790a90fdd6b5b378703c03791ca7231cd9"
+],
+"data/animations/grass2.canim": [
+419417,
+"667ca99df60eb5ea63cccefead4b1a6702e4368f"
+],
+"data/animations/grass3.canim": [
+241217,
+"dc5bf30ca15fc5254cf542d66bbeb49b75d347b6"
+],
+"data/animations/grenade_blast.canim": [
+44,
+"db93d9f1db6c96c003040603916646fb04f6b6df"
+],
+"data/animations/grenade_pickup.canim": [
+393,
+"2d7bf981c582a6e88b1b5db2d8d5fe7aa6c7837b"
+],
+"data/animations/grenadeexplosion.canim": [
+17373,
+"e52f42f38c41fc2c5900f9984c4c73e00336e86c"
+],
+"data/animations/grenadeexplosion2.canim": [
+15352,
+"44020d09fbfefe7df11d824abbff08eeb5bf2b6e"
+],
+"data/animations/grenadeexplosion3.canim": [
+68992,
+"34f0c1b7d364bca6e022b46510c4ed2b2085fc1c"
+],
+"data/animations/ground_pound.canim": [
+6928,
+"ad05ba01ed4a7b8e9772f2e312995b7c2688754c"
+],
+"data/animations/ground_pound2.canim": [
+5828,
+"1cb759066623147c77feb86cd22d0fe6ceb74acb"
+],
+"data/animations/ground_pound3.canim": [
+35380,
+"4d1f079528fa6b6d25bda3dd5a75d1ea6d8e83ad"
+],
+"data/animations/gunfire3.canim": [
+3074,
+"475693108d18135dd62f932b45cd15675a0df3a7"
+],
+"data/animations/halps.canim": [
+1781,
+"c889244c69ec7c15d9723fe8b38d0b667e426842"
+],
+"data/animations/hazard.canim": [
+343,
+"53043708bd2b5ad11357dfafa698d53a3db0c705"
+],
+"data/animations/healing.canim": [
+128,
+"4ca3af79ba20063cef3ff1ba119766c0cb13c5a2"
+],
+"data/animations/health_pickup.canim": [
+173,
+"bffad9030c470648b762b948746140529e71ccda"
+],
+"data/animations/heli_basic.canim": [
+20560,
+"db9bed81762077c8ad9222ab690f5003590515c2"
+],
+"data/animations/hermoso2_source.canim": [
+23724,
+"49da2917280618806d9ee68eaeff039e5b97a58b"
+],
+"data/animations/hermoso_source.canim": [
+41181,
+"0e3dd066569ccc8e68a59e2835b95caa5fecd30c"
+],
+"data/animations/hermoso_variation_basic.canim": [
+40,
+"debf579796a866cfbd41da37b347225fa5b2796b"
+],
+"data/animations/hitsplash.canim": [
+4505,
+"8362d10a48c9a92261045e3bd799dc17566abe93"
+],
+"data/animations/hitsplash2.canim": [
+4524,
+"52bf18272d2b165fb025395bd53658106c5a3458"
+],
+"data/animations/hosperos_basic.canim": [
+1303067,
+"ffe4b79ea24c0a5934fd5c1404c639357da5972d"
+],
+"data/animations/item_barrel.canim": [
+2260,
+"d43693b4e79ebf2164c464707bb2787f8163ddcc"
+],
+"data/animations/item_flamethrower.canim": [
+677,
+"6e9bc7382a4e7d977a5f08d29df640801249a5be"
+],
+"data/animations/item_flashbang.canim": [
+1320,
+"50a3a30d582994cb2d4539b0b4ee66b2c8c06a00"
+],
+"data/animations/item_grenade.canim": [
+4504,
+"495a03ea787f137f4bb457d323c42378831b031c"
+],
+"data/animations/item_grenade_enemy.canim": [
+1324,
+"c590bc95e211f2b9fe693c783aecd872702e40c1"
+],
+"data/animations/item_grenade_enemy_jeep.canim": [
+1334,
+"b717517e80ab503e47fc2d82de6db09bbde04dde"
+],
+"data/animations/item_grenadelauncher.canim": [
+1015,
+"10a127e0c1bcebc373ffa81935fc964d929b96fc"
+],
+"data/animations/item_machete.canim": [
+657,
+"584acfb5d9b7530ace51cfc4b2bdbbdb2fda8c4a"
+],
+"data/animations/item_minigun.canim": [
+657,
+"5d5ef1db912bf52187828be904a4ba335133c42b"
+],
+"data/animations/item_shotgun.canim": [
+573,
+"f44f6d9c87cf94e47d00638b1223f5256305a777"
+],
+"data/animations/item_sword.canim": [
+2248,
+"07292d2dd2cb23c7d62f6015031e39ae1d7dc319"
+],
+"data/animations/item_uzi.canim": [
+1639,
+"d26405c0a1d13c60f1c9101026af4489a32692fd"
+],
+"data/animations/itemsteamventleft.canim": [
+379,
+"e3991b3ea6455f19e7296289b57e1e54eb6c4f71"
+],
+"data/animations/itemsteamventright.canim": [
+381,
+"41d366ef03d26a0d769135099f8cf8d360129a8b"
+],
+"data/animations/itemsteamventup.canim": [
+375,
+"80742fef1b35c4d31fe48d9e7d5d7b2ade7cd9da"
+],
+"data/animations/jeep_basic.canim": [
+223915,
+"a71722831ec2186e582b3f2e4c13582adff1c5b0"
+],
+"data/animations/jeep_source.canim": [
+2243,
+"a5894dd687d51db5af974bf568246027561422e9"
+],
+"data/animations/jumpsplash.canim": [
+438,
+"7822632f78c545e9b3da4c73b15b1c82c16a1bb1"
+],
+"data/animations/jumptrail.canim": [
+357,
+"67b3b73dbf77b36d2e9ec735f5e7e05cda6874ae"
+],
+"data/animations/knife1.canim": [
+112,
+"a940a2ab7dfcba7b639cba0beb67c0b95dc79280"
+],
+"data/animations/knife2.canim": [
+112,
+"7d8d663da3aba8bf7835ebc1fe549fc29dd74509"
+],
+"data/animations/knife3.canim": [
+112,
+"039f1be61b1746915fe9712910a56c92d441f048"
+],
+"data/animations/large_fists_attacks.canim": [
+165917,
+"fa75bb206536ccb8edfbcc6aef9e349b888c0f80"
+],
+"data/animations/large_flamethrower_attacks.canim": [
+66577,
+"795296f0db501faf5050fbbcdeca1b4c75acad69"
+],
+"data/animations/large_flamethrower_basic.canim": [
+1882286,
+"62a4e7c407e1dbc1f565508ddd956c66e5a14410"
+],
+"data/animations/large_generic_attacks.canim": [
+141698,
+"d6766b10a4ca7b5b74674d59a651d3d99a4c9d12"
+],
+"data/animations/large_generic_basic.canim": [
+2110368,
+""
+],
+"data/animations/large_generic_grappled.canim": [
+442290,
+"5460e8db4ccf8c1e37d3a521da4f1e396e4f1478"
+],
+"data/animations/large_generic_inactive_states.canim": [
+632124,
+"86bcb3cc227b655326f4ad4a1d9a3c2b1067b781"
+],
+"data/animations/large_generic_jeep.canim": [
+233886,
+"f9a66d276df03226ec2d3b0639cd13533fbd58d9"
+],
+"data/animations/large_grenade_attacks.canim": [
+73952,
+"9fe64353b6e90ff5b6d8b768c0750284fda611cd"
+],
+"data/animations/large_grenadelauncher_attacks.canim": [
+118045,
+"9b17d3caa6aaf4e8cef27a672dc921bb4bd98d69"
+],
+"data/animations/large_grenadelauncher_basic.canim": [
+1777570,
+"f136de789ce91a12de2b2e7279c82a0375eb83c5"
+],
+"data/animations/large_minigun_attacks.canim": [
+202524,
+"1a0a3abc6b55dbdc61af96accfc9661462e4d719"
+],
+"data/animations/large_minigun_basic.canim": [
+1897234,
+"e4d665fd5ae1f0ff0269efd612818740fa9bff18"
+],
+"data/animations/large_ram_attacks.canim": [
+175604,
+"4446aa0b0b3ceaf9980002f9bb7a33721974ac9b"
+],
+"data/animations/large_ram_basic.canim": [
+1896370,
+"060ab1b12d0e4a93172710a5f0db8175c922824c"
+],
+"data/animations/large_ranged_attacks.canim": [
+409025,
+"1d0e2453248afc5053b67604c3b670ea5afe9cbe"
+],
+"data/animations/large_shared_grappled.canim": [
+570830,
+"752e0125eef0449d3d979486e5c2001e06567e44"
+],
+"data/animations/large_shieldbaton_attacks.canim": [
+347644,
+"6c629d78ea7dc4b61d837f88993f698ce313c2d0"
+],
+"data/animations/large_shieldbaton_basic.canim": [
+1572994,
+"7f4542e9350280a737d96177232ad4a2d7178aad"
+],
+"data/animations/large_shieldshotgun_attacks.canim": [
+474661,
+"29e525bee80b283debc3e8acdd3d9e0366bf1cc8"
+],
+"data/animations/large_shieldshotgun_basic.canim": [
+1630095,
+"c51eda2584397d755f90ca80398c7e9e70d17eec"
+],
+"data/animations/large_template.canim": [
+45337,
+"6efdca436304d286932b21f6bad796a21e6f3c00"
+],
+"data/animations/left_trigger_1.canim": [
+1105,
+"e4fb86656c537942b6f389fafbb8337fb66226f6"
+],
+"data/animations/left_trigger_2.canim": [
+1105,
+"4a10e10cd80d5075c32b90890ecb36a086171295"
+],
+"data/animations/livewire.canim": [
+10685,
+"7407c3916f7d0b726ef2a8db244f0bd26a1dd9a4"
+],
+"data/animations/livewire_ground.canim": [
+13356,
+"34cc307f5d8b5bfc36644fb8933c4dd0730b1f6c"
+],
+"data/animations/lrg_biker_baldvest.canim": [
+46719,
+"7bea98f85dbb29a29005c342a075cc3903187a8f"
+],
+"data/animations/lrg_civillian_buzzcut.canim": [
+35645,
+"f3474f545970b145f3e84f5551d3ef79e1c1488a"
+],
+"data/animations/lrg_club_blndfroredshirt.canim": [
+51937,
+"4ef24b1480c05a9463dc5ec8000988ca71d23c3a"
+],
+"data/animations/lrg_club_browntanshirt.canim": [
+51702,
+"47ecb9d2878f69515db1f1d0d36ddb8a9aa10d43"
+],
+"data/animations/lrg_luchador_bald_creamsuit.canim": [
+51707,
+"00988ef99d682005fc50a537c70a4a4c1c3efc45"
+],
+"data/animations/lrg_luchador_masked.canim": [
+25340,
+"47cd3227aa6ab0221d186bde2d905be50fafc535"
+],
+"data/animations/lrg_mob_baldblksuit.canim": [
+50104,
+"6ca573a4504f8f3508ada32713b32e098a8742ba"
+],
+"data/animations/lrg_mob_baldsuit.canim": [
+45457,
+"13d94e07c3ccdb8cad43dfd911130a95b29f0d43"
+],
+"data/animations/lrg_mob_baldsuit2.canim": [
+46245,
+"0c250b07b1db2c07f0c20d4ff787f061a6a0ac34"
+],
+"data/animations/lrg_mob_blkwingsbluesuit.canim": [
+42207,
+"620fa4d614e4422ad86ee7ed13c6b9254bd205ed"
+],
+"data/animations/lrg_mob_jeffnavysuit.canim": [
+47863,
+"c1d30b7453d9c69f03867d6cee8d7fd144127b6f"
+],
+"data/animations/lrg_mob_new.canim": [
+34108,
+"9765d01a48df69d310eb2410c6e15225f8fb1565"
+],
+"data/animations/lrg_security_browntanshirt.canim": [
+51803,
+"6837da126910a835c6adf5a6c009798cf2e4a6f9"
+],
+"data/animations/lrg_security_orangegreencamo.canim": [
+54974,
+"14d83f9151c37ec5ee55432dcd957fc324b3a870"
+],
+"data/animations/lrg_soldier_source.canim": [
+47856,
+"1d2453c683e7ef8d9f6114d194821aaf0f3423f6"
+],
+"data/animations/lrg_swat_blkhelmetgoggles.canim": [
+51226,
+"10fa6e6ede6a39960ba80b9690033f6adf8e9e43"
+],
+"data/animations/lrg_swat_blkmask.canim": [
+45223,
+"e97b1b269f0f10d4435bffdce77b601240dfcc0e"
+],
+"data/animations/lrg_swat_flamethrower.canim": [
+49773,
+"e479abc5c2b256345b948c41f95dcf70aed81f3d"
+],
+"data/animations/lrg_swat_hatsmallhead.canim": [
+51708,
+"0e94eed0eaf81e53cad2dc7b33bf5b1e71e21961"
+],
+"data/animations/lrg_swat_source.canim": [
+52550,
+"4a3c21971b671e8a5d2d34083d31f47818740675"
+],
+"data/animations/lrg_thug_bald.canim": [
+43610,
+"fd8c57af3e31312ea3023239ed79e85bb6f7125a"
+],
+"data/animations/lrg_thug_blkbrwnshirtblkvest.canim": [
+53315,
+"4757765ee7a41831b57279afb91cd278b3356fb4"
+],
+"data/animations/lrg_thug_blonderedshirt.canim": [
+54121,
+"4818c4fbcfe4a0560a0118a99e9373796b826759"
+],
+"data/animations/lrg_thug_brwnfrograyshrt.canim": [
+51435,
+"a7afc1022e7ef055228423c8f228ce7c16ae9485"
+],
+"data/animations/lrg_thug_mohawkorangeshirt.canim": [
+52124,
+"fddc6a0a70987d6db47bfa1dd9273e0a6cb4bbdc"
+],
+"data/animations/lrg_thug_source.canim": [
+128206,
+"d8b786efa0b3b0b66b8969a967166a052116935a"
+],
+"data/animations/lrg_viper_baldtattoo.canim": [
+50727,
+"76597c2acd88ac9030135e6aa29b4f3bee74c9c2"
+],
+"data/animations/lrg_viper_brownundershirt.canim": [
+51076,
+"ffb48eb3b957c29309fabf36de90a602e1e71e74"
+],
+"data/animations/lrg_viper_headtattoo.canim": [
+50841,
+"8153fc9341861adc63f6e1fb873fa7c912717f13"
+],
+"data/animations/lrg_viper_redhatundershirburn.canim": [
+38674,
+"24d0d0b92496af3edc8279f0a2d2d404f1c32f1e"
+],
+"data/animations/m16.canim": [
+294,
+"ff4975897ea6acdf9ae7b5106b3ed637eee82979"
+],
+"data/animations/mafia1_source.canim": [
+40435,
+"f611ddde02da1701eb404d305db655cea21bc1c8"
+],
+"data/animations/mafia2_source.canim": [
+34684,
+"1625e3348265eb47f17a1040308215463cdaeab8"
+],
+"data/animations/maskedbutcher_basic.canim": [
+836631,
+"0b6e44bec24ba43f05b0271df97cea082ce1d3b8"
+],
+"data/animations/maskedbutcher_source.canim": [
+32082,
+"289e963c028735c14f7d9a4ed0a7ea853cacfebe"
+],
+"data/animations/meatgrinder.canim": [
+54983,
+"96a064ad7fc747ff41ace78283eb28a1c3ca8419"
+],
+"data/animations/meatgrinder_cold.canim": [
+17443,
+"d3e411f3572f2994551fafce74a7295956104e77"
+],
+"data/animations/meatgrinderbloodspray.canim": [
+8126,
+"99405ca1b93241b364651c585c65a27f69a57e48"
+],
+"data/animations/meatgrinderfx_source.canim": [
+43016,
+"45aeac43f957f729d3473f2576706e738f0b5257"
+],
+"data/animations/meatslab.canim": [
+49128,
+"39efccca3f60e7a6238c4fbe9e1a6f62deb77aaa"
+],
+"data/animations/med_ak-47_attacks.canim": [
+479945,
+"4cd5e964df9355719337311734b8f868f72e5c3d"
+],
+"data/animations/med_ak-47_basic.canim": [
+781444,
+"0ad4f8f88cbb26912d3618aebca20984f87682bd"
+],
+"data/animations/med_baton_attacks.canim": [
+81084,
+"7cbd30e603418d5adeb5827de5949db665e0e5a1"
+],
+"data/animations/med_biker_baldjeanjacketblkpnts.canim": [
+46461,
+"e9e1a86446cd7cce89ed303c88e2574b9ba32132"
+],
+"data/animations/med_biker_bandanagreenundershirt.canim": [
+43814,
+"efb70f49a014ff93ad1f915927b2c34122d3e761"
+],
+"data/animations/med_biker_blackundershirtshades.canim": [
+30972,
+"db565a34be8af3c91d0168403839a5bc527ddb4a"
+],
+"data/animations/med_biker_blondeheadband.canim": [
+44511,
+"4ae398dff06bdb98d85b63b1747c373c7e90f0c9"
+],
+"data/animations/med_civilian_crowd_bg.canim": [
+481776,
+"a5608843c567e44afaef6a778857e5daa5d54900"
+],
+"data/animations/med_civillian_blackguytanshirt.canim": [
+43876,
+"07713580c16b2cfe5e5d6bda9357cdca8c4a9962"
+],
+"data/animations/med_civillian_blackshirt.canim": [
+90555,
+"bcf480611843b2821937b15f63d01023f1c85711"
+],
+"data/animations/med_civillian_blackshirtchainjeans.canim": [
+52410,
+"74845c17e6054be094b3917d118459909803596a"
+],
+"data/animations/med_civillian_blktanshrtgrnpnts.canim": [
+44272,
+"12935a9c936be0438ebd03bcb6986dd4fe9b574c"
+],
+"data/animations/med_civillian_crowd_bg_2.canim": [
+500876,
+"c4df898a8442636f91e2bb35ee15e2e8f3bc5a7f"
+],
+"data/animations/med_club_blkblkshrtjeans.canim": [
+41530,
+"890d7cb4010d1dfbe2fff6adbac35923440d91a9"
+],
+"data/animations/med_generic_attacks.canim": [
+89069,
+"d26c96894d266935dad7122d7a03dc45374ab132"
+],
+"data/animations/med_generic_basic.canim": [
+857126,
+"081bd968d5e8d6c4d7221391183bf4f29d1b01ec"
+],
+"data/animations/med_generic_basic_inactive_states.canim": [
+879047,
+"d94d1603a7d47d5f96b9d2eb12f163109da84320"
+],
+"data/animations/med_generic_entries.canim": [
+274191,
+"fa67a6e9044efa159d0a577d7285161622e8ff2a"
+],
+"data/animations/med_generic_grappled.canim": [
+771322,
+"ea8759d246be547213f1ef1b7b4075a039a8f052"
+],
+"data/animations/med_generic_hits.canim": [
+1253338,
+"806bc3e222c51afc1a4cd60c22befb454c04df97"
+],
+"data/animations/med_generic_inactive.canim": [
+265156,
+"479e39b2f2e9d7f19e51a74bc3b165d0488839b0"
+],
+"data/animations/med_generic_jeep.canim": [
+37725,
+"47ea22e17e12e691a5fc2d666cccf5c1a00d6d3f"
+],
+"data/animations/med_generic_jeep_grenade.canim": [
+167649,
+"6bded9f509b75f78fb216fc7af59ff7df3bfaf32"
+],
+"data/animations/med_generic_jeep_rocket_launcher.canim": [
+171637,
+"5a65e09b9ffe67575a855d925390355439b24b13"
+],
+"data/animations/med_generic_source.canim": [
+42989,
+"f50053b6aade4b381ba8aa725d405f36395e17b0"
+],
+"data/animations/med_grenade_attacks.canim": [
+39498,
+"78068b1de1cc767af274a3c0046223cc9e1b4b1d"
+],
+"data/animations/med_gun2hnd_attacks.canim": [
+291486,
+"c6edd630fdede1b773ecb1521eded31b62fc4469"
+],
+"data/animations/med_gun_attacks.canim": [
+604246,
+"56be5ac35346acd7ae5f90c3ce4b7a47974a4e02"
+],
+"data/animations/med_gunbaton_attacks.canim": [
+234297,
+"87ea51d9f8ba1b3fc2739bf71021700a916baf5c"
+],
+"data/animations/med_knife_attacks.canim": [
+158020,
+"1e113c71698da0ef8b0f8d4c8d5538c6e47e9925"
+],
+"data/animations/med_machete_attacks.canim": [
+148298,
+"1b31b909b0a5ece7eb1f70fff390f19c7fa38142"
+],
+"data/animations/med_machete_basic.canim": [
+863424,
+"acdd96f7161a89e6077eb12714913e3e871c99e4"
+],
+"data/animations/med_machete_specials.canim": [
+567086,
+"018656023f42a51dc4e0e6df92773d7900806fde"
+],
+"data/animations/med_mob_blkstachebrnsuit.canim": [
+39833,
+"b20577ba449e25e7209a7caf3b33afeddc1bb311"
+],
+"data/animations/med_mob_blondbluesuit.canim": [
+33025,
+"666b6238304a8098c60d7512463b1df1bf035278"
+],
+"data/animations/med_mob_blondbrwnsuit.canim": [
+40570,
+"b324e0d7194f22671aa402bc01f5bb84d506fe1c"
+],
+"data/animations/med_security_beretstache.canim": [
+56369,
+"f811d61b986905c0bd6096b8f2293dc9d3d6deac"
+],
+"data/animations/med_security_milithatpointnose.canim": [
+60257,
+"66839c4bfe0fa2310c68076b6b7f5fa03c93e833"
+],
+"data/animations/med_shared_basic.canim": [
+960244,
+"434197e8625fe653113dfd80d6e3fb955d266420"
+],
+"data/animations/med_shared_grappled.canim": [
+881932,
+"4c983ef721c2228d2e7efb583267d963366d639c"
+],
+"data/animations/med_shared_grappled_ground.canim": [
+710717,
+"618d2be04c49b12ee00bd3c485069f5a35449740"
+],
+"data/animations/med_shared_hits.canim": [
+1487016,
+"6c20713831c8d0cd3f8035e52e6bad4003053aa8"
+],
+"data/animations/med_swat_blackmask.canim": [
+38052,
+"f8933e86119b1c63f84397ebff2108a776c45dac"
+],
+"data/animations/med_swat_hatammovest.canim": [
+42713,
+"6a29cf99a8d3ed0c417aa2922070251e473c7d7d"
+],
+"data/animations/med_template.canim": [
+40361,
+"439947c465233dc00de9c7ca8229ab395cdb5c73"
+],
+"data/animations/med_thug_baldyellowshrt.canim": [
+41935,
+"df0162082de82c29ece49131f7d370f48ce0ff85"
+],
+"data/animations/med_thug_beardyellocamo.canim": [
+43590,
+"051911567f9518368b4502cca50308c5e4867e28"
+],
+"data/animations/med_thug_blondredshirt.canim": [
+33152,
+"dc91832465c29b149f966d259cf9f0ec8aedeec0"
+],
+"data/animations/med_thug_green_pinkshirt.canim": [
+42517,
+"fbfd0a3b93b391864f0c405226821fea3d9492fc"
+],
+"data/animations/med_thug_greenhatblkshirt.canim": [
+25624,
+"9c335afd51e7d4f77b12ddb293fd0f7c2e4ed625"
+],
+"data/animations/med_thug_hermoso.canim": [
+42177,
+"904f5f2b465bde5bad426dd80183303643c31b0c"
+],
+"data/animations/med_viper_blackguybandanna.canim": [
+43771,
+"4774ea51fd212817d60f39395aa707afa97ad6f0"
+],
+"data/animations/med_viper_blackguytanshirt.canim": [
+42777,
+"73452a17823c787ddce87a14546b5ac64ce13d63"
+],
+"data/animations/med_viper_blackundershirt.canim": [
+42247,
+"62b601943f2ebcc03c9af5dcd98a875be527031e"
+],
+"data/animations/med_viper_blondjeansvest.canim": [
+23170,
+"52c9e7f6271d27308f301173bd7eec28cdd4919f"
+],
+"data/animations/med_viper_brnfrojeanvest.canim": [
+43477,
+"b299719a88aa24a74679f57aa69da97d9c82e7ce"
+],
+"data/animations/med_viper_goatee.canim": [
+39756,
+"0fe8b6553f74b5b3a95e687409c4d65abd5f071c"
+],
+"data/animations/med_viper_longhair.canim": [
+19921,
+"5ae42fa9575656984dffe1cf31e7071700cbf490"
+],
+"data/animations/med_viper_tupac.canim": [
+39479,
+"79ab9fe6313743b8a51b9ae10804e7684c24b799"
+],
+"data/animations/mello.canim": [
+703593,
+"7da1b6950b7877a0d3ad674ecb1cd3ce31fbfcb2"
+],
+"data/animations/mello_source.canim": [
+17395,
+"712a0c549f6f17ff6eaded057ed48192939a5b8f"
+],
+"data/animations/mine.canim": [
+275,
+"59097799ce42fe74c2875e6efebe40afc396f817"
+],
+"data/animations/minigunfire.canim": [
+4267,
+"46e2bf03b3e38caf6cbd474c96670b92f7d65e2f"
+],
+"data/animations/mp_window_source.canim": [
+156150,
+"89503531a42055479b515c7c84ed90c8ad7bba1a"
+],
+"data/animations/new_head2.canim": [
+40,
+"3c4fb7a1e350567e19d87a7845d4ca523584a168"
+],
+"data/animations/newhead.canim": [
+40,
+"10624520f55f29f970d3c63455ccbea506038112"
+],
+"data/animations/oildump.canim": [
+6178,
+"d7665830d823faf56a5f7000e93a929eaf07853c"
+],
+"data/animations/pancore.canim": [
+114,
+"a8fff2c734328d393a3029b0acf1b3fc97b6ec18"
+],
+"data/animations/paper.canim": [
+40,
+"912aae1df1c3cabf3ac0367d7564a9cfa632146d"
+],
+"data/animations/paper2.canim": [
+21121,
+"cd71b752bca1604440e7821248cb327328dec3e8"
+],
+"data/animations/pipe.canim": [
+482,
+"8f9ac38ee5d9b751ebe952cb6c41343154f48187"
+],
+"data/animations/piranha.canim": [
+16196,
+"69fc79fd3de78de26e3445895ab150e090177f1a"
+],
+"data/animations/pistol.canim": [
+220,
+"521bf2d15402d14e63aced16ef4dda749024fc17"
+],
+"data/animations/pistolfire.canim": [
+3376,
+"546fd50750d3330f964ceea207c0a58b22d0377c"
+],
+"data/animations/platform.canim": [
+134,
+"fbca0aa62cab633b3a97536a2a1d0faca051fb9e"
+],
+"data/animations/platform6x1.canim": [
+203,
+"1ddbd3050de954ae928fd7d8d3b11b5923a02441"
+],
+"data/animations/platform8x1.canim": [
+175,
+"e5cf98a22c06d2306b2db2f6d1559ce4a4ed1c4b"
+],
+"data/animations/platform8x4.canim": [
+203,
+"51286fef3c85b885a9bbb594135227be8f15768f"
+],
+"data/animations/platform8x8.canim": [
+203,
+"1a69ab612a335408085a8845f366815461a5b952"
+],
+"data/animations/pointed_pillar_breaking.canim": [
+11410,
+"95e37d05e0300de2674af006f236c36641a20366"
+],
+"data/animations/poolq.canim": [
+320,
+"c4ff72c01396136316cc1fcf276ab77e543556de"
+],
+"data/animations/press_arrow_slow.canim": [
+3079,
+"5caf14127c3b07755a078c0e1fb7708233f68ec6"
+],
+"data/animations/press_button_fail.canim": [
+3124,
+"2bbf0a43b85bb86d59ec822950669a27dd580ed9"
+],
+"data/animations/press_button_slow.canim": [
+990,
+"63ece425d4669c6210e52b4504c059578d538134"
+],
+"data/animations/press_rt_slow.canim": [
+1198,
+"646c1e76e50fd69afc7f76ff3ebcd7207d385d9b"
+],
+"data/animations/press_square.canim": [
+886,
+"04b202e391e1b1a434766447f566860e95ffc64c"
+],
+"data/animations/press_x.canim": [
+966,
+"b05b89918781fb14003623ab80c4bab4ca607db1"
+],
+"data/animations/priest.canim": [
+31476,
+"0cf2abf2bc117a5d5fe0871cd4902f00a60f7e4c"
+],
+"data/animations/priest_basic.canim": [
+936182,
+"231f725cfae7b6cef942cc31f60a93d3ccf5bca7"
+],
+"data/animations/priest_source.canim": [
+40,
+"912aae1df1c3cabf3ac0367d7564a9cfa632146d"
+],
+"data/animations/propane_tank.canim": [
+189,
+"1eec2b8e1316558c461f68b75e038472497289b1"
+],
+"data/animations/props_source.canim": [
+2106,
+"0872aae1c2af51cbc842f8abf693f7362a7d9d5e"
+],
+"data/animations/rat.canim": [
+81560,
+"05cc9054c92e1e58f358379ca4ae2d799a196126"
+],
+"data/animations/rays.canim": [
+2979,
+"7f9f3e336c95b2889afc37b6383e0bf18da3d7e0"
+],
+"data/animations/right_trigger_1.canim": [
+2012,
+"d9fa62d54fea38bef09a1a72171b30d402935183"
+],
+"data/animations/ring.canim": [
+287,
+"aa1189f0c8f71b9a5165959ed8f672f3d0c0d131"
+],
+"data/animations/ring2.canim": [
+678,
+"75fa57772f8b514bd587f76f1515934e9fb6a97d"
+],
+"data/animations/ring3.canim": [
+405,
+"aa1201f3ca6435248a315ce04241d4e2b8f7da96"
+],
+"data/animations/rock10x10.canim": [
+175,
+"6aef036886ca7e03db180168866503b6621388c9"
+],
+"data/animations/rock8x1.canim": [
+171,
+"088e7792ec07e66255fc3a25fc3e7b6f8ae9b22a"
+],
+"data/animations/rocket.canim": [
+197,
+"c57fcc6abc49ef98abb0502aeeed64106242e815"
+],
+"data/animations/rocket_smoke.canim": [
+1049,
+"6db9d527245f79c2a1a378734932e784bd7d35f6"
+],
+"data/animations/rockfall.canim": [
+8082,
+"032d04eda293e3c707d5c0d9ec9ddae3bf55cf35"
+],
+"data/animations/rocks.canim": [
+10332,
+"24366a50265179d731606fe39042cd46a493b91b"
+],
+"data/animations/rope.canim": [
+2517,
+"26e45c50717231b0d916389c20a90e7aae8e4c97"
+],
+"data/animations/rubble_breaking.canim": [
+17132,
+"43ee023f4d599748de1b70b82b92dd36591757fe"
+],
+"data/animations/shank_airgrapples.canim": [
+90627,
+"e931523bb4a82c17335da2584138fab3a7372200"
+],
+"data/animations/shank_basic.canim": [
+1560084,
+"f7eb2d7269eef1aae14626eb58d9857844b8adc5"
+],
+"data/animations/shank_basic_boss.canim": [
+276599,
+"bbde4504b6c44ba48e397c659bce61875926002e"
+],
+"data/animations/shank_basic_coop.canim": [
+378706,
+"c5cd8354766ab3da89cd138c465894fb010e23ae"
+],
+"data/animations/shank_basic_crouch.canim": [
+374952,
+"0563321dd52e8364806e4cffa7432ea1939147d4"
+],
+"data/animations/shank_basic_guard.canim": [
+254834,
+"fbc9d91ae3797d2757c33ba19a271ccde8026204"
+],
+"data/animations/shank_basic_wall.canim": [
+1332789,
+"b226ce58885d9fa23cbfa9853713f2439f363b25"
+],
+"data/animations/shank_button_1.canim": [
+1038,
+"52d2466ade7eab3fd823f058274755143ac20689"
+],
+"data/animations/shank_chainattacks.canim": [
+435997,
+"38b9a08ae31d192c68e7adcc3b29593ba4e79970"
+],
+"data/animations/shank_dance_source.canim": [
+161690,
+"fcb7bb626c2bd72faacdf04b5f45cdd836719447"
+],
+"data/animations/shank_deathspank_source.canim": [
+128133,
+"e4803a9e3c15c410a98ffaadb64d7d76c270a594"
+],
+"data/animations/shank_droid_source.canim": [
+117892,
+"2db98b1c0625ee1aeec97a881cf27dded99437b1"
+],
+"data/animations/shank_flamethrowerattacks.canim": [
+285370,
+"403bb43e44f8836c38fdbad9c12cb2c0ce38b52e"
+],
+"data/animations/shank_grappled_dog.canim": [
+212889,
+"7077ae012b4e664aec047888fcf1b651fa9001e6"
+],
+"data/animations/shank_grappled_girl_bo.canim": [
+37299,
+"d7bed4f0cf5562d7fd27ef410ef03422daccab2d"
+],
+"data/animations/shank_grappled_girl_uzi.canim": [
+37300,
+"de9e323846140e45bcab6623dde5e411228aa428"
+],
+"data/animations/shank_grappled_lrg.canim": [
+1036058,
+"0a8dc086e5b5dbae4ed3a9dd54601cfbad1d49dc"
+],
+"data/animations/shank_grappled_lrg_swat.canim": [
+92248,
+"f68042757bea70914db6b5f59a21590f3186987a"
+],
+"data/animations/shank_grappled_med.canim": [
+462081,
+"1296686f84a8adc792bcdb6a5d5da89564dc7229"
+],
+"data/animations/shank_grapples_basic.canim": [
+525544,
+"c68c493a80b399391ba79db17954400c9a1c443d"
+],
+"data/animations/shank_grapples_boss_bodyguard.canim": [
+642731,
+"0adc90cfb46d511f913166429be335ba73d47134"
+],
+"data/animations/shank_grapples_boss_butcher.canim": [
+1368960,
+"491dd22d96f93a0f4ca983fdddf14100c902c5d8"
+],
+"data/animations/shank_grapples_boss_cassandra.canim": [
+368258,
+"872d0a7fcca4fcf44aa7a485b2df0b988bde4c04"
+],
+"data/animations/shank_grapples_boss_cesar.canim": [
+881220,
+"f8681ba03df1f4286468a2e35b2d2e94a7d6a477"
+],
+"data/animations/shank_grapples_boss_fakebutcher.canim": [
+1071340,
+"a625669e009db5eb8ad9630a70acfe615398bce3"
+],
+"data/animations/shank_grapples_boss_fatbiker.canim": [
+420017,
+"8230903ac0924e44617e8884b1da03bc948c41e9"
+],
+"data/animations/shank_grapples_boss_gimp.canim": [
+1199835,
+"31d4f175cc5259ba72f9da879293b20eec222865"
+],
+"data/animations/shank_grapples_boss_maskedbutcher.canim": [
+603771,
+"0ffe4018ef4e53d83ea228c95771e8f2200544f6"
+],
+"data/animations/shank_grapples_boss_priest.canim": [
+425360,
+"28ac4b352df95104e7c2795834907c08f83b6600"
+],
+"data/animations/shank_grapples_boss_skinnybiker.canim": [
+331980,
+"5710471a1504285889458fce37d5337bfd4d725c"
+],
+"data/animations/shank_grapples_boss_swatboss.canim": [
+657196,
+"eadc4b33bd155dabe99c8915970648747421aaab"
+],
+"data/animations/shank_grapples_boss_toro.canim": [
+1194505,
+"d0fa0e3797b7e5a4ec14214ecf2dff7a22bcc4d0"
+],
+"data/animations/shank_grapples_coop.canim": [
+167043,
+"b51f98d71ca2bf2ae9b029c8daf1f15b27ddf926"
+],
+"data/animations/shank_grapples_weapons.canim": [
+1124582,
+"d8f17f95f954face057e768d4c66d404e65dfc72"
+],
+"data/animations/shank_grenadeattacks.canim": [
+298786,
+"c49e9a62686379c3b7ea821e04239699bf9d08d5"
+],
+"data/animations/shank_groundgrapples.canim": [
+1463497,
+"1aff676839a6e750499590cb6045d7f888c61493"
+],
+"data/animations/shank_horror_source.canim": [
+170442,
+"2058dfbe15f00ddadce11fe112ce33df2e32af1e"
+],
+"data/animations/shank_knifeattacks.canim": [
+691726,
+"a39add6ea8ce53115e04f049c43498de128d6e64"
+],
+"data/animations/shank_kung_fu_source.canim": [
+126779,
+"bdc0890609a7b71c3d052a0e04478aba609f7ab8"
+],
+"data/animations/shank_launcherattacks.canim": [
+601853,
+"863d3bd092a40c7a29804af8fe58d6c04b2c604b"
+],
+"data/animations/shank_macheteattacks.canim": [
+674255,
+"5cf38aa1168dd8b44a9f5f587c6bed6ca907b40d"
+],
+"data/animations/shank_magnumattacks.canim": [
+508660,
+"e5fd5f1d68d32d965af1ea42a4f1f4642c280b1d"
+],
+"data/animations/shank_minigunattacks.canim": [
+450541,
+"2c7399220f4b58df21f03aaeb942293226c9574c"
+],
+"data/animations/shank_molotovattacks.canim": [
+276344,
+"d6edcab3c686494f5f227b087b107f4e001cbfb8"
+],
+"data/animations/shank_multiplayer_source.canim": [
+130006,
+"c7498340121cefe58c4a661e437c8bd593df7a53"
+],
+"data/animations/shank_ninja_red_source.canim": [
+124676,
+"88d860471b62d7bf25fd5b6d1130f7791032b842"
+],
+"data/animations/shank_ninja_white_source.canim": [
+126950,
+"2a03461f3ddfc047ea292275b45a65b63badca88"
+],
+"data/animations/shank_outfit_dance.canim": [
+40,
+"19a7a5e15b183a377825392be93305b3e776055e"
+],
+"data/animations/shank_parry.canim": [
+312305,
+"9b07f815f3a3b60d04e313a8811947941addcbd2"
+],
+"data/animations/shank_pistolattacks.canim": [
+1229168,
+"c47f20ee41665972f5da86d414451d4997205dc7"
+],
+"data/animations/shank_sawattacks.canim": [
+738608,
+"d70a7dabcf1293a33df80aec4c672d805265f879"
+],
+"data/animations/shank_shotgunattacks.canim": [
+805644,
+"573c0ecf482631ef561b394d9ae1cd1270028248"
+],
+"data/animations/shank_source.canim": [
+115486,
+"3ef61a8ef3516c6000946dcc980222ad4277efb6"
+],
+"data/animations/shank_source2.canim": [
+106744,
+"97aef6ae6211935c25b69d14847c7c08316d7bfa"
+],
+"data/animations/shank_spartan_source.canim": [
+125656,
+"e1cd6a9407bdb288ab650a6431f00f1cf351696e"
+],
+"data/animations/shank_swordattacks.canim": [
+855385,
+"9030e88ed4cab2205cd89f2fdca46d5dfc10f9fd"
+],
+"data/animations/shank_taserattacks.canim": [
+267390,
+"15f339afb271d09783ec9d3f8bad8992ffee4053"
+],
+"data/animations/shank_teddybear_head_source.canim": [
+122883,
+"43f72e30fc7b5ba0a6e8e0cb57c559c3079a080a"
+],
+"data/animations/shank_uziattacks.canim": [
+715810,
+"8010f5a149a9faccdb25af7e6baf96650aa7bec6"
+],
+"data/animations/shank_wildman_source.canim": [
+126634,
+"93d72bdff15b385cb6b8a62314e61d872941b841"
+],
+"data/animations/shotgunlfire.canim": [
+3602,
+"2a7339614e1b0cc985801993227125306fe7a488"
+],
+"data/animations/silenced.canim": [
+236,
+"904922ae4e2c14d23abd38335b2f3ecac629ce44"
+],
+"data/animations/skeleton_source.canim": [
+1461,
+"696a7beeea8a6c78636de79cae799af26343e2e1"
+],
+"data/animations/skinnybiker_basic.canim": [
+645973,
+"6749a97af17f2d72328b8978d66fc6bf192caa96"
+],
+"data/animations/skinnybiker_source.canim": [
+36550,
+"366dd9ad1d9ab63b423757fc65dbb2b6c6ad7d3e"
+],
+"data/animations/smoke_rock_debris.canim": [
+98864,
+"ec656de0ebb2bef360cd7cdc49ecc2db9b75820a"
+],
+"data/animations/smokeswipe.canim": [
+883,
+"448f3ac9d46d5db84baaa0e60812bd00e5d8c4d9"
+],
+"data/animations/snake.canim": [
+130,
+"46e27879aa7cc68f82efdb9b606565357709ce52"
+],
+"data/animations/soldier1_source.canim": [
+51522,
+"f3d8b35ac1d8eed628584f62641272c147b13f33"
+],
+"data/animations/soldier2_source.canim": [
+50022,
+"b2c5d9435c52ff99ad35ae9c62be9f4dc406670e"
+],
+"data/animations/soldiergoon_source.canim": [
+47548,
+"c13022f80477a45c6cfcdb04039d049ecbe71fc7"
+],
+"data/animations/spark.canim": [
+457,
+"f9570d7208e7b1a63f13a17150fd9afac6e634b5"
+],
+"data/animations/spark2.canim": [
+382,
+"b0d7bbdab10d817835797cab08eb67c2a3670ec4"
+],
+"data/animations/spark3.canim": [
+472,
+"dd361358a70bcd5a490c01f458d7bf50a99904ff"
+],
+"data/animations/sparktrail.canim": [
+3235,
+"b368d1a193fb6b19f8afd43ba3584fab58567b2b"
+],
+"data/animations/spas.canim": [
+108,
+"8d2cfc6d22e624a6dd4e61b7e53344c7e2ae9695"
+],
+"data/animations/speedboatdriver1_source.canim": [
+32092,
+"b4e611bd157ff686c012da4b0718911af0d587a4"
+],
+"data/animations/spikefence.canim": [
+363,
+"226455a17e520c000e714f39e0a557232fa1c64c"
+],
+"data/animations/spotlights.canim": [
+6397,
+"c8bed1139282dd62a91af4bd5d683ec977493a92"
+],
+"data/animations/statue_break.canim": [
+10198,
+"dc3bf5116fc13aa4ee083531154901b13dab8df6"
+],
+"data/animations/stompy.canim": [
+8100,
+"d99b377ee499bc50692ac53a5abb5fd499f72f84"
+],
+"data/animations/streamers_train.canim": [
+1137,
+"a490ea8b5166c14deb0574599382040e979bcf6e"
+],
+"data/animations/swat_boss_bruice_willis_source.canim": [
+18116,
+"351aa06663e5274488918977bf05181a4b61a340"
+],
+"data/animations/swat_boss_danny_glover_source.canim": [
+50054,
+"e31e47fc32bff6c0f6bc848d0d2aaf156f100189"
+],
+"data/animations/swat_boss_source.canim": [
+35258,
+"6d09a2f99ac3a236b48db90bc166ee8e7b64fe34"
+],
+"data/animations/swat_source.canim": [
+33345,
+"b600b9614f5f98140b0a8c2577e98b886cdc5b1a"
+],
+"data/animations/swatboss_basic.canim": [
+702750,
+"6839bbc8dc3adc033cc0c46f82ed01b8d255fffb"
+],
+"data/animations/swingingsaw.canim": [
+11610,
+"053ffd3986dc42d388b255f70bceb12a08d9f1f9"
+],
+"data/animations/swipe.canim": [
+1206,
+"f48cc804ec958ca6042f426f508ff957e220c335"
+],
+"data/animations/swipe_source.canim": [
+27845,
+"a60321ca5069f074bcda95c2d2533cf1991d75de"
+],
+"data/animations/table_chairs.canim": [
+227218,
+"8d86fdfec027503908dbda40c054f40295aefbc5"
+],
+"data/animations/table_chairs_redlight.canim": [
+227758,
+"0a64b2d5041ed5c1f23fe341177ea96473d9fcc6"
+],
+"data/animations/test.canim": [
+184,
+"fac1736f216288bf2c8e160f87e1d7628dfeb207"
+],
+"data/animations/thug1_source.canim": [
+43723,
+"dd5c5919dea7221993c55553c462e4f8eb134ac7"
+],
+"data/animations/toro_basic.canim": [
+1070801,
+"485e2f19ddfa28da0acbc20a50c3cccbdb067743"
+],
+"data/animations/toro_source.canim": [
+44905,
+"92d4f0d74f083659bb81a4ff13c082c9fc2bfe4c"
+],
+"data/animations/tracer.canim": [
+585,
+"99518cdc15053f38cdd6f366d55e49b3c4bd495b"
+],
+"data/animations/train_meat.canim": [
+51480,
+"eb36743121e52762bebbcda739fdfa0287cbf3a4"
+],
+"data/animations/train_wheels.canim": [
+4825,
+"8206eb223179685d34a7edd6ba0bdd24514acff5"
+],
+"data/animations/trainhazard.canim": [
+189,
+"9a8dfd1a7662149bb16f21257b128c993a126266"
+],
+"data/animations/trash_compactor.canim": [
+52631,
+"947755ba962c06ae15e6223309a5e87e104c5414"
+],
+"data/animations/tripwire.canim": [
+1848,
+"d2b37cb93d4f5f09239855440ef568a2b76e897b"
+],
+"data/animations/tutorial1.canim": [
+301,
+"e61701415b4c4c113cab8b20277526d8903bb1ed"
+],
+"data/animations/tutorial2.canim": [
+157,
+"a22378137f611462ac9ac5506c1c40e513438a21"
+],
+"data/animations/tutorial_basic_controls.canim": [
+397,
+"38efa055e9ac6fd982cc6c1c8f7ba897c614cb5d"
+],
+"data/animations/tutorial_source.canim": [
+954,
+"dd56bcb05bc800ce8156cc2dd0897635c3d67274"
+],
+"data/animations/tutorial_wall_run.canim": [
+253,
+"166a258ec30b5a3c40f65dd9ac7f65010476c97d"
+],
+"data/animations/vase.canim": [
+113575,
+"d3268808b99bd646726a9286280fe8721b3e26f2"
+],
+"data/animations/wall_hit.canim": [
+13094,
+"d9a450f3b3bb8b20612f0ac34fc08259036a3a22"
+],
+"data/animations/watershoot.canim": [
+1390,
+"a00f2ea8f144e498bd2ce4c327cbaf0d4d4f5844"
+],
+"data/animations/weapon_ak47_carbiner.canim": [
+316,
+"3ad49e7793c350d7cfba5c9efd43b59abd8c7e4d"
+],
+"data/animations/weapon_ak47_carbiner_source.canim": [
+810,
+"e705554345ae56e45b463ddf9b915cfd2b718955"
+],
+"data/animations/weapon_ak47_commandor.canim": [
+316,
+"0bdb942fcecf6e7bb0a98e3a1c0678ef856b942e"
+],
+"data/animations/weapon_ak47_commandor_source.canim": [
+556,
+"0198c043aab15d38f64fcd4c1226d6797b774ec2"
+],
+"data/animations/weapon_ak47_m16r.canim": [
+108,
+"87b203c3d63427c5b1cc9ddcac94df01132ee855"
+],
+"data/animations/weapon_ak47_m16r_source.canim": [
+506,
+"dfba973b3b24cdccaec0aa2d76f5c517f202df4c"
+],
+"data/animations/weapon_ak47_source.canim": [
+232,
+"5223b1bf2fc785b0c3be48e6f01a50d5922e3f02"
+],
+"data/animations/weapon_ak47l.canim": [
+108,
+"ee4427ffe67e4b48271d86556a2f1470f8c9fffd"
+],
+"data/animations/weapon_ak47l_source.canim": [
+138,
+"eb78e9233e41b41dbb4e25fb95dcd5b0fa9d7ca7"
+],
+"data/animations/weapon_ak47r.canim": [
+108,
+"64af1787654355d80f2da42d2c7e241894b9ec35"
+],
+"data/animations/weapon_ak47r_source.canim": [
+138,
+"04464e72a291d1e4948d06de1b17c1d72c10ba96"
+],
+"data/animations/weapon_baton_source.canim": [
+236,
+"53b454749688c4337c95a40b3ad0813403b51c0f"
+],
+"data/animations/weapon_batonl.canim": [
+126,
+"5a0e72ea4bcfe8de08777f1beb1adc276047bad9"
+],
+"data/animations/weapon_batonl_source.canim": [
+140,
+"fa2994332a2577ed9080edb10eb5511e39e7090d"
+],
+"data/animations/weapon_batonr.canim": [
+126,
+"eb4a75dffa0839bea4fa4f009bae5960dff41667"
+],
+"data/animations/weapon_batonr_source.canim": [
+140,
+"4a2630a50fbb63f1e1fcdcce4b5dbd96a001c47f"
+],
+"data/animations/weapon_flamethrower_source.canim": [
+264,
+"272546f5053d003143bda5176eeead87484a89a5"
+],
+"data/animations/weapon_flamethrowerl_source.canim": [
+154,
+"baee53eeca607162091f7fafe4c1f35f87d1d2ee"
+],
+"data/animations/weapon_flamethrowerr_source.canim": [
+154,
+"c7b030cf0f45b2949dfac6a729187ee7d5d36d84"
+],
+"data/animations/weapon_knife_brutel_source.canim": [
+152,
+"266143ed4f48be29362e107f968a7c9dcd0678db"
+],
+"data/animations/weapon_knife_commandol_source.canim": [
+158,
+"8c192d5528b50752a1aa8a7d53eb6565840eb6e7"
+],
+"data/animations/weapon_knife_source.canim": [
+236,
+"94789450f9c902467212537dad7fa97a8e1f7112"
+],
+"data/animations/weapon_knife_thugl_source.canim": [
+150,
+"99e74ddd3c068aa9ce519a89e96bf60b59334687"
+],
+"data/animations/weapon_knifel_source.canim": [
+140,
+"058634726fc1ca0a764df0861c023aae07b97514"
+],
+"data/animations/weapon_knifer_source.canim": [
+140,
+"b88f8a4c994c160c78d7435087d09deb57bef0e9"
+],
+"data/animations/weapon_launcher_source.canim": [
+248,
+"8af01c7a0ac70b80eed7603d88a3745744039236"
+],
+"data/animations/weapon_launcherl_source.canim": [
+146,
+"0b4f03e632b0b41afab9069588c13f0d3ff049c5"
+],
+"data/animations/weapon_launcherr_source.canim": [
+146,
+"92684eb4749b74a214c45850555c99be85554234"
+],
+"data/animations/weapon_machete_brushaxer.canim": [
+108,
+"683604e0036dcbb56ec2925adee54891f24b7a9b"
+],
+"data/animations/weapon_machete_brushaxer_source.canim": [
+162,
+"1fdb1ed42ba8fbe34bd051c809c7781e948fbab4"
+],
+"data/animations/weapon_machete_cleaverr.canim": [
+108,
+"3a9011c9c62abed03e5343277c52ca1458d42fe5"
+],
+"data/animations/weapon_machete_cleaverr_source.canim": [
+160,
+"76436e1952164fdf48a695304b3342a0447e9e07"
+],
+"data/animations/weapon_machete_emarkr.canim": [
+108,
+"a75672dd76e909549a7ca0c14019c927df96edb3"
+],
+"data/animations/weapon_machete_emarkr_source.canim": [
+156,
+"1d52289361f922280f5fffdac88668e23b2ad75e"
+],
+"data/animations/weapon_machete_source.canim": [
+244,
+"0d7f91a96aa134d11f57f49b1dd00ea2115af575"
+],
+"data/animations/weapon_machetel_source.canim": [
+144,
+"759729472427f5b8e66578300269948ca814fc3a"
+],
+"data/animations/weapon_macheter.canim": [
+130,
+"bb1aaa15ae317564efdca193dd003916210e2b48"
+],
+"data/animations/weapon_macheter_source.canim": [
+144,
+"ac949c1d9b1773e4c336f4388a37db919fea3110"
+],
+"data/animations/weapon_metalbeam_source.canim": [
+251,
+"cc5ca85d2380cfbddbf06a42b26bc19ef661ef4e"
+],
+"data/animations/weapon_minigun_source.canim": [
+244,
+"e9d0ae23b2f16958fcb78613a198415878d44442"
+],
+"data/animations/weapon_minigunl_source.canim": [
+144,
+"88b140cb822ebfe5edc5ae87fd6b7c6241ba0fbc"
+],
+"data/animations/weapon_minigunr_source.canim": [
+144,
+"97b09248d7a9f53732aeef8dcc733b34a6dceca1"
+],
+"data/animations/weapon_pistol_coltr.canim": [
+212,
+"ba57adb92c01b63a4fe83aa21af55d08e764cbfe"
+],
+"data/animations/weapon_pistol_coltr_source.canim": [
+344,
+"0ddc41ffb5e946343a973c64c66567cb5029029d"
+],
+"data/animations/weapon_pistol_deagler.canim": [
+212,
+"a5a50a08435195e6ea55c4ebf9d38ee323155b25"
+],
+"data/animations/weapon_pistol_deagler_source.canim": [
+356,
+"35bb456fb92c0e49c5e68dc63880169bfc5f0db4"
+],
+"data/animations/weapon_pistol_glockr.canim": [
+212,
+"6833a352b0db4cfb09d648e6c96890487bf1b6bb"
+],
+"data/animations/weapon_pistol_glockr_source.canim": [
+350,
+"35069d9db37e5d5b831990482f52be1f60070757"
+],
+"data/animations/weapon_pistol_source.canim": [
+240,
+"34471c4518910d25f5aac20caa636387f7a354ec"
+],
+"data/animations/weapon_pistoll.canim": [
+212,
+"10c3b569997ed88c14415f1e6c9f7f52d5f51a9d"
+],
+"data/animations/weapon_pistoll_source.canim": [
+142,
+"aaab2fa7f623cec730b8d717a57b8f2adf6cb83d"
+],
+"data/animations/weapon_pistolr.canim": [
+212,
+"f6b3f37e04a068d2f9579bd663ddc84ab17e0eb8"
+],
+"data/animations/weapon_pistolr_source.canim": [
+314,
+"cb9c30e5a5cc9aabf42d4bdff11d24e742736729"
+],
+"data/animations/weapon_ram_stealr_source.canim": [
+240,
+"6f98354454386309732eec3841e72a15f424ee01"
+],
+"data/animations/weapon_ram_woodr_source.canim": [
+236,
+"d35adb5df4555a23632a4d2ba2eefb9b1fc1f775"
+],
+"data/animations/weapon_ramr_source.canim": [
+216,
+"31aba6dd6cdd5e07552bd9ee6696892f39e08170"
+],
+"data/animations/weapon_shieldl_source.canim": [
+314,
+"7bc0adf90fd222a63e11e013b5c75ec903b22787"
+],
+"data/animations/weapon_shieldr_source.canim": [
+314,
+"36a06ee678a8c1cc3e929f374912a627e041d07e"
+],
+"data/animations/weapon_shotgun_benellir.canim": [
+108,
+"974d285fa1f448db056f40f9f59fdf516d11ec4d"
+],
+"data/animations/weapon_shotgun_benellir_source.canim": [
+160,
+"41fb299730f4f78bd87141f1840a25441dc98125"
+],
+"data/animations/weapon_shotgun_pancorer.canim": [
+108,
+"4e854979487a2ee96dbbb347530788eba74334eb"
+],
+"data/animations/weapon_shotgun_pancorer_source.canim": [
+160,
+"b197b35af4d1894cc5c5588824f6b1dca3b54847"
+],
+"data/animations/weapon_shotgun_spasr.canim": [
+108,
+"46b2149953e541c329e876e0777e3551c642aff6"
+],
+"data/animations/weapon_shotgun_spasr_source.canim": [
+154,
+"25949255134d1be053e026bff8d1483c61e2c5c3"
+],
+"data/animations/weapon_shotgunl_source.canim": [
+144,
+"5b1b3bd253d7172cad1ab9aff1e6509edc4c95e5"
+],
+"data/animations/weapon_shotgunr_source.canim": [
+144,
+"c3a576b420f8426bd6ccb28d355321de5a17192c"
+],
+"data/animations/weapon_source.canim": [
+8024,
+"3b748ecd1b6d8e852a7debb9b7a4341df684675f"
+],
+"data/animations/weapon_uzi_silencedr.canim": [
+316,
+"9d99e955190161b2b440b25c95f4389a8438b87a"
+],
+"data/animations/weapon_uzi_silencedr_source.canim": [
+350,
+"efc09cf1035c65bf90af5a2cce7c6e3699ec5de8"
+],
+"data/animations/weapon_uzil_source.canim": [
+456,
+"9c3cb8bbb5a22a5fc44260f1016ce24e9d2119a0"
+],
+"data/animations/weapon_uzir.canim": [
+386,
+"f1677a2e4169198feed5860cf209c0c3b841f6a6"
+],
+"data/animations/weapon_uzir_source.canim": [
+456,
+"ec8e548085e04bdc1794104332202edefb77b232"
+],
+"data/animations/weapon_woodbeam_source.canim": [
+247,
+"cf6c960b30c3e5e13f13f3bd5a2788abe9925fde"
+],
+"data/animations/wildboar.canim": [
+3680,
+"337d3f9b9a3484e02309fcf54ef0a872b3b17eac"
+],
+"data/animations/window.canim": [
+192088,
+"64286ff098d62cde69c7cbcf278ef2363735df79"
+],
+"data/animations/window2.canim": [
+24373,
+"1fa68ece30619a53e8debefc89ae03385bd567d4"
+],
+"data/animations/window3.canim": [
+3061,
+"dcd1dfd63dea1a593ee2ea02bfd8bd2d4bfc2ccd"
+],
+"data/animations/window_breaking_church.canim": [
+173914,
+"1b925eefd76ab4b6ae06a6e7b45715af3d2d3054"
+],
+"data/animations/window_breaking_church2.canim": [
+173958,
+"aed09d354b2918ddac72f02718117b856c86e157"
+],
+"data/animations/window_breaking_church_coop2.canim": [
+182646,
+"db822ebc067430d48811a0e6444cf90868ca2ca9"
+],
+"data/animations/window_breaking_villa.canim": [
+180683,
+"9f58168f9a9f93e31311b188a2396e145605770e"
+],
+"data/animations/wood_chipper.canim": [
+55310,
+"d07067363f77574453a9d48724d64142f1e13474"
+],
+"data-pc/textures/ak_47_commando.zip": [
+21076,
+"0eb595ac05002dfe431eca0286d01af6c6ebdcf1"
+],
+"data-pc/textures/barrel_break.zip": [
+405193,
+"2c4dabda12e552540299e21207a0bf7e5788236a"
+],
+"data-pc/textures/barrel_flaming.zip": [
+225,
+"5eb03b40881ae5c05abd22c3cb6f42820c96ea89"
+],
+"data-pc/textures/barrelflaming.zip": [
+58666,
+"6848fe4d5643902ad1d695de921139ca0dfc9a7d"
+],
+"data-pc/textures/barrier.zip": [
+215,
+"2267acd9b1c2c92ed35c7cf6a38dd19355bb7058"
+],
+"data-pc/textures/barrier_break.zip": [
+90078,
+"0af9e9a0a43eb9f66fe641c41efc48dd3ad1ec05"
+],
+"data-pc/textures/bat_explode.zip": [
+227,
+"95eba5dee1625995e3e79e9c25f6a26f34795afe"
+],
+"data-pc/textures/bat_explode_source.zip": [
+173583,
+"2b323739ccd0b7fabd02420662d9b3e7972ce0de"
+],
+"data-pc/textures/beam.zip": [
+2218,
+"e15cd43787e17dd0c79d1cd81b6667ca59d5c978"
+],
+"data-pc/textures/beartrap.zip": [
+47217,
+"f419563192f9214d37c0ac1fd1e4f262c1ed582c"
+],
+"data-pc/textures/benelli.zip": [
+3187,
+"2f94a654fe20e7058f7dc93b7f7ad83e7b9fc539"
+],
+"data-pc/textures/biggoon_source.zip": [
+286931,
+"33d2feb55931746257961a2dbb7d4d8a15ed38dd"
+],
+"data-pc/textures/bird.zip": [
+55550,
+"dc4cd3d200d3afd552023c7492ba3a46d2a5aff3"
+],
+"data-pc/textures/blood_hit_source.zip": [
+239871,
+"48551593ad3c7d1356415835adee94827939c8e1"
+],
+"data-pc/textures/bloodhit_grapple.zip": [
+242,
+"7c238ab12a10ef6f1722cf2a8a76f9fc5aab6570"
+],
+"data-pc/textures/bloodhit_grd.zip": [
+219,
+"befd3c83d5f42cf2e4998d020dba5367c7542478"
+],
+"data-pc/textures/bloodhit_gun_gush.zip": [
+234,
+"be252a3e9cf613501e434c8cf011b5ce52284640"
+],
+"data-pc/textures/bloodhit_gun_shot.zip": [
+234,
+"e137308f63cb4214850ec482abd97f5b027e0adb"
+],
+"data-pc/textures/bloodhit_knife_slash.zip": [
+243,
+"f4f5734086386d2b7e57973acb52ff4112cb2cca"
+],
+"data-pc/textures/bloodhit_knife_slash2.zip": [
+246,
+"e3e48d7220082527c631bc0f185521f24f2ddb6a"
+],
+"data-pc/textures/bloodhit_knife_splat.zip": [
+243,
+"ef68a1aad06a1bbabf60db3364e89b98ffe4bc7d"
+],
+"data-pc/textures/bloodhit_knife_splat_tor.zip": [
+255,
+"79862b8155790dd693d3a0ee7944fa45a245e3d0"
+],
+"data-pc/textures/bloodhit_rocket_explode.zip": [
+263,
+"a47e0159736fe8417ed94c79c449d19d1d4905b5"
+],
+"data-pc/textures/bloodhit_saw_gush.zip": [
+234,
+"1301198d8cffa613546242aed27781394f5cb9f8"
+],
+"data-pc/textures/bloodhit_saw_gush_tor.zip": [
+246,
+"92fd64e4081375f8ce7ab71cd76f45a570bc604f"
+],
+"data-pc/textures/bloodhit_saw_slash.zip": [
+237,
+"b5df24316415da820f2ec7055547a63f84ddf56a"
+],
+"data-pc/textures/bloodsplatter1.zip": [
+28551,
+"ee0b1b74f7cdc9b7dae2e02d542dfc9ea39f9697"
+],
+"data-pc/textures/bloodsplatter10.zip": [
+13868,
+"8f326b8f2dddef6789a5feaec035372303b355bf"
+],
+"data-pc/textures/bloodsplatter2.zip": [
+236,
+"3932d45b2fbec69f530b6e23c917d886b768ab0e"
+],
+"data-pc/textures/bloodsplatter5.zip": [
+10003,
+"7a9764f10dd36db4ea928f2e2790ccd7e5c986b4"
+],
+"data-pc/textures/bloodspray1.zip": [
+12538,
+"97fdb0dbc159c7655247707d236f1ed3f50c46e9"
+],
+"data-pc/textures/bloodspray2.zip": [
+227,
+"af2b5d24dc6898b649ec63b9e6469e7bd51eed25"
+],
+"data-pc/textures/bloodspray3.zip": [
+227,
+"5281442925b3dcbeac830e2aa594dc543c50aa72"
+],
+"data-pc/textures/bloodspray4.zip": [
+227,
+"5319bc13452c41c5c13236b62241c8e276e85f9b"
+],
+"data-pc/textures/bloodspray5.zip": [
+227,
+"da0b2cee5d678ea465b49b95e05e79b1baeb0a35"
+],
+"data-pc/textures/bloodswipe1.zip": [
+227,
+"8a1779db747603724a92d2389af45aa033b2a65e"
+],
+"data-pc/textures/boatsmuggler1_source.zip": [
+337169,
+"6b54d55730b4828098d6ddc75d0ee10513f959ca"
+],
+"data-pc/textures/boatsmuggler2_source.zip": [
+359234,
+"3ee95b97e7732cc913fe40b3d9201b4f420df9c4"
+],
+"data-pc/textures/boatsmuggler3_source.zip": [
+448013,
+"9a558dfa09880cc38ef773a7beeab9e3d80e5e22"
+],
+"data-pc/textures/bodyguard_basic.zip": [
+239,
+"990eb1c79ab4bb7f0ed560cf5d8b212d5abbfa07"
+],
+"data-pc/textures/bodyguard_source.zip": [
+899082,
+"86a55ee40ad17480a0b8ab6e2824640bb50f6b15"
+],
+"data-pc/textures/bombtest.zip": [
+75307,
+"9537799c12424ab61917b290f2242c230f011b10"
+],
+"data-pc/textures/bottlebreak.zip": [
+2765,
+"f1bef8c081915363cc8d1db34c21f6e8b0e5ecc1"
+],
+"data-pc/textures/brushaxe.zip": [
+4194,
+"b86b9688be6fd08b42c6c96922f6e7fa367a369c"
+],
+"data-pc/textures/bullet.zip": [
+1260,
+"012135ab5a6cdb40bc1bcb139da4d949b0027a58"
+],
+"data-pc/textures/butcher_basic.zip": [
+233,
+"fd0f271befedc505060d219c732ffd9dfad3bb10"
+],
+"data-pc/textures/butcher_source.zip": [
+977771,
+"6fae22f9143d640c46b4282e32ed5756b106cf94"
+],
+"data-pc/textures/button_arrow.zip": [
+8140,
+"14c6782f35059f9c5cfb1dac8fee6d1f131c216b"
+],
+"data-pc/textures/button_l1.zip": [
+3931,
+"898cb39eeb2fbb1fc59eeac768c4d6340dabc916"
+],
+"data-pc/textures/button_lt.zip": [
+2760,
+"df7d87f2ee824f71b927f74dfedaeafd53a54748"
+],
+"data-pc/textures/button_r1.zip": [
+4279,
+"d77fd8c3ea3d3b4d940eb8807587606294bc3d33"
+],
+"data-pc/textures/button_rt.zip": [
+3263,
+"64662574b673f52801ac5a99f3cb5ac42664d33a"
+],
+"data-pc/textures/button_source.zip": [
+24100,
+"3b300c177e92d7931586f2361f83b50449d68ef2"
+],
+"data-pc/textures/buttons-arrows.zip": [
+13697,
+"7c37ea1d40800f38cb29f5dcecdece80c23930b0"
+],
+"data-pc/textures/buttons-xbx.zip": [
+8260,
+"0a8b6eaf60bff543cafaf99c0185b51f199b96f3"
+],
+"data-pc/textures/buttons_xbx.zip": [
+5262,
+"6789b256e5fbf5d41bd771580321e2702ed91dce"
+],
+"data-pc/textures/candles_church.zip": [
+47483,
+"5572f33db815bb3480548e8ba3ff3fa15fb5b75a"
+],
+"data-pc/textures/candles_redlight.zip": [
+48833,
+"b2d40bde3da267aeeb80f6b3db8f192862bf4fa4"
+],
+"data-pc/textures/carbine.zip": [
+17419,
+"7f9868d353838116408a8d8644be6dda0a90d408"
+],
+"data-pc/textures/cassandra_basic.zip": [
+239,
+"6f36b41ae1445dc2e214fe44bdbab17ddf3a1e72"
+],
+"data-pc/textures/cassandra_source.zip": [
+363714,
+"45a9e11dd9791bdec65cbd13c8281922b79d9739"
+],
+"data-pc/textures/ceiling_breaking.zip": [
+202649,
+"a6c6bbfb393953632315be9aded5d0a94bfb62cf"
+],
+"data-pc/textures/cesar_basic.zip": [
+227,
+"586025124b5cfe10423fabf4d9dd599f6f2b654a"
+],
+"data-pc/textures/cesar_source.zip": [
+646095,
+"f4e540a9f1768b925221aa8d6e15173936157b3b"
+],
+"data-pc/textures/chimney_smoke.zip": [
+171130,
+"9384bc6658bbd3fdc1f5d925109cd4b956737fa0"
+],
+"data-pc/textures/church_box_breaking.zip": [
+39185,
+"6ec60b364b326a696ef4d116c8e0d8fc62a4cdd1"
+],
+"data-pc/textures/church_fire.zip": [
+683323,
+"dca513b74f771dca5ad5f494c6314f3593dd961e"
+],
+"data-pc/textures/church_tower_collapse.zip": [
+718571,
+"5169d154d07361ede25a9547a8355fd9172ed7a7"
+],
+"data-pc/textures/civilian_crowd_fg.zip": [
+22511,
+"618a68ca085b6401069435d5d08c673c67d9b010"
+],
+"data-pc/textures/civillian_crowd_fg.zip": [
+22507,
+"6a21f4e4587465d0d290ae848a5b22aaa3a3188d"
+],
+"data-pc/textures/cleaver.zip": [
+3531,
+"f18794830fe2f04b33238cf28d00db45b0db7457"
+],
+"data-pc/textures/colt.zip": [
+4688,
+"f0b72c6907603602bfc78c545b6bad8c5a533f64"
+],
+"data-pc/textures/corpsetrap.zip": [
+37782,
+"61f233cdb60d24b4a76f254d13144645ed9c54b7"
+],
+"data-pc/textures/crate.zip": [
+101455,
+"531637c54df7d4c7ad9fe8f6c3a0f7180123add4"
+],
+"data-pc/textures/deagle.zip": [
+5754,
+"821a01dba6be3b4ae6504d825b8842fcf5d754f3"
+],
+"data-pc/textures/debris2.zip": [
+41355,
+"d478c1ef21e64c53b0cb0a06f1e239ba50c83212"
+],
+"data-pc/textures/debrisfalling.zip": [
+67065,
+"1003d6060baeaf77765e211fb2e58e31055047ba"
+],
+"data-pc/textures/diablo_crate.zip": [
+65769,
+"de5a65b7d81f300614f1718165c2bfec347c97e8"
+],
+"data-pc/textures/diablo_crate2.zip": [
+110398,
+"91b98b956a0a555b529028b73a7345c45469e87e"
+],
+"data-pc/textures/dog_black.zip": [
+142432,
+"7bc8c5304a1e274b51a2954fb36e539cb4c9080b"
+],
+"data-pc/textures/dog_brown.zip": [
+144035,
+"750471853fbc0cb027511ee64fb32206b0465746"
+],
+"data-pc/textures/dog_generic_attacks.zip": [
+251,
+"475478a60ac25a0541fd0c021fc084b488e0b79d"
+],
+"data-pc/textures/dog_generic_grappled.zip": [
+254,
+"efe21df680ddda9f88070402cef259cb379d111c"
+],
+"data-pc/textures/dog_gray.zip": [
+145988,
+"62ff5cbcd9775d5753ea98e4d9a8196b5abdc78e"
+],
+"data-pc/textures/dog_lightbrown.zip": [
+145797,
+"39942be842e71035a5d368f207d56dfbd7fab1cf"
+],
+"data-pc/textures/dog_template.zip": [
+145602,
+"fff6d75c8e409947a4a7c7d3089bc02fa16bf6aa"
+],
+"data-pc/textures/dome_breaking.zip": [
+40319,
+"c370c2e98639fa28daf7d5a53c8090cbfc1d38d7"
+],
+"data-pc/textures/door_bar.zip": [
+19132,
+"c8f81f760b025e982c3d6a799beb5cd91d67c561"
+],
+"data-pc/textures/doorbreakopen.zip": [
+41114,
+"f9978f126ec9f3ae45b37eb1f83af9bcd59ac59a"
+],
+"data-pc/textures/dot.zip": [
+3313,
+"eb0afea74eca0c259a58af108a998c20e522dcfc"
+],
+"data-pc/textures/double_jump.zip": [
+10563,
+"1d337a1674f359066bb62c2b19ab83fd8b540c08"
+],
+"data-pc/textures/dove_explode.zip": [
+230,
+"110359dbd2b3f339714afc04e3026534a4c046e3"
+],
+"data-pc/textures/dove_explode_source.zip": [
+90744,
+"3f6aaf8dd10806976643a86e8d9ec523524a6c00"
+],
+"data-pc/textures/drapes.zip": [
+56306,
+"4bee938456eca7e9819bf3df0f77e0c5c9eb1549"
+],
+"data-pc/textures/dust.zip": [
+14513,
+"df06578efe76adabfeb0687d5b01d5f70704ecee"
+],
+"data-pc/textures/dustbillow1.zip": [
+22000,
+"b8343877b9a8bbe236283ae4c2d3f6222baa42be"
+],
+"data-pc/textures/dustbillow2.zip": [
+26164,
+"bb00f14f1776e02ff53dfa07eb5209e9b2d46110"
+],
+"data-pc/textures/dustcolumn.zip": [
+44893,
+"d46d3f20c4eeb34d44fb636d5e66726e02d07b38"
+],
+"data-pc/textures/dustparticle1.zip": [
+22674,
+"211ffc2751e301a00ca1012a74bb55faaf29517e"
+],
+"data-pc/textures/dustparticle2.zip": [
+20848,
+"6a958e6228936bda72a17c1d9e53bc0f5ebba9ca"
+],
+"data-pc/textures/dustparticle3.zip": [
+33432,
+"9da85475ed4fda7823998b39e9d179a59724501a"
+],
+"data-pc/textures/dynamite.zip": [
+118133,
+"aa502e22944f36f732caa29653f812f46a4ff5d9"
+],
+"data-pc/textures/dynamiterock.zip": [
+469446,
+"b53557f525ac8708bc98656eab9bcf096fd4eb69"
+],
+"data-pc/textures/electricity.zip": [
+40900,
+"8feb27777dbd455eb6625fe355f9c1eff8693c54"
+],
+"data-pc/textures/emark.zip": [
+3179,
+"cf526737a2393c70e5e0229c86e00e9ec61d8e42"
+],
+"data-pc/textures/explosaion_bigfire.zip": [
+247,
+"495a77f0b951d76fff7e7b8c53b828da4798e209"
+],
+"data-pc/textures/explosion_bigfire.zip": [
+289736,
+"2b439e73131a1eefe4c0160545ec062c55db3d94"
+],
+"data-pc/textures/explosion_bigfire_horizontal.zip": [
+276,
+"7dd56cd86e3500d90d690fdbda7071d70c28ce3f"
+],
+"data-pc/textures/explosions_source.zip": [
+337241,
+"74cdcf232c30d0f0034e19e66b00672abcc228ef"
+],
+"data-pc/textures/explosive.zip": [
+165573,
+"3d0e6aeaffb2287ac0e38f4a54f6ed83c61bf050"
+],
+"data-pc/textures/explosive_barrel.zip": [
+10134,
+"3088ffe71bfa7e580e1357935e71a88e16a97b4b"
+],
+"data-pc/textures/fake_butcher_panther_source.zip": [
+702652,
+"5763470ba2dc48397880e0cea29d141cf10d276f"
+],
+"data-pc/textures/fakebutcher_basic.zip": [
+245,
+"0d7eb082d0c38bc4522fc4f1f5cf0a866c62c6eb"
+],
+"data-pc/textures/fakebutcher_source.zip": [
+928656,
+"89bf824a3fd4ad23120364545ac45cc85f9bfdb6"
+],
+"data-pc/textures/falcone_basic.zip": [
+233,
+"96802fc1c930cfcf039d9bccc5a13535d93e3878"
+],
+"data-pc/textures/falcone_source.zip": [
+758922,
+"85b48b4acca18ef95ac26b2d485f37c65a9f2c4c"
+],
+"data-pc/textures/fall_hazard.zip": [
+38361,
+"0e9653108a54d2f35c5eaf92f5f16a30daf3b761"
+],
+"data-pc/textures/fatbiker_basic.zip": [
+236,
+"fdfdf4682408aabfff674e41620ded08e1fc5c53"
+],
+"data-pc/textures/fatbiker_source.zip": [
+877201,
+"3f280dac5f1f86f97b5c045a69cb092304b3f160"
+],
+"data-pc/textures/female_citizen_1.zip": [
+231,
+"c4e645be300417eafda2f7cf44303f3c3b283e8d"
+],
+"data-pc/textures/fire.zip": [
+12096,
+"e3f35d7ef2fd5d6b575be1a6f60a0d8193039b05"
+],
+"data-pc/textures/fire1.zip": [
+287300,
+"8550a29afaa6730b9fc13602af1569f9cf167b05"
+],
+"data-pc/textures/fire2.zip": [
+209,
+"d0f7103d596eec26dd84cab885b142b8429ce81b"
+],
+"data-pc/textures/fire2_right.zip": [
+227,
+"63b88a163931891775d55231530cdb96df2d5556"
+],
+"data-pc/textures/fire_new.zip": [
+8279,
+"f38bc32fe538acafcdb998fcfd55afb9e8427c7e"
+],
+"data-pc/textures/fire_source.zip": [
+714594,
+"85b0ce1f89cc454a36dc5a16d1301d9cafe3d2db"
+],
+"data-pc/textures/fire_test6.zip": [
+684179,
+"ab0451a616aa0983344dc5e960af9adacccdc93b"
+],
+"data-pc/textures/flames.zip": [
+78988,
+"15103953d2d8d8f0c371115f1f8d4ccdab1f6547"
+],
+"data-pc/textures/flaming_barrel.zip": [
+19156,
+"a5b0adc128ab123bcae7e0240d90ce2b40844130"
+],
+"data-pc/textures/flaming_barrel_rusted.zip": [
+26662,
+"1c8832b8ad1f055a49a017b570136d4ba8726a23"
+],
+"data-pc/textures/french_door_breaking.zip": [
+59385,
+"1e4cfb3b8ed07430bb5947a82ba1383586ca64e9"
+],
+"data-pc/textures/ft_base.zip": [
+62319,
+"33c575699aa285e6bc49e8490cbd5e135823e2c8"
+],
+"data-pc/textures/ft_base2.zip": [
+39658,
+"c21a690d2fc804bf27a350f586e1b0659ad128fc"
+],
+"data-pc/textures/ft_base2_resized.zip": [
+19992,
+"fac96f64d0034ae40528fb853ad361475f45e820"
+],
+"data-pc/textures/ft_base3.zip": [
+40497,
+"698622a7d08a5622c38e6cbb6797b60ede2a4671"
+],
+"data-pc/textures/ft_flame.zip": [
+15809,
+"cd56ce587428a7d2311b8fb3f9b3af500d38545e"
+],
+"data-pc/textures/gargoyle.zip": [
+8159,
+"92481798c0b2979018e2b6bf1abfed1a890c54fb"
+],
+"data-pc/textures/gimp_basic.zip": [
+224,
+"e55a2919f4ea6386245e9f8505813b8e81b168f8"
+],
+"data-pc/textures/gimp_basic_slobber.zip": [
+248,
+"0e29b9da5f96a7233a8c14112833635fba18dc58"
+],
+"data-pc/textures/gimp_cage.zip": [
+33813,
+"75aff38f49434aaf9406751a997792e4a0911499"
+],
+"data-pc/textures/gimp_source.zip": [
+684045,
+"57cc9d14a8d73ed31f7cf3c9eb92d7926366e350"
+],
+"data-pc/textures/gimp_teddybear_3.zip": [
+259014,
+"db62809ce150cf65547ec1e53a8e64a3fc473120"
+],
+"data-pc/textures/girl_biker_blondeleather.zip": [
+236943,
+"dddfa2177603dd259ecaefd2ee7276d62f0cf01d"
+],
+"data-pc/textures/girl_bo_attacks.zip": [
+239,
+"c92d6714904a39a999795a0dda58f53c99d4aadb"
+],
+"data-pc/textures/girl_bo_basic.zip": [
+233,
+"53e1921374a6ec3ae02c5490bfdb0a351aff7090"
+],
+"data-pc/textures/girl_bo_grappled.zip": [
+242,
+"eedae7f9076a97b0891a1c9e175da1ed441d7e68"
+],
+"data-pc/textures/girl_bo_grappled_ground.zip": [
+262,
+"1b291d00948e1f4ace572fa572107e6220bdcfae"
+],
+"data-pc/textures/girl_bo_hits.zip": [
+230,
+"8d5d21eb917897f4b047037a7f842c7a22b32471"
+],
+"data-pc/textures/girl_bo_source.zip": [
+312236,
+"e7bc89420fa5e9d3933040614cb89e1a312803a0"
+],
+"data-pc/textures/girl_civilian_blondenew.zip": [
+211832,
+"7f57c3837e3b753926c51e8f5dfcf7ce7c988aaf"
+],
+"data-pc/textures/girl_civilian_dancerblonderedpink.zip": [
+216159,
+"4dbef6aa98874e5f0b725681bc05f8b82ccd95d5"
+],
+"data-pc/textures/girl_civilian_redheadgreentop.zip": [
+211238,
+"b77da1b1dcd2456a28f3310c0b87b14e26f9a54f"
+],
+"data-pc/textures/girl_civillian_browntankjeans.zip": [
+196581,
+"9b0bdc3f23693f75e71f08609caadc2e4d728284"
+],
+"data-pc/textures/girl_generic_idle.zip": [
+245,
+"c4f841d33f408b3276da29c2422f18bca1643ffc"
+],
+"data-pc/textures/girl_mob_blondebrownsuit.zip": [
+189279,
+"ddb0bd154792aa717361525abe27460b9a4a25eb"
+],
+"data-pc/textures/girl_mob_blondegreysuit.zip": [
+198002,
+"e8169d10d17629625567887ddd967f629d77756e"
+],
+"data-pc/textures/girl_template.zip": [
+320907,
+"d615ada19f7b3805d7b8f90ea522b2d014dc7a83"
+],
+"data-pc/textures/girl_thug_brownbikinipurple.zip": [
+173563,
+"9b747d7c166598a09f24a97fd3eee55d354997bc"
+],
+"data-pc/textures/girl_uzi_attacks.zip": [
+242,
+"661df0134d66193d3d3ac0501a7ed2b32deda1a1"
+],
+"data-pc/textures/girl_uzi_basic.zip": [
+236,
+"abc1f78244348989c184a4a0146c5cdcf3de1e9f"
+],
+"data-pc/textures/girl_uzi_grappled.zip": [
+245,
+"12af684e253f713e4586fe6a9193cf880b9cc9ca"
+],
+"data-pc/textures/girl_uzi_grappled_ground.zip": [
+265,
+"0aae04f59fc4fc8fdef4efa1ba1ad5ada97d9471"
+],
+"data-pc/textures/girl_uzi_hits.zip": [
+233,
+"2fc9d61989498860d002ca2d89dac631ad463717"
+],
+"data-pc/textures/girl_viper_hot.zip": [
+228204,
+"c90e55185a5fb5b2594e72adb83262a5f1529f6d"
+],
+"data-pc/textures/girl_viper_poison.zip": [
+231115,
+"16f75f35d2d34f4dfaba513e002fc7db59df07b3"
+],
+"data-pc/textures/glock.zip": [
+5032,
+"c011b5d1609efd4298c6124766a8eede05c7e6be"
+],
+"data-pc/textures/goon_weapon_source.zip": [
+158925,
+"772a5ae0f1059191e78ca708a58631058cb5edc0"
+],
+"data-pc/textures/grass.zip": [
+20992,
+"20c3b2ffa365139c4e2170fcd144a3cae071633d"
+],
+"data-pc/textures/grass2.zip": [
+169006,
+"630a11970759426fa880eed344094d8fc6d92c55"
+],
+"data-pc/textures/grass3.zip": [
+135768,
+"109de0ab8396c818078789c0dc2e83387d7c43d7"
+],
+"data-pc/textures/grenade_blast.zip": [
+222,
+"a8c535507d5718c173e9126fac5e63cf9f82297d"
+],
+"data-pc/textures/grenade_pickup.zip": [
+79622,
+"8f1981def4c114c4be526834c07de36c9948c11a"
+],
+"data-pc/textures/grenadeexplosion.zip": [
+240,
+"98351d5823c574c0bdf223fd3fe9f5c72437c232"
+],
+"data-pc/textures/grenadeexplosion3.zip": [
+546222,
+"fe15e0972dc5a1206908737017c3ca235934e15f"
+],
+"data-pc/textures/ground_pound.zip": [
+219,
+"a0456788703c48ce139b21e955df970d83340445"
+],
+"data-pc/textures/ground_pound2.zip": [
+231,
+"b27c07a082b83136ac00eb915e42710a6715a4ec"
+],
+"data-pc/textures/ground_pound3.zip": [
+218662,
+"e8bee1db2988fe70f0700c46b192f3cb20c38389"
+],
+"data-pc/textures/gunfire3.zip": [
+41993,
+"3eade4d853e59c240fc7480635ecbd759c5ef070"
+],
+"data-pc/textures/halps.zip": [
+2752,
+"6c5cd727f33753f6a8086d4b5d22f3be148a7b16"
+],
+"data-pc/textures/hazard.zip": [
+49239,
+"f8a1fc2f717d67b4d27b78eef1a8e7cafe73b048"
+],
+"data-pc/textures/healing.zip": [
+8598,
+"8858de7c840a1bd8ac864f2d23a969d7251029b9"
+],
+"data-pc/textures/health_pickup.zip": [
+233,
+"73a8a793f42d83bef88c5ba5374db09b951e7528"
+],
+"data-pc/textures/heli_basic.zip": [
+250858,
+"69c3403da67fddad8dfd345f2f6b29ba1a3398a9"
+],
+"data-pc/textures/hermoso2_source.zip": [
+267264,
+"bfc2d18f7e819dfa4c79847d633b79efaaf966e6"
+],
+"data-pc/textures/hermoso_source.zip": [
+450172,
+"ddc3f1f5645833ab00ec536a92a2aa92410de768"
+],
+"data-pc/textures/hermoso_variation_basic.zip": [
+252,
+"7009eec846c3180c1c20ceb69e64446d47eb0f21"
+],
+"data-pc/textures/hitsplash.zip": [
+67459,
+"a8a8c11a14dda86bc0db68912af5e6b47c733545"
+],
+"data-pc/textures/hitsplash2.zip": [
+42547,
+"3cd3b967f3f83db6d79af6cb761ae3e14378fa3f"
+],
+"data-pc/textures/hosperos_basic.zip": [
+506255,
+"63e4984e69a366f57cce95d833ea59754a51b6ab"
+],
+"data-pc/textures/item_barrel.zip": [
+4389,
+"55faa5c6eb7fe1536cce59b26cfbb799d45d8e60"
+],
+"data-pc/textures/item_flamethrower.zip": [
+35567,
+"4ac006acfae75ed42160a59bdfed06888c6b3301"
+],
+"data-pc/textures/item_flashbang.zip": [
+1290,
+"fae3ed521775cc318483d9d48e119027ba8b95ee"
+],
+"data-pc/textures/item_grenade.zip": [
+4365,
+"f4dd4e79b997abe3ecfd015f334f73c3f787f1d2"
+],
+"data-pc/textures/item_grenade_enemy.zip": [
+1525,
+"33ae8718c039dbd5cb5f6bd405a65710be207ade"
+],
+"data-pc/textures/item_grenade_enemy_jeep.zip": [
+1567,
+"5cedf47907b8588d7c43a94d948ffaa7be136b85"
+],
+"data-pc/textures/item_grenadelauncher.zip": [
+152230,
+"b60391f873cbebaf0084c724abeed773866fae3b"
+],
+"data-pc/textures/item_machete.zip": [
+3699,
+"9cad63cbfadfe1c87b006c2ce199cd7fa7c283c0"
+],
+"data-pc/textures/item_minigun.zip": [
+50045,
+"c43edaa5d0e0d2d1fefba65c07137ec904051f0f"
+],
+"data-pc/textures/item_shotgun.zip": [
+230,
+"98d50c46264275c3c5ab32a90b26bf43f615fabe"
+],
+"data-pc/textures/item_sword.zip": [
+2872,
+"31d23ba2d8b4f029b9368095f57b81bf5abb3f5f"
+],
+"data-pc/textures/item_uzi.zip": [
+218,
+"c198451a81633f7b2e77c9bc597a26de979ae65a"
+],
+"data-pc/textures/itemsteamventleft.zip": [
+20267,
+"3d328bddb3ab4a570385a5ba5e526aaf8a1980d0"
+],
+"data-pc/textures/itemsteamventright.zip": [
+20277,
+"005635af30a8127c42098a1f148109bb6c33a781"
+],
+"data-pc/textures/itemsteamventup.zip": [
+20247,
+"8e874615cd01d1bb02f1739eea51855f2afdbfbe"
+],
+"data-pc/textures/jeep_basic.zip": [
+224,
+"88f858107eb2ecc3042790e24dc632fa3767e30f"
+],
+"data-pc/textures/jeep_source.zip": [
+284567,
+"add57fe4de2cbce31efbbc754f8f6e807f3d7acd"
+],
+"data-pc/textures/jumpsplash.zip": [
+3997,
+"c48889072409c94c86709e7125d924243d8c2f15"
+],
+"data-pc/textures/jumptrail.zip": [
+6565,
+"393c7abfb1c9114007839a3b115dbb08506dd4f1"
+],
+"data-pc/textures/knife1.zip": [
+2398,
+"1080586e327acc3e2271c06670beee89d0ad5646"
+],
+"data-pc/textures/knife2.zip": [
+2332,
+"13748e8446e1db613736100c860b3dd1df3fb796"
+],
+"data-pc/textures/knife3.zip": [
+1897,
+"4f80534d942878af5b713bddb0b45fc979254713"
+],
+"data-pc/textures/knife_spark.zip": [
+8062,
+"c349cdad44281fb7696e351582c0ec71da817836"
+],
+"data-pc/textures/large_fists_attacks.zip": [
+251,
+"a0a60a2340e6d3706aeeefbadd977b3b1da5b737"
+],
+"data-pc/textures/large_flamethrower_attacks.zip": [
+271,
+"9aeb89e549e9349bf94c217ef5de188c191568af"
+],
+"data-pc/textures/large_flamethrower_basic.zip": [
+265,
+"5f7b16d203512e9b3f9a4f3a92c3d23852c187af"
+],
+"data-pc/textures/large_generic_attacks.zip": [
+246,
+"e8ca89eed8358ff5b1c6428a45303d8b3bf5257c"
+],
+"data-pc/textures/large_generic_basic.zip": [
+251,
+"9c72fdb8dceee3eccabbe1bea9dfec1d8cfe8a1f"
+],
+"data-pc/textures/large_generic_grappled.zip": [
+260,
+"f934680bb18056e3d77061c4dd5793aa0a831dde"
+],
+"data-pc/textures/large_generic_inactive_states.zip": [
+281,
+"d9998b5803fbfbeeeaaad919236168d64da1b375"
+],
+"data-pc/textures/large_generic_jeep.zip": [
+248,
+"31ad91e75e2bf214b5b48738668662793babd458"
+],
+"data-pc/textures/large_grenade_attacks.zip": [
+257,
+"b30361caa2969d7feaa99b70937d6fe76b1295c3"
+],
+"data-pc/textures/large_grenadelauncher_attacks.zip": [
+281,
+"3250cbfc611041d96ab14aead5408f9983657dfa"
+],
+"data-pc/textures/large_grenadelauncher_basic.zip": [
+275,
+"80394f39f56eb4ae0f90372f5890f6ee579b9a21"
+],
+"data-pc/textures/large_minigun_attacks.zip": [
+257,
+"5817df5f15b4973d7c76ffe0a31374bdd313fac6"
+],
+"data-pc/textures/large_minigun_basic.zip": [
+251,
+"1508466e2350532b5e4f4a9db2706ca12ffe7384"
+],
+"data-pc/textures/large_ram_attacks.zip": [
+245,
+"3e6e8cb41ce9900913af7f67c145b6effed1c736"
+],
+"data-pc/textures/large_ram_basic.zip": [
+239,
+"cc7176a33bdc8f5a0016bf7db4681c52a10659be"
+],
+"data-pc/textures/large_ranged_attacks.zip": [
+243,
+"dd35184f891d97bc164fc676a6aece3efd683bc1"
+],
+"data-pc/textures/large_shared_grappled.zip": [
+257,
+"67f84c59293c436a8d614aa5e89ef834cdd5913d"
+],
+"data-pc/textures/large_shieldbaton_attacks.zip": [
+25004,
+"d8797b3d9df4dba5bf1027e2f8546a7ed3431651"
+],
+"data-pc/textures/large_shieldbaton_basic.zip": [
+263,
+"726c62e220fdce9e0668deceb6472e1d2e49e600"
+],
+"data-pc/textures/large_shieldshotgun_attacks.zip": [
+459081,
+"1e99bb52f0065140abd87a73a58cb621be3fa254"
+],
+"data-pc/textures/large_shieldshotgun_basic.zip": [
+269,
+"585093c956652e1efd4b6eebccb88eea6b308ecf"
+],
+"data-pc/textures/large_template.zip": [
+778853,
+"6e97f25fa6343115c88fd1a84a5bb5472121ccbb"
+],
+"data-pc/textures/left_trigger.zip": [
+11547,
+"80503e73edb82b4603d66bb1d62f8b01e7110ff2"
+],
+"data-pc/textures/left_trigger_1.zip": [
+11552,
+"401b240ae2f6c61ee54473230f4baf82eded469e"
+],
+"data-pc/textures/left_trigger_2.zip": [
+13126,
+"23fc16c1de4d70ac8f002a093dc338565b577259"
+],
+"data-pc/textures/livewire.zip": [
+155551,
+"2a93aaa7f679c9ec74e53a17c1e9171fb222b78e"
+],
+"data-pc/textures/livewire_ground.zip": [
+286131,
+"6214477f58c3cffed5f00dbd1a9e4d5493bba5b0"
+],
+"data-pc/textures/lrg_biker_baldvest.zip": [
+747027,
+"39dac5d305aef8447cf8082f2db64508cde31869"
+],
+"data-pc/textures/lrg_civillian_buzzcut.zip": [
+796532,
+"75c754e7929c2572858e53a513a2f8db215f9010"
+],
+"data-pc/textures/lrg_club_blndfroredshirt.zip": [
+669007,
+"6b7f047bf1a41d3c475224de65c4e95463e95dd5"
+],
+"data-pc/textures/lrg_club_browntanshirt.zip": [
+697838,
+"8042cb5afebb17d8c9560c331199584951b32df5"
+],
+"data-pc/textures/lrg_luchador_bald_creamsuit.zip": [
+673705,
+"47963d84f8e98afd946aaa500af22192785e7d26"
+],
+"data-pc/textures/lrg_luchador_masked.zip": [
+699240,
+"ebd9b41cfd38896cad8f33fa44d62179cf63bf59"
+],
+"data-pc/textures/lrg_mob_baldblksuit.zip": [
+647475,
+"dafcc8b616b132f1cef482634ddb1f94da437fde"
+],
+"data-pc/textures/lrg_mob_baldsuit.zip": [
+646775,
+"e5aad82760e69d05368e7d3736d9fe1317be28b0"
+],
+"data-pc/textures/lrg_mob_baldsuit2.zip": [
+651602,
+"89e971cf9cc768d6c2e06644141c3cec66802d00"
+],
+"data-pc/textures/lrg_mob_blkwingsbluesuit.zip": [
+654615,
+"297f82de148d2ee3afd853bf69fed872a382154a"
+],
+"data-pc/textures/lrg_mob_jeffnavysuit.zip": [
+536241,
+"597604993649275e9422e693b20c7edbe7a47ba9"
+],
+"data-pc/textures/lrg_mob_new.zip": [
+661953,
+"4e67b80654271afc91e7c140c357c83b233bf339"
+],
+"data-pc/textures/lrg_security_browntanshirt.zip": [
+625762,
+"88ec132405dc76d8ebc340c2d5208f0991b40d84"
+],
+"data-pc/textures/lrg_security_orangegreencamo.zip": [
+781522,
+"87af42166fd6c7be00fd24eff65a88eba422f729"
+],
+"data-pc/textures/lrg_soldier_source.zip": [
+770204,
+"2e51f18ef0998dfaf6e12046fd58c77a1e2ba9db"
+],
+"data-pc/textures/lrg_swat_blkhelmetgoggles.zip": [
+677670,
+"18c8a0a70eb0105cd38a054923927c33e46fe6d6"
+],
+"data-pc/textures/lrg_swat_blkmask.zip": [
+637028,
+"a7b0a05a8184824704d46769dd3ab6dfbcc8c883"
+],
+"data-pc/textures/lrg_swat_flamethrower.zip": [
+633605,
+"4d9f0eaa5b1322dfd9f561978c11b0541b1decba"
+],
+"data-pc/textures/lrg_swat_hatsmallhead.zip": [
+644876,
+"135f85ca771f4fa1fc34fc00b902212bb71d8f67"
+],
+"data-pc/textures/lrg_swat_source.zip": [
+256747,
+"27f39c17d04b9dd7b4c2477d727e753f4e7f5879"
+],
+"data-pc/textures/lrg_thug2_source.zip": [
+242,
+"8498e088dc446c00f8d6a91b021b2dc04bec5884"
+],
+"data-pc/textures/lrg_thug_bald.zip": [
+652258,
+"04494ec258ad74cfa8383aac8e1886571f107c05"
+],
+"data-pc/textures/lrg_thug_blkbrwnshirtblkvest.zip": [
+718299,
+"a0aed1e9545fcde7660f6c39a28f6f3694ee3401"
+],
+"data-pc/textures/lrg_thug_blonderedshirt.zip": [
+761622,
+"ce74ca9c703a3705516cc1d8b22f5ccd733fa8a9"
+],
+"data-pc/textures/lrg_thug_brwnfrograyshrt.zip": [
+721162,
+"d14460f54516d852e076cddd204839955be77156"
+],
+"data-pc/textures/lrg_thug_mohawkorangeshirt.zip": [
+747123,
+"5b7e05daff89d825e6a96445f6a51f44ada8508a"
+],
+"data-pc/textures/lrg_thug_source.zip": [
+289271,
+"de83300dcc6db05e2b0364bceb07e7c4a32a5bf8"
+],
+"data-pc/textures/lrg_viper_baldtattoo.zip": [
+593739,
+"efbdfa6cf2ec9a3abd81a578ac8820b9cc1a50ba"
+],
+"data-pc/textures/lrg_viper_brownundershirt.zip": [
+687179,
+"833ba55a5ce7dbb20d11ee5196b9f75947ed2f44"
+],
+"data-pc/textures/lrg_viper_headtattoo.zip": [
+755452,
+"adf08e882b11a4aacff424003034c0f84720e529"
+],
+"data-pc/textures/lrg_viper_redhatundershirburn.zip": [
+659703,
+"4643046271d053b98bf44b082bf730e7a495ae21"
+],
+"data-pc/textures/m16.zip": [
+18837,
+"34a99cab3708061a03d28944dd9f4b8845470a67"
+],
+"data-pc/textures/mafia1_source.zip": [
+449898,
+"31a777cd20ed4d09744e751c0c9eb72f217f0493"
+],
+"data-pc/textures/mafia2_source.zip": [
+372954,
+"ca9eab71cfef6343444abd033a0d75900467a2a6"
+],
+"data-pc/textures/maskedbutcher_basic.zip": [
+4182,
+"e7829123e7e3b59e9a29457941114727f232bbfe"
+],
+"data-pc/textures/maskedbutcher_source.zip": [
+729433,
+"ea609aefc6174b0853c7d2a13bab974debcc69c5"
+],
+"data-pc/textures/meatgrinder.zip": [
+69411,
+"5d332c106ec53686706147fb05b656f4bc0f7dff"
+],
+"data-pc/textures/meatgrinder_cold.zip": [
+17974,
+"91751a9763fb2ade0d6411f91e05bb7a8ac291a4"
+],
+"data-pc/textures/meatgrinderbloodspray.zip": [
+246,
+"8b34af96c10952eab9911acab05bd7688f15981e"
+],
+"data-pc/textures/meatgrinderfx_source.zip": [
+411414,
+"afffab086920b876e4f254294b8d491134683d1b"
+],
+"data-pc/textures/meatslab.zip": [
+107438,
+"8e420d1cb0c885e28779cea7e523ef99acf08798"
+],
+"data-pc/textures/med_ak-47_attacks.zip": [
+245,
+"22deea60e6603e64ca069cb2153cb8b7b1869dff"
+],
+"data-pc/textures/med_ak-47_basic.zip": [
+239,
+"7b5e085e99d3fba1913b99f337315a5867f21273"
+],
+"data-pc/textures/med_baton_attacks.zip": [
+245,
+"d9f2a6d1ba19bb1cfb899010e845fd195dc4bef6"
+],
+"data-pc/textures/med_biker_baldjeanjacketblkpnts.zip": [
+251121,
+"fb52b100865249b6512c0c9759a3a6091a376ff1"
+],
+"data-pc/textures/med_biker_bandanagreenundershirt.zip": [
+221068,
+"2b1482cb64a54a58341c871413969eee3d829c3e"
+],
+"data-pc/textures/med_biker_blackundershirtshades.zip": [
+208186,
+"dc0d7dfbf08b7e90ef0a0a2e65f032cd73cc1005"
+],
+"data-pc/textures/med_biker_blondeheadband.zip": [
+282018,
+"cc4cb89fbfa1302cf9120dc06bdfc88ddcc9cb7f"
+],
+"data-pc/textures/med_civilian_crowd_bg.zip": [
+15210,
+"6e4d18269e72babd01f0a5744832d77ef72356d8"
+],
+"data-pc/textures/med_civillian_blackguytanshirt.zip": [
+224513,
+"ef19d1d1e8c161f4d76910f98213dbada562fab5"
+],
+"data-pc/textures/med_civillian_blackshirt.zip": [
+188247,
+"b3131bf2ce122c33d6bab6a1b03049bb73cb6a43"
+],
+"data-pc/textures/med_civillian_blackshirtchainjeans.zip": [
+193102,
+"798d479424c9734656cc5b91e6462e961c2fcf4e"
+],
+"data-pc/textures/med_civillian_blktanshrtgrnpnts.zip": [
+225988,
+"3b2933ecdfd3fcaf3be8e93f89abd1ab4c107cb7"
+],
+"data-pc/textures/med_civillian_crowd_bg.zip": [
+15211,
+"59753fa2ee8e4ce4adccd5b2beabe4e54a2ae882"
+],
+"data-pc/textures/med_civillian_crowd_bg_2.zip": [
+13228,
+"6a29e89714ccca23f20d2748c32fa8a22acd92d0"
+],
+"data-pc/textures/med_club_blkblkshrtjeans.zip": [
+222922,
+"c9dbce87cfda94aaf16993c8bb8fdc3d6e7bd814"
+],
+"data-pc/textures/med_generic_attacks.zip": [
+251,
+"cf3c22c50b38d7bcf9a6d5e184ad9d4877a10886"
+],
+"data-pc/textures/med_generic_basic.zip": [
+245,
+"9b539377530cb1c461222cce7d77f8c519019e96"
+],
+"data-pc/textures/med_generic_basic_inactive_states.zip": [
+1418,
+"51840fc8446f6425cb5149ea5a76836379e7386d"
+],
+"data-pc/textures/med_generic_entries.zip": [
+251,
+"87b9f7f43d53b61ee1d5a8da75019fe1966c2059"
+],
+"data-pc/textures/med_generic_grappled.zip": [
+243,
+"d7d0bb46e40ebae5b14b04f7ec9ed2ee623a2d27"
+],
+"data-pc/textures/med_generic_hits.zip": [
+53884,
+"fe8916bea16d301da8ddad9a071e494371ee2245"
+],
+"data-pc/textures/med_generic_inactive.zip": [
+243,
+"de9d720341c2ea80cf66cd36101cd4529b9fb0ca"
+],
+"data-pc/textures/med_generic_jeep.zip": [
+231,
+"dc218e3fd34e370604a08e55b78c0aca56462e5d"
+],
+"data-pc/textures/med_generic_jeep_grenade.zip": [
+266,
+"e4ea12608088f9512a227c6bc13a12a677a1bcb9"
+],
+"data-pc/textures/med_generic_jeep_rocket_launcher.zip": [
+6885,
+"61c285d673b95e16cb6bcb19d1f9892fdce7b645"
+],
+"data-pc/textures/med_generic_source.zip": [
+87667,
+"3919323e968425ceb98530d12b9d0eee9b36afaa"
+],
+"data-pc/textures/med_grenade_attacks.zip": [
+251,
+"170ae802a8783c1db927700f8731d41ac97eeb2f"
+],
+"data-pc/textures/med_gun2hnd_attacks.zip": [
+251,
+"d9c60dba59e3426f3c69739a957e16b8b4fe0e91"
+],
+"data-pc/textures/med_gun_attacks.zip": [
+239,
+"dd46ee99bfd0d32db9f8c3bf09fd11afc5c9aa69"
+],
+"data-pc/textures/med_gunbaton_attacks.zip": [
+254,
+"60d28a6f8529c8fc3e5dd5c9df24c3d083a2caaf"
+],
+"data-pc/textures/med_knife_attacks.zip": [
+234,
+"dc2382814675ca314690735c3f3063fefba020aa"
+],
+"data-pc/textures/med_machete_attacks.zip": [
+28134,
+"647b1a3b33d3cc3d09fa232b53d6d5d38f0b42b0"
+],
+"data-pc/textures/med_machete_basic.zip": [
+245,
+"62a3527ea3d50c1402d5d856794f5f98dc332219"
+],
+"data-pc/textures/med_machete_specials.zip": [
+243,
+"4f1304db421583b9d5df62f336f6b7fae724460f"
+],
+"data-pc/textures/med_mob_blkstachebrnsuit.zip": [
+203336,
+"fffe31207cb5b58d7e3bfd498d7d86d3ea4d0734"
+],
+"data-pc/textures/med_mob_blondbluesuit.zip": [
+224185,
+"e18e94521d8c75d3e118a1681dd336c59eed3141"
+],
+"data-pc/textures/med_mob_blondbrwnsuit.zip": [
+207410,
+"11254e2236858a5a54e91189e1bf4ece8eb1737c"
+],
+"data-pc/textures/med_security_beretstache.zip": [
+321290,
+"359100a61067eeb9c76b7a3688b8db910f8f12f6"
+],
+"data-pc/textures/med_security_milithatpointnose.zip": [
+319575,
+"8166319c53a9cdd93fde89d25f02a70980c79db9"
+],
+"data-pc/textures/med_shared_basic.zip": [
+241,
+"d4031ae774b3bc49e95bc3f5b4f60ff52cc49674"
+],
+"data-pc/textures/med_shared_grappled.zip": [
+250,
+"050cddd75116e5be5214df2ff1ff121939b3ee8d"
+],
+"data-pc/textures/med_shared_grappled_ground.zip": [
+267,
+"531a819e6528f0716a378613d2d28f414ab5c84a"
+],
+"data-pc/textures/med_shared_hits.zip": [
+3349,
+"9dd1865e050f88d4aba6e817987d504805c226ca"
+],
+"data-pc/textures/med_swat_blackmask.zip": [
+198841,
+"0ada7519d0a2a21ad37dd51c36ebda09cbd00fce"
+],
+"data-pc/textures/med_swat_hatammovest.zip": [
+217276,
+"3dd94c23608582207f016387a5d3a6ceab5f2ee6"
+],
+"data-pc/textures/med_template.zip": [
+252026,
+"6c13ddba7dc3f1794936a059d2b205ed5a4d75e8"
+],
+"data-pc/textures/med_thug_baldyellowshrt.zip": [
+230934,
+"a10d1fbc68e5ce3370c219c56e70fdd45bb2a4b8"
+],
+"data-pc/textures/med_thug_beardyellocamo.zip": [
+257771,
+"48b5bfb95b7a42bbdc704553300cd4194ff17cf4"
+],
+"data-pc/textures/med_thug_blondredshirt.zip": [
+232144,
+"cc71802f520d78afd16839ab63bb1ef6200de986"
+],
+"data-pc/textures/med_thug_green_pinkshirt.zip": [
+237007,
+"790eae5487b5d25c29f9782f7a8310a68eedb032"
+],
+"data-pc/textures/med_thug_greenhatblkshirt.zip": [
+224645,
+"9be2c35eb66dac21e72e08a64d4d6859457c2892"
+],
+"data-pc/textures/med_thug_hermoso.zip": [
+259407,
+"f07a77c8da5bbad8115f42887248aa44133fbe3b"
+],
+"data-pc/textures/med_viper_blackguybandanna.zip": [
+241853,
+"22c0a95fcb14a62f061cb3366702d4e3ceddb718"
+],
+"data-pc/textures/med_viper_blackguytanshirt.zip": [
+324736,
+"136976ee351db8c846c414c40ca6f992579e45a2"
+],
+"data-pc/textures/med_viper_blackundershirt.zip": [
+296413,
+"2fda723b1867cf41a457c7eb09d4c9b024950648"
+],
+"data-pc/textures/med_viper_blondjeansvest.zip": [
+256792,
+"076115e00fffb1302535734e0ef8788ec5fff4e0"
+],
+"data-pc/textures/med_viper_brnfrojeanvest.zip": [
+341518,
+"78416764726d553bc45eec1dfaf79ac451c6e8a5"
+],
+"data-pc/textures/med_viper_goatee.zip": [
+311275,
+"309cee6dd9a50afdae83ad2f94906dc0948d9e85"
+],
+"data-pc/textures/med_viper_longhair.zip": [
+315404,
+"8fc97e5dc66e50dbd6ae3b4cf3d8cc40cead7b2d"
+],
+"data-pc/textures/med_viper_tupac.zip": [
+221401,
+"99bfadaaffdd66649e2b719f5f281e13cb319613"
+],
+"data-pc/textures/mello.zip": [
+209,
+"16d827f00f3d1ea18b3c7defa8d36c336b5500a9"
+],
+"data-pc/textures/mello_source.zip": [
+267886,
+"e667170f89a0d05434bff8894d4844f198119959"
+],
+"data-pc/textures/mine.zip": [
+180608,
+"0bac543a35d93cfd15d644ffe8435f4ed488a627"
+],
+"data-pc/textures/minigunfire.zip": [
+41376,
+"35b48f18901293ea357e17479c073fe6323d7218"
+],
+"data-pc/textures/mp_window_source.zip": [
+231768,
+"c7b296fefa9dc5d4a11f5b0da98a8479e9faa833"
+],
+"data-pc/textures/new_head2.zip": [
+221,
+"81db23708a83c14460b569398dd6c538433e8fbe"
+],
+"data-pc/textures/newhead.zip": [
+215,
+"01cd7d341a2a4106cd00d47b6ee53fc6782b0bac"
+],
+"data-pc/textures/oildump.zip": [
+189113,
+"d0a2555a362432d03305be8fed22fe4be06ff844"
+],
+"data-pc/textures/pancore.zip": [
+3463,
+"be0594f857a51496d7478831c6c8245d86070d94"
+],
+"data-pc/textures/paper.zip": [
+209,
+"9bb98791fc1e997e7efde68bf24258b128c928c7"
+],
+"data-pc/textures/paper2.zip": [
+189748,
+"072f2e8dea282e5ce6430bbeed509010d0d1ffab"
+],
+"data-pc/textures/parryindicator.zip": [
+3319,
+"070ce68c8d392bf13123a25e60c39a9222b6f98c"
+],
+"data-pc/textures/pipe.zip": [
+18654,
+"f1b52a48b766ec2c281481876372fa4160708064"
+],
+"data-pc/textures/piranha.zip": [
+205480,
+"33cf6a50536847c519c21322d02748c4bc26f28c"
+],
+"data-pc/textures/pistol.zip": [
+5336,
+"1e4d030c020eb49526d330c99459105e466c461c"
+],
+"data-pc/textures/pistolfire.zip": [
+24046,
+"3c0882e5690d9dd2e370abff36b3a64d33764de7"
+],
+"data-pc/textures/platform.zip": [
+49654,
+"4b434636870325d600c8a40d7812a3c28587970c"
+],
+"data-pc/textures/platform8x1.zip": [
+124463,
+"5d81fcee2ea637b866b991d9a93f325f25b9f653"
+],
+"data-pc/textures/pointed_pillar_breaking.zip": [
+22077,
+"cbc96e75e90d3364024cf13eafbe063ee4d121d9"
+],
+"data-pc/textures/poolq.zip": [
+8931,
+"61ba8f86bb8bb19044069f5e92730271e58d880b"
+],
+"data-pc/textures/press_a.zip": [
+215,
+"777cc8e65a136141dae7677cd443a13b7e5e35cd"
+],
+"data-pc/textures/press_arrow_slow.zip": [
+242,
+"e4ae1c6c0ea4eb2ec879a608b96f2666bdaeba54"
+],
+"data-pc/textures/press_b_slow.zip": [
+230,
+"1f123fc441bb35789848dde907f746d629b6b84c"
+],
+"data-pc/textures/press_button_fail.zip": [
+245,
+"d3fce2c316bdbf2b110f19117836b888e93559c1"
+],
+"data-pc/textures/press_button_slow.zip": [
+245,
+"4de5811d38d1808c2b420862e3c02b4263c232cc"
+],
+"data-pc/textures/press_rt_fail.zip": [
+233,
+"6d6c2614a425d42c4fcc5f2105ae7fcc15446704"
+],
+"data-pc/textures/press_rt_slow.zip": [
+233,
+"206069bbbce5d99f98f4c5ca756607234e3fdc7c"
+],
+"data-pc/textures/press_x.zip": [
+2061,
+"f8f60bfaa351100c5bc2f25fd37f716042be3281"
+],
+"data-pc/textures/press_y.zip": [
+215,
+"921412cfeab3c4f0e7114951c20a0c6500584833"
+],
+"data-pc/textures/priest.zip": [
+515677,
+"d0c5d8a55e29668996f42eda00ff785d54827b32"
+],
+"data-pc/textures/priest_basic.zip": [
+25799,
+"5d71166ee896d7af5d360c2262ef52ff192d9294"
+],
+"data-pc/textures/priest_source.zip": [
+233,
+"3b2961fb12af18ebe3d0743305904fb89bd54d11"
+],
+"data-pc/textures/propane_tank.zip": [
+6529,
+"a240d9d932a00ee53bade2ae3cf7513aa47bfae6"
+],
+"data-pc/textures/props_source.zip": [
+22434,
+"4e7946ba9f359a5df8caaaa238393e063ce19ca7"
+],
+"data-pc/textures/puddle_splash_big.zip": [
+99279,
+"bbfb85780820a733e407e39982862002bb868bf4"
+],
+"data-pc/textures/puddle_splash_med.zip": [
+52691,
+"be93ed26a0fdcb9ef121300158619299ae1ac3f8"
+],
+"data-pc/textures/puddle_splash_small.zip": [
+20709,
+"c2cd62ad9d4ace768b01dd3a394ffda087ef35ed"
+],
+"data-pc/textures/rat.zip": [
+144845,
+"260f78cb7fb9c71416af5aa591eb0ad87b6a0d4c"
+],
+"data-pc/textures/rays.zip": [
+1757,
+"03e29b3aa841a84a56c543bba5bbb93e0257ab23"
+],
+"data-pc/textures/right_trigger.zip": [
+13122,
+"72311e7cab4b14e4753ac00050e82f2aac4ed41d"
+],
+"data-pc/textures/right_trigger_1.zip": [
+13131,
+"88600edc50229d8e90609a6da7702cf00f9e3423"
+],
+"data-pc/textures/ring.zip": [
+2442,
+"20c0df5c0b303a310163fce47a41336ce403df1c"
+],
+"data-pc/textures/ring2.zip": [
+7044,
+"6606db1df301c860c900bde10b80be96b0aebd74"
+],
+"data-pc/textures/ring3.zip": [
+18570,
+"565eb7b033401408ac1e2cc6afff6ecf450a965a"
+],
+"data-pc/textures/rock10x10.zip": [
+32876,
+"1fb178c53ff462678d2d1f8d4d38d8b9d1ceed67"
+],
+"data-pc/textures/rock8x1.zip": [
+190649,
+"c0d8f8bea1fa1a88e2641c088124c9c38400610c"
+],
+"data-pc/textures/rocket.zip": [
+2137,
+"bad877cdf587daadec43291eb09527ec078ebbba"
+],
+"data-pc/textures/rocket_smoke.zip": [
+17231,
+"55785e1207ae65ba261e099a48350f449aad5e06"
+],
+"data-pc/textures/rockfall.zip": [
+185333,
+"5681a1bbeebefd72bd652b1387af2d0b24eed546"
+],
+"data-pc/textures/rocks.zip": [
+20819,
+"3a92b8fa059b3a17dc4bc25afbbfb21756d94055"
+],
+"data-pc/textures/rope.zip": [
+41225,
+"c3a23a27f8c0c8bdd775429ec63d479f3d3e73b5"
+],
+"data-pc/textures/rubble_breaking.zip": [
+185356,
+"0b1d407f5555d4b0391a83fe446f140944f9b86a"
+],
+"data-pc/textures/rubble_brekaing.zip": [
+236074,
+"075bf6211ade49478a4d953fe938356058f727d2"
+],
+"data-pc/textures/saw_smoke_swipe.zip": [
+38884,
+"8be59de5e93673e2fedf5cf8dd19c95eb9bb8f08"
+],
+"data-pc/textures/saw_smoke_swipe2.zip": [
+39780,
+"deda7ac71aa66978f5738103121b0fc87289092e"
+],
+"data-pc/textures/shank.zip": [
+6654,
+"68d218fe35ef73c9d9679948f0c22933fcafd9a8"
+],
+"data-pc/textures/shank_airgrapples.zip": [
+234,
+"c810b032502bfb9ba48cfc0b82959f9fa16a71c5"
+],
+"data-pc/textures/shank_basic.zip": [
+226,
+"89a49dd62375d7ad7598eaf0a655938fe48f6d83"
+],
+"data-pc/textures/shank_basic_boss.zip": [
+241,
+"41b2896a74701ae9c33e1bf3f02047f514055081"
+],
+"data-pc/textures/shank_basic_coop.zip": [
+241,
+"30f46a15ba2e0ac22b2581f5b59af19f8ed551bc"
+],
+"data-pc/textures/shank_basic_crouch.zip": [
+237,
+"596d8ad21ca8eeb14034fd82a76fa16b9debb40e"
+],
+"data-pc/textures/shank_basic_guard.zip": [
+234,
+"e71a321f47bac4ded39a3d69a2ed77e2a0c20637"
+],
+"data-pc/textures/shank_basic_wall.zip": [
+231,
+"133db9cd4ed7f62e69b8a8e0964395d6e1115629"
+],
+"data-pc/textures/shank_button_1.zip": [
+6698,
+"c3f66c0d05f05e6d15c46897ba94d5b9fd0e4b38"
+],
+"data-pc/textures/shank_chainattacks.zip": [
+247,
+"8806f9abeaf71a7950f8c099eb098fa29c999d2b"
+],
+"data-pc/textures/shank_dance_source.zip": [
+821635,
+"1351a798a0c56569efd5b3b3fd897f4138c8f5b1"
+],
+"data-pc/textures/shank_deathspank_source.zip": [
+752640,
+"dcc640242b421abf44ae1f646321f8e7d5d9ff80"
+],
+"data-pc/textures/shank_droid_source.zip": [
+740704,
+"4e110b81b276e664112a0317dc420d89f9f5dac3"
+],
+"data-pc/textures/shank_flamethrowerattacks.zip": [
+267,
+"03f72d6e1905ad96d4cf3fd4bdfb51f2efe77139"
+],
+"data-pc/textures/shank_grappled_dog.zip": [
+247,
+"b576953458ef2a06c9f0629d0d3423a2cb4fc87b"
+],
+"data-pc/textures/shank_grappled_girl_bo.zip": [
+259,
+"383ca959360837fb37dd8d8bcb176168221f5d46"
+],
+"data-pc/textures/shank_grappled_girl_uzi.zip": [
+262,
+"af3ad9736a6c8c2eb16ed1356b8f2b09f8754d45"
+],
+"data-pc/textures/shank_grappled_lrg.zip": [
+247,
+"6c84e047ee7be8bfd677b19e33f7644c723aa76e"
+],
+"data-pc/textures/shank_grappled_lrg_swat.zip": [
+252,
+"ee2c752dca376e5c253350df9fc4c4dc628abe3c"
+],
+"data-pc/textures/shank_grappled_med.zip": [
+247,
+"6168bd2572c0b7734aeb68b4eaad381462b969da"
+],
+"data-pc/textures/shank_grapples_basic.zip": [
+253,
+"c42af1834db81ddae20075f99fced37bdb395df3"
+],
+"data-pc/textures/shank_grapples_boss_bodyguard.zip": [
+278,
+"74d0936b9d92fc70607d40982a5b0b84a1ace995"
+],
+"data-pc/textures/shank_grapples_boss_butcher.zip": [
+273,
+"981f17293a8ead2de65a84a1e140a4fa41b2491f"
+],
+"data-pc/textures/shank_grapples_boss_cassandra.zip": [
+280,
+"a539b418d1b15ae59ba9f3804af3cdcfffe53630"
+],
+"data-pc/textures/shank_grapples_boss_cesar.zip": [
+268,
+"5dca3fe45ebca2eb84e72cdac9aca7fe0f91b9fe"
+],
+"data-pc/textures/shank_grapples_boss_fakebutcher.zip": [
+286,
+"eb1f80a65e221447d4b3f457dc2f426a4160dbb3"
+],
+"data-pc/textures/shank_grapples_boss_fatbiker.zip": [
+277,
+"95e5c650f3e63e0b3f24d6d6ff898d5a1658fa65"
+],
+"data-pc/textures/shank_grapples_boss_gimp.zip": [
+265,
+"1104ebfadc3e472c7602360fbac9bcab0bf0a337"
+],
+"data-pc/textures/shank_grapples_boss_maskedbutcher.zip": [
+292,
+"3d679645c8b3d06d10dcd916df90b3bfaf817d96"
+],
+"data-pc/textures/shank_grapples_boss_priest.zip": [
+271,
+"212c54d3dbbf217e4a9fcd4aead04de782350b9c"
+],
+"data-pc/textures/shank_grapples_boss_skinnybiker.zip": [
+286,
+"ad31a3757ada29887a8420dffd6faefb417a5bf3"
+],
+"data-pc/textures/shank_grapples_boss_swatboss.zip": [
+275,
+"6a86c817b570e4c64a9b79705b63720fbc53b82f"
+],
+"data-pc/textures/shank_grapples_boss_toro.zip": [
+265,
+"184230a833190d586eaecfa854fc18ad102d99c7"
+],
+"data-pc/textures/shank_grapples_coop.zip": [
+250,
+"ca6119b9730d338ab1668a3e8b34da037f974c94"
+],
+"data-pc/textures/shank_grapples_weapons.zip": [
+259,
+"c3c4e3d193661d491ed7b58e75627b9aecb94c0e"
+],
+"data-pc/textures/shank_grenadeattacks.zip": [
+243,
+"e698d18328425550cd99103f0ba02ceb7c7bdb66"
+],
+"data-pc/textures/shank_groundgrapples.zip": [
+253,
+"39ad126974cd4b839c5ae9d2c5588ff0dbcfe81a"
+],
+"data-pc/textures/shank_horror_source.zip": [
+1237367,
+"f7a6d0381daa0a612935a3b642fb5ffb41f68cc2"
+],
+"data-pc/textures/shank_knifeattacks.zip": [
+247,
+"877a9f3fddcce76bf9b651d75f9f86f7e69ad694"
+],
+"data-pc/textures/shank_kung_fu_source.zip": [
+786717,
+"e2d1dc87ec02a2a288b8278b7b8f9c81725c6dde"
+],
+"data-pc/textures/shank_launcherattacks.zip": [
+246,
+"b40f4ed04a598ffbe0917e460dfb3c5008c4a9a7"
+],
+"data-pc/textures/shank_macheteattacks.zip": [
+253,
+"4f65b1503d1d8a5f116ff88b2a318dbaefe8fdfa"
+],
+"data-pc/textures/shank_magnumattacks.zip": [
+240,
+"ac07a6ff42276040816655f8db9074d700adee65"
+],
+"data-pc/textures/shank_minigunattacks.zip": [
+2413,
+"ce93f052bd20402a2e7db9703cd57559702ce915"
+],
+"data-pc/textures/shank_molotovattacks.zip": [
+243,
+"f3dcbf08891bee576565e2f78fe04045a143be5d"
+],
+"data-pc/textures/shank_multiplayer_source.zip": [
+750055,
+"ceb48199ca57ebeb94f1108d6ecac982a1a2da43"
+],
+"data-pc/textures/shank_ninja_red_source.zip": [
+817113,
+"f6d3b492bf42bcb810e960ab297551c48d44bd87"
+],
+"data-pc/textures/shank_ninja_white_source.zip": [
+815267,
+"a2846ba7afad7e889bdb6223dc78b10067a8536e"
+],
+"data-pc/textures/shank_outfit_dance.zip": [
+247,
+"99b69e4c47ae753e2214ee65d9b049752cf3330b"
+],
+"data-pc/textures/shank_parry.zip": [
+226,
+"a279a7376d9ef1aeb0b90b300db478869c8acdc9"
+],
+"data-pc/textures/shank_pistolattacks.zip": [
+250,
+"dc36e1930e1b9373a1a596c1e3539a40ef530633"
+],
+"data-pc/textures/shank_sawattacks.zip": [
+241,
+"6e665ef390dc30b71c2f646df05d0aa943109412"
+],
+"data-pc/textures/shank_shotgunattacks.zip": [
+253,
+"088f5e5f9d559e202645f8613160862576821bc0"
+],
+"data-pc/textures/shank_source.zip": [
+745349,
+"669f4848ad809723504d4ea81d8ae444c09d9c2e"
+],
+"data-pc/textures/shank_source2.zip": [
+183407,
+"b4b8d4672d1e00d07937ac044b1bc9861bb5895b"
+],
+"data-pc/textures/shank_spartan_source.zip": [
+775174,
+"5b42c7e2bf7d2389f5aeac095a2cf28c15dc5d45"
+],
+"data-pc/textures/shank_swordattacks.zip": [
+247,
+"9453a3f8d05f88417e07d3cd92dc5b65d525e35e"
+],
+"data-pc/textures/shank_taserattacks.zip": [
+237,
+"93c3dc79bea91afe91a2705a6f2bc5d76c5800ac"
+],
+"data-pc/textures/shank_teddybear_head_source.zip": [
+728453,
+"9516878ae9e2bdae24cb88bd826cef942c1c120e"
+],
+"data-pc/textures/shank_uziattacks.zip": [
+241,
+"3bcb28d9fea1e86f468a160a712282778d543b78"
+],
+"data-pc/textures/shank_wildman_source.zip": [
+821259,
+"456414da2cb2279187c2345c7f63de4e574ce52b"
+],
+"data-pc/textures/shotgunlfire.zip": [
+47362,
+"391b8aa5f163745c3f965a2fb13a752cd2024f45"
+],
+"data-pc/textures/silenced.zip": [
+6564,
+"6f3ac431b9b6d961a4724f2ef3a4a651ebd17729"
+],
+"data-pc/textures/skeleton_source.zip": [
+20414,
+"a5e4c2273768531137e4014f2306e0f4f0023782"
+],
+"data-pc/textures/skinnybiker_basic.zip": [
+245,
+"437bfd9d3e740f6eea1214efc42d04099365266b"
+],
+"data-pc/textures/skinnybiker_source.zip": [
+634797,
+"5dbc3875e325d93347da3e73c6240e696f46bddb"
+],
+"data-pc/textures/smoke_rock_debris.zip": [
+324473,
+"9c9676b98a32699af4b73b1f3f3a2e954057d1ce"
+],
+"data-pc/textures/smokeswipe.zip": [
+35454,
+"5c74e4458cac642f0984ebcd48093fe5e54e9b1f"
+],
+"data-pc/textures/snake.zip": [
+74169,
+"5de459d8fd0bcaa6acaf139e162985aeb4abfd29"
+],
+"data-pc/textures/soldier1_source.zip": [
+304267,
+"3caa6dc5d2bc4a748d64ac62fc1384a1472fb11f"
+],
+"data-pc/textures/soldier2_source.zip": [
+389528,
+"9236c6216cb7943160db0a1feb39ddb1d89147d5"
+],
+"data-pc/textures/soldiergoon_source.zip": [
+349927,
+"6681c9dc0ff2996541162de07214e4ff8d70f3e7"
+],
+"data-pc/textures/spark.zip": [
+2094,
+"3a1d31d3d2608a6ad76ff3fd867b7f072616d8ab"
+],
+"data-pc/textures/spark2.zip": [
+16374,
+"a937b6e4d23195db13cef3d13d808f9e40d5218f"
+],
+"data-pc/textures/spark3.zip": [
+22646,
+"9d9b501728a68ce4efdb8cc1bfe79d724d6a5cb3"
+],
+"data-pc/textures/sparktrail.zip": [
+13492,
+"2a5615e2034a563aa279cfd244b89daba90ddb86"
+],
+"data-pc/textures/spas.zip": [
+3505,
+"678867e6ea9bb8586eed7ebcec9ba963b1e41523"
+],
+"data-pc/textures/speedboatdriver1_source.zip": [
+120231,
+"efeff5a01383c6a5a4ba465cc2d481d1e4f94ef9"
+],
+"data-pc/textures/spikefence.zip": [
+121619,
+"54d289b509b996bf165d0a9e4002ffe2b323b8e7"
+],
+"data-pc/textures/spotlights.zip": [
+11240,
+"09faa6be77d1cb6bf53503bdf14fb7a7ea4c3290"
+],
+"data-pc/textures/statue_break.zip": [
+26598,
+"3bca8146620c865f3191aaacb4c2f33f3587cf73"
+],
+"data-pc/textures/stompy.zip": [
+45033,
+"119f4da6f39f489f806a741fd580c80470e2d8a7"
+],
+"data-pc/textures/streamers_train.zip": [
+30231,
+"4c5c9da1de80cc504ac4ca1d95f6fce8423c5e20"
+],
+"data-pc/textures/swat_boss_bruice_willis_source.zip": [
+338594,
+"0fc3d44c33c3f26b09b48229cfef856ea0f755e5"
+],
+"data-pc/textures/swat_boss_danny_glover_source.zip": [
+691398,
+"6b30fed18aace165a6ff2fa3651cc87778804e92"
+],
+"data-pc/textures/swat_boss_source.zip": [
+555777,
+"19e00387e17f10b25e9b3e1ac795ab4c4a65aa4f"
+],
+"data-pc/textures/swat_source.zip": [
+378396,
+"9fcc6ec33ef65053d7ea158698c187d22edf5f82"
+],
+"data-pc/textures/swatboss_basic.zip": [
+236,
+"3e43078ccc9f67e84293c298f020410ad8a2df17"
+],
+"data-pc/textures/swingpoint_splash.zip": [
+55137,
+"3bafbebdae8fac50a2b84e017ac308b7b3e34234"
+],
+"data-pc/textures/swipe.zip": [
+209,
+"2d82d3c4b30c8ca8f3e19e6ef8ec9ec975b0d157"
+],
+"data-pc/textures/swipe_source.zip": [
+848025,
+"e55aa31b9f4288d2a3aa1c67c9090bb43c89f21b"
+],
+"data-pc/textures/table_chairs.zip": [
+44946,
+"fa2e69aa954732510581cf66ea6208aa1dee3ae6"
+],
+"data-pc/textures/table_chairs_redlight.zip": [
+44452,
+"475327d373a47f8b50387a3863f2bddcd3b7b833"
+],
+"data-pc/textures/test.zip": [
+734918,
+"6263dfda476a29e1bee1dd077a6fd45d1cd81c5b"
+],
+"data-pc/textures/thug1_source.zip": [
+438781,
+"9021c7c102f950e3e416f6c552bb43cc7950cd8c"
+],
+"data-pc/textures/toro_basic.zip": [
+2828,
+"c4eb58291aa6073dee0fc5b65c2deb520c6767d4"
+],
+"data-pc/textures/toro_source.zip": [
+1120083,
+"cfd2bcaa3830adb46cf7e95cba52af054517e404"
+],
+"data-pc/textures/tracer.zip": [
+2026,
+"58dc59f2b0645f7a410fe93fdc1111acea1a6b22"
+],
+"data-pc/textures/train_meat.zip": [
+48222,
+"9d42662c9b7b73fd429ff880f04d75784c8c7be8"
+],
+"data-pc/textures/train_wheels.zip": [
+8555,
+"094e559387fb0a1e4a03cdb3850bf5b6009864c5"
+],
+"data-pc/textures/trainhazard.zip": [
+38024,
+"97564363643aba66b749d4059ca1cbf165b55ba9"
+],
+"data-pc/textures/trash_compactor.zip": [
+75834,
+"84361fc47b776582d8446ab648f73cb36388072c"
+],
+"data-pc/textures/tripwire.zip": [
+12220,
+"19b77d6c2cee7785060ffc27d0468776b7b46628"
+],
+"data-pc/textures/tutorial1.zip": [
+221,
+"3cab67c4b627dda13426b626dcb8e9368cf7937c"
+],
+"data-pc/textures/tutorial2.zip": [
+221,
+"8addafc72cadeb50c96383442550990ca3af4538"
+],
+"data-pc/textures/tutorial_basic_controls.zip": [
+263,
+"19a75a2e3880bf62d114a462459b27c651f37d23"
+],
+"data-pc/textures/tutorial_source.zip": [
+41521,
+"34ccd6e5c420077e5fcc45a6ba74fc0ba96eaac0"
+],
+"data-pc/textures/tutorial_wall_run.zip": [
+245,
+"8cf0b43ca566bb2f4f3b712f7bd25fa22e9492aa"
+],
+"data-pc/textures/vase.zip": [
+23590,
+"fe3d4b5829a0871f023e9d58fbd6361e86f8ce92"
+],
+"data-pc/textures/wall_hit.zip": [
+207,
+"978fc3dbc3eafebbd8e8a0f9da4643748e1e95a8"
+],
+"data-pc/textures/watershoot.zip": [
+152136,
+"a3df6b6d430f776738c4dee03cb68e1459ac479c"
+],
+"data-pc/textures/weapon_ak47_carbiner.zip": [
+254,
+"dbb52c01d10f344d0a110874276078392a69e4f1"
+],
+"data-pc/textures/weapon_ak47_carbiner_source.zip": [
+19411,
+"64372d4ded6c92727dd8e6a856365e244fd80a37"
+],
+"data-pc/textures/weapon_ak47_commandor.zip": [
+257,
+"cf844a17c880553ceff8ec9de3a4f5549a2c7807"
+],
+"data-pc/textures/weapon_ak47_commandor_source.zip": [
+21165,
+"da46f5d0c2bcb3be047327f2f081c91e755553f4"
+],
+"data-pc/textures/weapon_ak47_m16r.zip": [
+242,
+"037ec2dc846292a4fca463051408d7274a3dad6a"
+],
+"data-pc/textures/weapon_ak47_m16r_source.zip": [
+19000,
+"d5b6585a2ef82358707b9afb62a5a36c76a40a9b"
+],
+"data-pc/textures/weapon_ak47_source.zip": [
+173600,
+"5862c0cfb7659e9c56e994706fe158f2443a266c"
+],
+"data-pc/textures/weapon_ak47l.zip": [
+230,
+"b99427d63505a2da16913c32095891363fb40e13"
+],
+"data-pc/textures/weapon_ak47l_source.zip": [
+87315,
+"ff479854b95cf86cf1755b61609793547d3aaf71"
+],
+"data-pc/textures/weapon_ak47r.zip": [
+230,
+"113a4168c14fb62ab6592e7b62a77514bd779921"
+],
+"data-pc/textures/weapon_ak47r_source.zip": [
+5044,
+"0bead05a63084fdaec55c376698b83a8f12c69ec"
+],
+"data-pc/textures/weapon_baton_source.zip": [
+103772,
+"7ff76005c1d0d1daf86ecc6ba5b70579a4ec46e4"
+],
+"data-pc/textures/weapon_batonl.zip": [
+3456,
+"afb82f20398ea00fa797323801bee46f75aa9821"
+],
+"data-pc/textures/weapon_batonl_source.zip": [
+52317,
+"b5d19544a61f64114b71e3fc664bcb5e71b7a46d"
+],
+"data-pc/textures/weapon_batonr.zip": [
+3456,
+"86293c27a82731ef7490ec79f381db1d9c0bd6a0"
+],
+"data-pc/textures/weapon_batonr_source.zip": [
+52317,
+"5abe60500b230c504e6a6325074826b87c406fbc"
+],
+"data-pc/textures/weapon_flamethrower_source.zip": [
+244096,
+"efc92b0aefd27cb13eb8ce641f866ed7632d4604"
+],
+"data-pc/textures/weapon_flamethrowerl_source.zip": [
+122659,
+"3488cf3c6ec3152a8cb65dc8b942c02eaeca3253"
+],
+"data-pc/textures/weapon_flamethrowerr_source.zip": [
+122659,
+"2e311b699c7b53a8860d514774f17a8d63202b06"
+],
+"data-pc/textures/weapon_knife_brutel_source.zip": [
+1996,
+"bc6fc6cdbec06663c95557463ea7f1853b05b12a"
+],
+"data-pc/textures/weapon_knife_commandol_source.zip": [
+2512,
+"a424696591e60e448ba029ed525e06976d56eb15"
+],
+"data-pc/textures/weapon_knife_source.zip": [
+82892,
+"10bd9c49eef533ec54b3ce1485ca22118f2e21cb"
+],
+"data-pc/textures/weapon_knife_thugl_source.zip": [
+2448,
+"47699d05410dc052bf3ba274d2e37a65d234332c"
+],
+"data-pc/textures/weapon_knifel_source.zip": [
+41789,
+"38e04e6cb2a30855a45057ebc9adb79a433ffbdd"
+],
+"data-pc/textures/weapon_knifer_source.zip": [
+41789,
+"db9d3a884fb62c49b083e20e0a75c89f411b3f45"
+],
+"data-pc/textures/weapon_launcher_source.zip": [
+244032,
+"bee69118730b40afa54bba64451694eac2c0fa2b"
+],
+"data-pc/textures/weapon_launcherl_source.zip": [
+122587,
+"e37211e615f6f2e092423603e3f1b5e11e92a506"
+],
+"data-pc/textures/weapon_launcherr_source.zip": [
+122587,
+"3a873b0b88b26e3152cea4e151d70aea0b345bbc"
+],
+"data-pc/textures/weapon_machete_brushaxer.zip": [
+266,
+"f9e90eb5206e1d6c8d4f34efcbbb5ac79b8a0a66"
+],
+"data-pc/textures/weapon_machete_brushaxer_source.zip": [
+4306,
+"0507928c72ada0386433b5ccf87bc43a8bd8fb16"
+],
+"data-pc/textures/weapon_machete_cleaverr.zip": [
+262,
+"e94ef2d07ac38db53b69d95498326a9888a2d380"
+],
+"data-pc/textures/weapon_machete_cleaverr_source.zip": [
+3668,
+"08155645404f92915351ad32e3683aa522eebbee"
+],
+"data-pc/textures/weapon_machete_emarkr.zip": [
+257,
+"f816d596167badc88e48ef915f3c5ed8943db603"
+],
+"data-pc/textures/weapon_machete_emarkr_source.zip": [
+3277,
+"edf554958d02366d1a7e336a40c3dcfd5310969a"
+],
+"data-pc/textures/weapon_machete_source.zip": [
+148740,
+"249424aa44c826bee43f896f3b35304fd3771b5f"
+],
+"data-pc/textures/weapon_machetel_source.zip": [
+75329,
+"f7de59de3c98ce35658b1fd2565c1a5488bbca6b"
+],
+"data-pc/textures/weapon_macheter.zip": [
+4298,
+"1ccfdc5810941abc596da7baa3eba76fc791a8e0"
+],
+"data-pc/textures/weapon_macheter_source.zip": [
+75329,
+"72a81e1b8e26c68a82f03241ad2dc833fe3e58d7"
+],
+"data-pc/textures/weapon_metalbeam_source.zip": [
+8030,
+"72cd621ade8175abada2f503ecc39ed4648c3e41"
+],
+"data-pc/textures/weapon_minigun_source.zip": [
+307364,
+"a6fa096524126ef531b7139c5544e50bfc015594"
+],
+"data-pc/textures/weapon_minigunl_source.zip": [
+154353,
+"5fc72d02b4edede7099b03a3f1e4f2babdd07cb1"
+],
+"data-pc/textures/weapon_minigunr_source.zip": [
+154353,
+"42de3046daa6a9a1e4b53bba295b85cd031c4bf6"
+],
+"data-pc/textures/weapon_pistol_coltr.zip": [
+251,
+"84bbe1c27055298f07c88b2a9147ee8d094e6fb2"
+],
+"data-pc/textures/weapon_pistol_coltr_source.zip": [
+4838,
+"03e74567466321ceb86dc16b4bfca672a9772241"
+],
+"data-pc/textures/weapon_pistol_deagler.zip": [
+257,
+"f5510a4b0e0ce8f637c6947cfaff267847e2b6b9"
+],
+"data-pc/textures/weapon_pistol_deagler_source.zip": [
+5911,
+"f0e62dccd2d4c5e882a95af50652af407761deac"
+],
+"data-pc/textures/weapon_pistol_glockr.zip": [
+254,
+"9961da0623c67c578423a1dc0ae50a47b592e3b6"
+],
+"data-pc/textures/weapon_pistol_glockr_source.zip": [
+5190,
+"144926dfe2e8326b2e70dce99249848b45ac65bd"
+],
+"data-pc/textures/weapon_pistol_source.zip": [
+53000,
+"1fc59362a089dc974982fe73fb9d2992bb65b11b"
+],
+"data-pc/textures/weapon_pistoll.zip": [
+236,
+"fa54ce6aaaf78c037533ad926274c8d7a1d418b2"
+],
+"data-pc/textures/weapon_pistoll_source.zip": [
+26983,
+"61eed03b1cbd4c542c481c3875d6fb7a226311fe"
+],
+"data-pc/textures/weapon_pistolr.zip": [
+236,
+"f124959afddedd203f52c922c65a0155278074c6"
+],
+"data-pc/textures/weapon_pistolr_source.zip": [
+9273,
+"da8389e6b4fb084170f0ff6c54028b366a336f29"
+],
+"data-pc/textures/weapon_ram_stealr_source.zip": [
+8044,
+"91a5945cd6ea0cd35cc3437b7204200c31a0fc6b"
+],
+"data-pc/textures/weapon_ram_woodr_source.zip": [
+12205,
+"9b875d018659de1a0cf3eb645b038f08dc433526"
+],
+"data-pc/textures/weapon_ramr_source.zip": [
+10289,
+"0e3235d6d099ea5ca1fb20740ed194ceba67c583"
+],
+"data-pc/textures/weapon_shieldl_source.zip": [
+11811,
+"7318519e5656afe44369c789527e9364a1f13b46"
+],
+"data-pc/textures/weapon_shieldr_source.zip": [
+11811,
+"f7e48a812208a208ed7ad92f57e3419e75e2eca8"
+],
+"data-pc/textures/weapon_shotgun_benellir.zip": [
+263,
+"49ddab2de60689fc37933b25750aaa8dca5d561c"
+],
+"data-pc/textures/weapon_shotgun_benellir_source.zip": [
+3298,
+"d3b6720d5ff86645aa72a222b49b53d5c698aec2"
+],
+"data-pc/textures/weapon_shotgun_pancorer.zip": [
+263,
+"1d0bcb8b89796c48c394172c65f6c0863fa57b3b"
+],
+"data-pc/textures/weapon_shotgun_pancorer_source.zip": [
+3574,
+"0e1288b2cb50dfcd31da536af27d59d8760b97ed"
+],
+"data-pc/textures/weapon_shotgun_spasr.zip": [
+253,
+"5e1e649de650514f7a1b51d7b5f23223f8d2b125"
+],
+"data-pc/textures/weapon_shotgun_spasr_source.zip": [
+3617,
+"be4bc2aec9a9663e215eabaef5d1d68991922f22"
+],
+"data-pc/textures/weapon_shotgunl_source.zip": [
+3010,
+"32857103f2bf89ffbd333c54af800374624d4daa"
+],
+"data-pc/textures/weapon_shotgunr_source.zip": [
+3010,
+"de0c25329a7f898c5439f70e8fb57b4a7559dc5e"
+],
+"data-pc/textures/weapon_source.zip": [
+288460,
+"57b4ddce1d579a0826a26ad5a7423541f9084daf"
+],
+"data-pc/textures/weapon_uzi_silencedr.zip": [
+254,
+"c7f8536c80e2c938222d194a890bfa0e1b778d5d"
+],
+"data-pc/textures/weapon_uzi_silencedr_source.zip": [
+6706,
+"1b161ef8e1c65283d0064acee7b94804b696a4db"
+],
+"data-pc/textures/weapon_uzil_source.zip": [
+6635,
+"da8e51c119856f0365939395f56a4ed770ca9d6b"
+],
+"data-pc/textures/weapon_uzir.zip": [
+8179,
+"5ff9a4ae94e37ebbf572a4c16a9ee0e9868ea8e8"
+],
+"data-pc/textures/weapon_uzir_source.zip": [
+6678,
+"282a742d3ab5ed182442b5ac633c512fb96d26a7"
+],
+"data-pc/textures/weapon_woodbeam_source.zip": [
+12204,
+"a51196317ce888ba7f099cd95bd60bf5a84e64ac"
+],
+"data-pc/textures/wildboar.zip": [
+141036,
+"21893775c08096238a919b88cd79434882bcd0d2"
+],
+"data-pc/textures/window.zip": [
+40065,
+"aa2dc96ca1f620fde964bf71c542c964bae95a03"
+],
+"data-pc/textures/window2.zip": [
+215,
+"1745383aee49db37436e19da923c044eb43a12a2"
+],
+"data-pc/textures/window3.zip": [
+215,
+"5b654b6b38dc3668d1274af1b31202d7e93a627f"
+],
+"data-pc/textures/window_breaking.zip": [
+239,
+"5bebee25598520c6479031f865920d041b56b225"
+],
+"data-pc/textures/window_breaking_church.zip": [
+20610,
+"6ae1e5e178524cea7aa2eeef84ba0b41812bb29a"
+],
+"data-pc/textures/window_breaking_church2.zip": [
+20605,
+"0b69b95e5eb7c957a3597acd19dbcd72893fef2e"
+],
+"data-pc/textures/window_breaking_church_coop2.zip": [
+19577,
+"9642f64e765b191a37b59b0d5d67672b035b9bed"
+],
+"data-pc/textures/window_breaking_villa.zip": [
+107084,
+"9cc9d3cc12d738c425af81a8678de377e8e236ad"
+],
+"data-pc/textures/wood_chipper.zip": [
+93337,
+"352dbe138c3bdc87a566fbe313eab1bf8fcce76b"
+],
+"data/movies/1a_02.usm": [
+108223712,
+""
+],
+"data/movies/1a_03.usm": [
+13559552,
+""
+],
+"data/movies/1a_04.usm": [
+9050528,
+""
+],
+"data/movies/1a_06.usm": [
+12583456,
+""
+],
+"data/movies/1a_07.usm": [
+28414528,
+""
+],
+"data/movies/1b_02.usm": [
+7024960,
+""
+],
+"data/movies/1b_03.usm": [
+2820192,
+""
+],
+"data/movies/1b_04.usm": [
+6526176,
+""
+],
+"data/movies/1b_05.usm": [
+15825120,
+""
+],
+"data/movies/1c_01.usm": [
+27303520,
+""
+],
+"data/movies/1c_02.usm": [
+24473024,
+""
+],
+"data/movies/1c_03.usm": [
+39992640,
+""
+],
+"data/movies/2a_01.usm": [
+10353088,
+""
+],
+"data/movies/2a_02.usm": [
+10180960,
+""
+],
+"data/movies/2a_04.usm": [
+36623680,
+""
+],
+"data/movies/2a_05.usm": [
+10031840,
+""
+],
+"data/movies/2b_02_0.usm": [
+25804992,
+""
+],
+"data/movies/2b_02_1.usm": [
+43427104,
+""
+],
+"data/movies/2b_03.usm": [
+8529856,
+""
+],
+"data/movies/2b_04.usm": [
+14410816,
+""
+],
+"data/movies/2c_01.usm": [
+13262080,
+""
+],
+"data/movies/2c_02.usm": [
+2152192,
+""
+],
+"data/movies/2c_03_0.usm": [
+8795296,
+""
+],
+"data/movies/2c_03_1.usm": [
+7860672,
+""
+],
+"data/movies/2c_03_2.usm": [
+15344672,
+""
+],
+"data/movies/2c_04.usm": [
+7202624,
+""
+],
+"data/movies/2c_05.usm": [
+28037376,
+""
+],
+"data/movies/3c_01.usm": [
+26143040,
+""
+],
+"data/movies/3c_02.usm": [
+14056352,
+""
+],
+"data/movies/3c_03.usm": [
+16984992,
+""
+],
+"data/movies/3c_06.usm": [
+6042080,
+""
+],
+"data/movies/3c_07.usm": [
+24508256,
+""
+],
+"data/movies/3c_08.usm": [
+17511424,
+""
+],
+"data/movies/4a_01.usm": [
+42530848,
+""
+],
+"data/movies/4a_02.usm": [
+10487840,
+""
+],
+"data/movies/4c_04.usm": [
+12486048,
+""
+],
+"data/movies/4c_05.usm": [
+47676544,
+""
+],
+"data/movies/4c_06.usm": [
+29106656,
+""
+],
+"data/movies/4c_07.usm": [
+65711072,
+""
+],
+"data/movies/credits_1.usm": [
+65498464,
+""
+],
+"data/movies/paxtorodead.usm": [
+10265088,
+""
+],
+"data/movies/toro_intro_movie.usm": [
+7968928,
+""
+],
+"data/movies/toro_intro_scene1.usm": [
+1424192,
+"07cb888e7942f0f1d10bac6753d35fe1b26a8bbe"
+],
+"data/movies/toro_intro_scene1a.usm": [
+2064384,
+""
+],
+"data/movies/unlock_game.usm": [
+58057088,
+""
+]
+}

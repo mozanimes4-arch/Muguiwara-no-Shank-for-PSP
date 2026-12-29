@@ -1,0 +1,82 @@
+'use strict';
+// Objetos e efeitos das fases 2a a 4c (data/stategraphs/props e prop_constants.lua). Tempos em quadros de 1/30 s.
+const FOGUETE = { dano: 80, tag: 'fallback_invincible', ang: 150, vel: 12, foguete: true }, VEL_FOG = 16 * 96;
+const MESAR = n => ({ ...MESA(n), p: ['table_chairs_redlight'], a: ['table_chairs_redlight'] }), VELA = p => ({ p: [p], a: [p], esc: .5, golpe: true, tiro: true, w: 70, h: 90, y0: 0, som: 'vidro', bate: (o, D) => muda(o, D < 0 ? 'breaking_left' : 'breaking_right', 30, true) });
+const JANELA = (p, w = 60) => ({ p: [p], a: [p], esc: 1, golpe: true, tiro: true, w, h: 300, meio: 60, bate: (o, D) => { if (o.est != 'idle') return; muda(o, D < 0 ? 'shatter_left' : 'shatter_right'); o.fica = true; o.quebrou = true; Som.toca('vidro', .8); tremor = Math.max(tremor, .15); }, passo: o => { if (o.est == 'idle') { if (perto(o, w, 260)) o.def.bate(o, Math.sign(S.vx) || S.dir); else for (const e of ini) if (e.jogado && Math.abs(e.x - o.x) < 80 && Math.abs(e.y - o.y) < 260) o.def.bate(o, Math.sign(e.vx) || 1); } } });
+const ITEMA = (k, a, esc = 1, P = a) => ({ p: ['weapon_source', P], a: [a], esc, solta: true, carga: ['minigun', 'flamethrower'].includes(k) && k, passo: (o, dt) => { if (o.vy !== undefined) { o.vy = Math.max(o.vy - GRAV * dt, -1500); o.r = 14; o.alt = 24; o.vx ||= 0; move(o, dt); if (o.y < -800) o.fora = true; } if (T > (o.espera0 || 0) && !o.def.carga) pegaArma(o, k); } });
+const caiTeto = o => { if (o.est == 'idle' || /^idle/.test(o.est)) { o.tp = 1 + Math.random() * 3 | 0; explodeTeto(o); } }, NTETO = n => n == 1 ? '' : n;
+function explodeTeto(o, n = o.tp) { o.tp = n; muda(o, 'explode' + NTETO(n), 25); o.vy = 0; o.regiao = true; Som.toca('desaba', .6); }
+Object.assign(OBJ, {
+  candles_redlight: VELA('candles_redlight'), candles_church: VELA('candles_church'),
+  table_2chairsb_redlight: MESAR('2chairb'), table_2chairsf_redlight: MESAR('2chairf'), table_3chairs_redlight: MESAR('3chair'), table_4chairs_redlight: MESAR('4chair'), table_2chairsf: MESA('2chairf'),
+  french_door_breaking: JANELA('french_door_breaking'), window_breaking_church: JANELA('window_breaking_church'), window_breaking_villa: JANELA('window_breaking_villa'),
+  barrel_break: { p: ['barrel_break'], a: ['barrel_break'], esc: 1, golpe: true, tiro: true, w: 120, h: 140, som: 'caixa_barril', bate: (o, D) => { if (o.est == 'idle') { muda(o, 'break', 19, true); o.dir = D || 1; } } },
+  itemuzi: ITEMA('uzi', 'item_uzi', 1, 'weapon_uzil_source'), itemsword: ITEMA('espada', 'item_sword', .7), itemminigun: ITEMA('minigun', 'item_minigun'), itemflamethrower: ITEMA('flamethrower', 'item_flamethrower'),
+  breaking_ceiling: { p: ['ceiling_breaking'], a: ['ceiling_breaking'], esc: 1, y0: 0, foguete: caiTeto, evento: (o, n) => { const m = /ceiling_break_(\d)/i.exec(n); if (m && o.est == 'idle') explodeTeto(o, +m[1]); }, passo: (o, dt) => {
+    if (!o.regiao) return; const f = o.t * 30; if (/^land/.test(o.est)) { if (f > 14) o.regiao = false; return; } o.vy = -(f < 2 ? 6 : f < 4 ? 9 : f < 6 ? 18 : 36) * MPS; o.y += o.vy * dt;
+    if (!o.bateu && Math.abs(S.x - o.x) < 160 + S.r && o.y < S.y + S.alt + 30 && o.y > S.y - 60) { o.bateu = true; fereShank(5, Math.sign(S.x - o.x) || 1, 'stagger'); } for (const e of ini) if (e.hp > 0 && !e.k.chefe && !e.bTeto && Math.abs(e.x - o.x) < 160 + e.r && Math.abs(o.y - e.y - 80) < 90) { e.bTeto = true; fere(e, { dano: 5, tag: 'stagger', forte: true, granada: true, dir: 1 }); }
+    const c = chaoAbaixo(o.x, o.y + 60); if (o.y <= c + 10) { o.y = c; muda(o, 'land' + NTETO(o.tp), 25, true); tremor = Math.max(tremor, .25); po(o.x - 120, c); po(o.x + 120, c); } else if (f >= 25) o.fora = true; } },
+  church_dome: { p: ['dome_breaking'], a: ['dome_breaking'], esc: 1, atras: true, foguete: o => { if (o.est == 'idle') { muda(o, 'explode2', 15, true); Som.toca('desaba', .7); } } },
+  statue_gargoyle: { p: ['gargoyle'], a: ['gargoyle'], esc: 1, golpe: false, w: 160, h: 160, foguete: o => { if (o.est == 'idle') { muda(o, 'exploding', 20); o.fica = true; Som.toca('caixa_quebra', .7); } }, passo: o => { if (o.est == 'exploding' && o.t * 30 >= 20) { muda(o, 'broken'); o.fica = true; } } },
+  statue_pillar: { p: ['pointed_pillar_breaking'], a: ['pointed_pillar_breaking'], esc: 1, foguete: o => { if (o.est == 'idle') { muda(o, um(['explode', 'explode2']), 18, true); Som.toca('caixa_quebra', .7); } } },
+  statue_break: { p: ['statue_break'], a: ['statue_break'], esc: 1, golpe: true, tiro: true, w: 120, h: 260, som: 'caixa_quebra', bate: o => { if (/^idle/.test(o.est)) muda(o, 'explode', 18, true); } },
+  rubble_breaking: { p: ['rubble_breaking'], a: ['rubble_breaking'], esc: 1, evento: (o, n) => { if (n == 'killme' && o.est == 'idle') { muda(o, 'explode', 1e9); Som.toca('desaba', .9); Som.toca('explode2', .7); tremor = .8; for (let i = 0; i < 6; i++) po(o.x - 900 + i * 200, chaoAbaixo(o.x - 900 + i * 200, o.y)); } }, foguete: o => o.def.evento(o, 'killme') },
+  rocketspawner: { p: ['rocket'], a: ['rocket'], esc: .8, some: true, passo: (o, dt) => { if (Math.abs(S.x - o.x) > 2600 && o.est != 'pronto') return; const P = { idle: [-30, 10], steep: [-90, 5], shootdown45: [-45, 0], shootdown675: [-67.5, 0], shootdown225: [-22.5, 0] }[o.quer || 'idle']; o.prox = (o.prox ?? 0) - dt; if (o.prox > 0) return; o.prox = 80 / 30; const a = (P[0] + ale(-P[1], P[1])) * Math.PI / 180; soltaFoguete(o.x, o.y, o.dir * VEL_FOG * Math.cos(a), VEL_FOG * Math.sin(a)); if (P[1] == 0) o.fora = true; } },
+  rocket: { p: ['rocket'], a: ['rocket'], esc: .8, livre: true, y0: 0, passo: passoFoguete }, grenade_timed: { ...OBJ.grenade_enemy }, grenade_projectile: { ...OBJ.grenade_enemy, passo: passoGranadaInimiga },
+  rockfall: { p: ['rockfall'], a: ['rockfall'], esc: 1, passo: (o, dt) => {
+    if (o.est != 'idle') return; o.vy = Math.max((o.vy || 0) - GRAV * dt, -1700); o.y += o.vy * dt; if (o.t < dt * 1.5) Som.toca('desaba', .3); const pega = (q, h) => Math.abs(q.x - o.x) < 110 + q.r && o.y < q.y + h && o.y + 200 > q.y;
+    if (!o.bateu && pega(S, S.alt) && fereShank(10, Math.sign(S.x - o.x) || 1, 'stagger')) o.bateu = true; const c = chaoAbaixo(o.x, o.y + 40); if (o.y <= c + 6 || o.bateu) { if (!o.bateu) o.y = c; muda(o, 'impact', 28, true); Som.toca('caixa_quebra', .4); tremor = Math.max(tremor, .12); po(o.x, o.y); } else if (o.y < -900) o.fora = true; } },
+  doorbreakopen: { p: ['doorbreakopen'], a: ['doorbreakopen'], esc: 1, golpe: true, tiro: true, w: 80, h: 400, meio: -20, bate: o => { if (o.est != 'idle') return; muda(o, 'destroyed', 21, true); Som.toca('caixa_quebra', .8); tremor = .2; Rot.sumiu = true; o.tags = []; }, passo: o => { if (o.est == 'idle' && Math.abs(S.y + 80 - o.y) < 260 && Math.abs(S.x - o.x) < 30 + S.r) S.x = o.x + (S.x < o.x ? -1 : 1) * (30 + S.r); } },
+  dove: { p: ['dove_explode_source', 'blood_hit_source'], a: ['dove_explode'], esc: 1, ini: 'dove_idle', golpe: true, tiro: true, w: 60, h: 60, bate: o => { muda(o, 'dove_explode', 69, true); sangue(o.x, o.y, S.dir, true); }, passo: (o, dt) => { if (o.est == 'dove_idle' && perto(o, 512, 500)) { muda(o, 'dove_fly'); const g = ale(10, 80) * Math.PI / 180; o.dir = Math.sign(o.x - S.x) || 1; o.vx = o.dir * 7 * MPS * Math.cos(g); o.vy = 7 * MPS * Math.sin(g); } if (o.est == 'dove_fly') { o.x += o.vx * dt; o.y += o.vy * dt; if (o.y > S.y + 1500 || Math.abs(o.x - S.x) > 2500) o.fora = true; } } },
+  bat: { p: ['bat_explode_source'], a: ['bat_explode'], esc: 1, some: true, passo: o => { if (!perto(o, 640, 640)) return; o.fora = true; Som.toca('morcegos', .7); for (let i = 0; i < 10; i++) { const g = ale(-25, 65) * Math.PI / 180, D = um([-1, 1]), v = ale(6, 11) * MPS; objs.push({ tipo: 'bat_flying', def: OBJ.bat_flying, tab: TOBJ.bat, x: o.x + ale(-80, 80), y: o.y + ale(-60, 60), dir: D, est: 'bat_fly', an: 'bat_fly', t: ale(0, 1), dura: 0, vx: D * v * Math.cos(g), vy: v * Math.sin(g) }); } } },
+  bat_flying: { esc: 1, golpe: true, tiro: true, w: 50, h: 50, meio: 0, bate: o => { muda(o, 'bat_explode', 15, true); sangue(o.x, o.y, S.dir, true); }, passo: (o, dt) => { if (o.est != 'bat_fly') return; o.vida = (o.vida || 0) + dt; o.x += o.vx * dt; o.y += (o.vy + 180 * Math.sin(o.vida * 9 + o.vx)) * dt; if (o.vida > 5) o.fora = true; } },
+  firetrap: { some: true, passo: o => { if (vivoS() && Math.abs(S.y - o.y + 60) < 170 && Math.abs(S.x - o.x) < 110) fereShank(porDif(5, 15), Math.sign(S.x - o.x) || 1, 'fallback', 135, 11) && (S.inv = Math.max(S.inv, .6)); for (const e of ini) if (e.tags?.includes('boss') && Math.abs(e.x - o.x) < 96 + e.r && Math.abs(e.y + 90 - o.y - 50) < 170) e.k.evento?.(e, 'infire'); } },
+  gimp_cage: { p: ['gimp_cage', 'gimp_teddybear_3'], a: ['gimp_cage'], esc: 1, atras: true, evento: (o, n) => { if (/spawn/i.test(n)) { muda(o, 'spawn', 39); o.solta1 = false; } }, passo: o => { if (o.est != 'spawn') return; if (!o.solta1 && o.t * 30 >= 17) { o.solta1 = true; const e = Rot.nasce({ Attributes: 'med_gimp_slave', Position: [o.x + o.dir * 60, o.y], facing: o.dir > 0 ? 0 : 1, Tags: [] }); if (e) { e.y = o.y - 60; e.vx = o.dir * 6 * MPS; e.chao = false; e.est = 'voa'; tocaI(e, 'cai'); } } if (o.t * 30 >= 39) muda(o, 'idle'); } },
+  proxy: { some: true, passo: () => {} }, window_breaking_church_coop2: JANELA('window_breaking_church_coop2', 50),
+  // boss_masked_butcher e boss_swat
+  itembarrel: { p: ['item_barrel'], a: ['item_barrel'], esc: 1, y0: 0, livre: true, golpe: true, tiro: true, w: 100, h: 110, meio: 0, bate: o => { o.fora = true; explosao(o.x, o.y, { dano: 50 }); }, passo: (o, dt) => { const x0 = o.x, y0 = o.y; o.vy = Math.max((o.vy || 0) - GRAV * dt, -1700); o.x += (o.vx || 0) * dt; o.y += o.vy * dt; const s = Math.sign(o.vx) || 1; if (o.t > 8 || o.y < -900) o.fora = true; else if (chaoAbaixo(o.x, y0 + 10) > o.y - 40 || (s > 0 ? parD : parE).some(w => (w.x - x0) * s >= 0 && (w.x - o.x) * s <= 0 && o.y > w.a && o.y < w.b) || S.est != 'rolar' && Math.abs(S.x - o.x) < 50 + S.r && o.y + 50 > S.y && o.y - 50 < S.y + S.alt) o.def.bate(o); } },
+  flashbang: { p: ['item_flashbang'], a: ['item_flashbang'], esc: .75, y0: 0, livre: true, w: 40, h: 40, meio: 0, passo: (o, dt) => { o.r = 14; o.alt = 24; o.vy = Math.max((o.vy || 0) - GRANADA.grav * dt, -1700); const vy = o.vy; move(o, dt); if (o.chao && vy < -MPS) { o.vy = -vy * .4; o.vx *= .6; o.chao = false; o.y += 1; Som.toca('quica1', .4); } if (o.t > .6) { o.fora = true; Tela.branco = 1; Som.toca('explode2', .8); cega(); } } }
+});
+Object.assign(EFE, {
+  flamingbarrel_bg: { p: ['flaming_barrel'], a: ['flaming_barrel'], n: 'idle' }, flamingbarrel_fg: { p: ['flaming_barrel_rusted'], a: ['flaming_barrel_rusted'], n: 'idle' }, fire_priest: { p: ['fire_new'], a: ['fire_new'], n: 'fire1', fogo: 1.6 }, fire_priestL: { p: ['fire_new'], a: ['fire_new'], n: 'fire1', fogo: 1.6 }, fire_foreground: { p: ['fire_new'], a: ['fire_new'], n: 'fire1', fogo: 2.2, frente: true }
+});
+const DEPENDE = { itembarrel: /boss_masked_butcher/, flashbang: /boss_swat/, grenade_projectile: /boss_swat|grenade_projectile/, rocket: /rocketspawner|"bullet":"rocket"/, itemflamethrower: /flamethrower/, itemminigun: /minigun/, grenade_timed: /grenade_timed/, gimp_cage: /gimp_cage/ };
+const po = (x, y) => { for (let i = 0; i < 3; i++) fx.push({ fumo: true, x: x + ale(-50, 50), y: y + ale(-20, 10), t: 0, dura: ale(.5, .9) }); };
+function soltaFoguete(x, y, vx, vy) { Som.toca('foguete_tiro', .4); const o = criaObjeto({ proptype: 'rocket', offset: [x, y], facing: 0 }, { vx, vy, t: 0 }); return o; }
+function passoFoguete(o, dt) {
+  const x0 = o.x, y0 = o.y; o.x += o.vx * dt; o.y += o.vy * dt; if (Math.random() < .6) fx.push({ fumo: true, x: o.x - o.vx * .03, y: o.y - 10, t: 0, dura: .5 }); if (o.t > 10 || Math.abs(o.x - S.x) > 4500 || o.y < -900) return o.fora = true;
+  const s = Math.sign(o.vx), bate = o.t > .1 && (o.vy < 0 && chaoAbaixo(o.x, y0 + 5) > o.y || (s > 0 ? parD : parE).some(w => !w.fraca && (w.x - x0) * s >= 0 && (w.x - o.x) * s <= 0 && o.y > w.a && o.y < w.b)) || vivoS() && Math.abs(S.x - o.x) < 30 + S.r && o.y > S.y && o.y < S.y + S.alt && S.est != 'rolar' || objs.some(q => q.def.foguete && /^idle/.test(q.est) && Math.abs(q.x - o.x) < 190 && Math.abs(q.y - o.y) < 90);
+  if (bate) { o.fora = true; explodeFoguete(o.x, o.y); }
+}
+function explodeFoguete(x, y) {   // 240x240, três quadros, fere todo mundo
+  fx.push({ boom: true, x, y, t: 0, dura: 1.5 }); if (Math.abs(x - S.x) < 1500) { Som.toca(um(['explode1', 'explode2', 'explode3']), .6); tremor = Math.max(tremor, .35); } const R = 120;
+  for (const e of [...ini]) if (e.est != 'morto' && Math.abs(e.x - x) < R + e.r && y + R > e.y && y - R < e.y + e.alt) fere(e, { dano: 80, forte: true, tag: 'granada', granada: true, foguete: true, dir: Math.sign(e.x - x) || 1 });
+  for (const o of objs) if (o.def.foguete && Math.abs(o.x - x) < 210 && Math.abs(o.y - y) < 260) o.def.foguete(o); else if (alvoObj(o) && o.def.golpe && Math.abs(o.x - x) < R + 40 && Math.abs(o.y - y) < R + 60) setTimeout0(() => { if (!o.fora && !o.some) o.def.bate(o, Math.sign(o.x - x) || 1); });
+  porJog(() => { if (Math.abs(S.x - x) < R + S.r && y + R > S.y && y - R < S.y + S.alt) fereShank(80, Math.sign(S.x - x) || -S.dir, 'fallback_invincible', 150, 12); });
+}
+// ---------- chuva de foguetes ou granadas vinda de fora da tela (gauntletaction) ----------
+const Chuva = {
+  a: null, t: 0, para() { this.a = null; }, comeca(a) { this.a = a; this.t = (a.spawnperiod || 2.5) * .6; },
+  passo(dt) {
+    const a = this.a; if (!a || !vivoS() || S.semControle) return; if ((this.t -= dt) > 0) return; this.t = a.spawnperiod + ale(-1, 1) * (a.spawnperiodnoise || 0); if (a.maxalive && objs.filter(o => o.chuva).length >= a.maxalive) return;
+    const f = Math.random() < a.targetfrontchance, x = S.x + S.dir * (f ? a.fronttargetdist + ale(-1, 1) * a.fronttargetdistnoise : -a.backtargetdist + ale(-1, 1) * a.backtargetdistnoise), y = S.y + 40, g = a.hitangle + ale(-1, 1) * a.hitanglenoise, D = Math.sign(a.shooterpos[0] - S.x) || 1, d = a.shootdistance, v = a.speed || VEL_FOG, X = x + D * d * Math.cos(g), Y = y + d * Math.sin(g), t = d / v;
+    if (a.bullet == 'rocket') soltaFoguete(X, Y, -D * v * Math.cos(g), -v * Math.sin(g)).chuva = true; else criaObjeto({ proptype: 'grenade_timed', offset: [X, Y], facing: 0 }, { vx: -D * v * Math.cos(g), vy: -v * Math.sin(g) + GRANADA.grav * t / 2, an: 'air', t: 0, chuva: true, livreAte: t });
+  }
+};
+// ---------- desenho do fogo e dos itens novos ----------
+let fagulha = null;
+function pintaChama(f) {   // labareda macia, somada à imagem; clareia no começo e escurece ao subir
+  if (!fagulha) { fagulha = document.createElement('canvas'); fagulha.width = fagulha.height = 64; const g = fagulha.getContext('2d'), G = g.createRadialGradient(32, 32, 0, 32, 32, 32); G.addColorStop(0, 'rgba(255,236,150,.95)'); G.addColorStop(.35, 'rgba(255,150,40,.7)'); G.addColorStop(.7, 'rgba(210,50,10,.3)'); G.addColorStop(1, 'rgba(120,10,0,0)'); g.fillStyle = G; g.fillRect(0, 0, 64, 64); }
+  const k = f.t / f.dura, r = (26 + 74 * k) * (f.z || 1), x = f.x + f.vx * f.t * (1 - .35 * k), y = f.y + f.vy * f.t + 120 * f.t * f.t; cx.globalCompositeOperation = 'lighter'; cx.globalAlpha = 1 - k * k; cx.drawImage(fagulha, tx(x) - r, ty(y) - r, 2 * r, 2 * r); cx.globalAlpha = 1; cx.globalCompositeOperation = 'source-over';
+}
+function pintaFogoFrente() {
+  for (const e of efs) if (e.frente && e.tab && Math.abs(e.x - vis.x - VW / 2) < VW / 2 + 500 && Math.abs(e.y - vis.y - VH / 2) < VH / 2 + 600) { const a = e.tab.n[e.n], z = K * e.fogo; cx.globalCompositeOperation = 'lighter'; desenhaAnim(cx, e.tab, a, (e.t * a.fps | 0) % a.c.length, [z, 0, tx(e.x) * K, 0, z, ty(e.y) * K]); cx.globalCompositeOperation = 'source-over'; } base();
+}
+// O HUD original (gamescreen.gfx) só traz serra, machete, pistolas e espingarda; para as outras uso a própria arte da arma sobre o papel do HUD
+const ICONES = { corrente: [123, 0, 30], espada: [68, 42, 46], uzi: [94, -14, 34] }; let chavesTS = null;
+function pintaIcones(x0 = 190.1) {
+  for (const [k, X, Y, setas] of [[S.armaP, x0 + 58.85, 86.45 - 9.65, 77], [S.armaT, x0 + 106.85, 86.45 - 9.15, 86]]) {
+    const c = ICONES[k]; if (!c) continue; chavesTS ||= [...TS.s.keys()]; const s = TS.s.get(chavesTS[c[0]]), [im, x, y, w, h] = s.q[0].t, z = c[2] / Math.max(w, h);
+    cx.save(); cx.translate(X, Y); formaHud(setas); cx.translate(25, 18); cx.rotate(c[1] * Math.PI / 180); cx.drawImage(s.img[im], x, y, w, h, -w * z / 2, -h * z / 2, w * z, h * z); cx.restore();
+  }
+}

@@ -1,0 +1,26 @@
+SHANK NA PSP - CAMPANHA COMPLETA, versao 5 (precisa de PSP 2000, 3000 ou Go desbloqueada)
+Adaptacao: Nameless99_Afro, Malolo
+
+INSTALAR
+Copie a pasta PSP para a raiz da PSP e aceite juntar. Abrir: Jogo > Armazenamento > Shank
+
+IDIOMA
+Menu inicial ou pausa > Definicoes > Idioma: Portugues / English
+
+MENU DE TESTES (escolher fase, ponto, armas e vida infinita; nada e gravado)
+No menu inicial ou na pausa, aperte no direcional:
+CIMA CIMA BAIXO BAIXO ESQUERDA DIREITA ESQUERDA DIREITA
+
+COMANDOS
+Direcional ou analogico: mover          X: pular (duas vezes: segundo pulo)
+Quadrado: faca, beber e apanhar         Triangulo: motosserra ou machete
+R: arma de fogo (cima ou baixo mira)    L: agarrar (cima + L: bote por cima)
+Circulo + direcao: esquivar             Circulo parado: defender
+SELECT: granada (ao soltar)             SELECT + Triangulo: trocar arma pesada
+START: pausa                            SELECT + Quadrado: trocar arma de fogo
+Filmes: X salta.
+
+O progresso fica em PSP/GAME/SHANK/progresso_shankSalvo.txt: nao o apague.
+Se algo correr mal, veja PSP/GAME/SHANK/registro.txt
+
+Esta versao foi feita da sua copia do jogo. E so para si: nao a partilhe.

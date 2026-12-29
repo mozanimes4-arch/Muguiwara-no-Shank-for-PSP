@@ -1,0 +1,27 @@
+# tudo o que sai do jogo: nunca publicar
+/trabalho/
+/PARA_A_PSP/
+/baixados/
+__pycache__/
+*.PBP
+*.prx
+*.pak
+*.shv
+*.usm
+*.fsb
+*.fev
+*.dds
+*.canim
+*.gfx
+*.slev
+*.vlev
+*.lua
+*.zip
+*.rar
+*.iso
+*.png
+*.PNG
+*.jpg
+*.webp
+*.ogg
+*.mp4
