@@ -48,6 +48,7 @@ Instale Python 3.9+, `pip install -r requisitos.txt`, Node.js, FFmpeg, Chrome ou
 ## Se algo falhar
 
 - A mensagem diz qual o passo; os detalhes estão em `trabalho/registros/<passo>.txt`.
+- «A pasta não tem todos os arquivos do Shank»: indique a pasta que tem dentro `bin`, `data` e `data-pc`. Na Steam: botão direito no Shank, *Gerenciar > Ver arquivos locais*, e copie esse caminho.
 - «A cópia do jogo está incompleta»: na Steam, use *Propriedades > Arquivos instalados > Verificar integridade*.
 - Aviso de arquivos diferentes: a sua edição não é igual à dos testes. A montagem tenta na mesma.
 

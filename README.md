@@ -91,6 +91,7 @@ your Steam copy --> extract --> convert for the PSP --> translate the logic to C
 ## If something fails
 
 - The message names the step; details are in `trabalho/registros/<step>.txt`.
+- "This folder is missing files of the game": give the folder that has `bin`, `data` and `data-pc` inside. In Steam, right-click Shank, then *Manage > Browse local files*, and copy that path.
 - Incomplete copy: in Steam, use *Properties > Installed Files > Verify integrity*.
 - A warning about different files means your edition is not the one used for testing. The build still tries.
 

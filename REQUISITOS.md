@@ -6,7 +6,7 @@ O `1_preparar.ps1` confere tudo o que está nesta lista e propõe instalar o que
 
 ## 1. O jogo
 
-Uma cópia do **Shank** para PC, da Steam (cerca de 2 GB instalado). O `original.json` lista os 1.272 arquivos de que a montagem precisa, com tamanhos e somas de controlo, e o `montar.py` confere-os primeiro.
+Uma cópia do **Shank** para PC, da Steam (cerca de 2 GB instalado). O `original.json` lista os 1.271 arquivos de que a montagem precisa, com tamanhos e somas de controlo, e o `montar.py` confere-os primeiro.
 
 ## 2. Computador
 

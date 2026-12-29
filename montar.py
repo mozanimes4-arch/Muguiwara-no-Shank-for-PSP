@@ -12,7 +12,9 @@ WIN = os.name == 'nt'; DISTRO = 'shank-psp'
 sair = lambda t: sys.exit('\nERRO: ' + t)
 
 # ---------- a copia do jogo ----------
-def serve(p): return bool(p) and all(os.path.exists(os.path.join(p, *f.split('/'))) for f in ('data/campaigns.lua', 'data/data.zip', 'data-pc/levels/campaign_1a_wrestlingring/tiles.zip', 'data-pc/bootstrap/sound/shank.fev'))
+SINAIS = ('data/campaigns.lua', 'data-pc/levels/campaign_1a_wrestlingring/tiles.zip', 'data-pc/bootstrap/sound/shank.fev')
+def faltam(p): return [f for f in SINAIS if not os.path.exists(os.path.join(p, *f.split('/')))]
+def serve(p): return bool(p) and not faltam(p)
 def bibliotecas():
     R = []
     if WIN:
@@ -27,9 +29,11 @@ def bibliotecas():
     return list(dict.fromkeys(R))
 def acha_jogo(p):
     if p:
-        p = os.path.abspath(p)
-        if serve(p): return p
-        sair(f'a pasta "{p}" nao parece ser a do Shank (precisa de ter dentro data e data-pc).')
+        p = os.path.abspath(p.strip().strip('"'))
+        if not os.path.isdir(p): sair(f'a pasta "{p}" nao existe.\nThis folder does not exist. In Steam: right-click Shank > Manage > Browse local files, and copy that path.')
+        for q in (p, os.path.dirname(p), os.path.join(p, 'Shank')):      # aceita tambem a pasta bin ou data, ou a de cima
+            if serve(q): return q
+        sair(f'a pasta "{p}" nao tem todos os arquivos do Shank.\nThis folder is missing files of the game:\n  ' + '\n  '.join(faltam(p)) + '\nO que ha na pasta / what is in it: ' + (', '.join(sorted(os.listdir(p))[:20]) or 'nada / nothing'))
     for b in bibliotecas():
         for d in sorted(glob.glob(os.path.join(glob.escape(b), 'steamapps', 'common', '*hank*'))):
             if serve(d): return d
@@ -40,6 +44,7 @@ def confere(j):   # original.json so tem nomes, tamanhos e somas de controlo
         p = os.path.join(j, *f.split('/'))
         if not os.path.exists(p): falta.append(f)
         elif os.path.getsize(p) != tam or soma and hashlib.sha1(open(p, 'rb').read()).hexdigest() != soma: outro.append(f)
+    if not os.path.isdir(os.path.join(j, 'data', 'ui', 'levels')) and not os.path.exists(os.path.join(j, 'data', 'data.zip')): falta.append('data/ui/levels')
     if falta: sair('a copia do jogo esta incompleta. Na Steam: Propriedades > Arquivos instalados > Verificar integridade. Faltam: ' + ', '.join(falta[:8]))
     if outro: print(f'AVISO: {len(outro)} arquivos sao diferentes da edicao usada nos testes ({", ".join(outro[:4])}). Vou tentar, mas pode falhar.')
     else: print(f'copia do jogo conferida ({len(O)} arquivos)')

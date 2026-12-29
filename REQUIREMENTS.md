@@ -6,7 +6,7 @@
 
 ## 1. The game
 
-A copy of **Shank** for PC from Steam (about 2 GB installed). `original.json` lists the 1,272 files the build needs, with sizes and checksums, and `montar.py` checks them first.
+A copy of **Shank** for PC from Steam (about 2 GB installed). `original.json` lists the 1,271 files the build needs, with sizes and checksums, and `montar.py` checks them first.
 
 ## 2. Computer
 

@@ -1,5 +1,5 @@
 """Menu inicial do original: python gerar_menu.py [ffmpeg]
-Le data/ui/*.gfx e *.dds, data.zip (imagens dos capitulos), campaigns.lua, a musica e o filme de entrada;
+Le data/ui/*.gfx e *.dds, data/ui/levels (imagens dos capitulos), campaigns.lua, a musica e o filme de entrada;
 escreve menudados.js, menu/*, sons/musica_menu.ogg e cenas/introtomain.mp4."""
 import sys, os, re, io, json, zlib, zipfile
 sys.dont_write_bytecode = True
@@ -11,11 +11,13 @@ def imagens():
         Image.open(os.path.join(J, d, n + '.dds')).convert('RGB').save(os.path.join(OUT, n + '.jpg'), quality=90)
     for d, n in (('data/ui', 'levelselectscreen_i20'), ('data/ui', 'levelselectscreen_i1f'), ('data/ui', 'helpoptionsdialog_i7'), ('data/ui', 'pausedialog_i9'), ('data/bootstrap/ui', 'introscreen_i4')):
         Image.open(os.path.join(J, d, n + '.dds')).convert('RGBA').save(os.path.join(OUT, n + '.webp'), quality=92, method=6)
-    z = zipfile.ZipFile(os.path.join(J, 'data', 'data.zip')); n = 0
-    for f in z.namelist():
-        m = re.fullmatch(r'ui/levels/(_|small_)(\d{4})_\w+\.dds', f)
-        if m: Image.open(io.BytesIO(z.read(f))).convert('RGB').save(os.path.join(OUT, ('g' if m[1] == '_' else 'p') + m[2] + '.jpg'), quality=86); n += 1
+    P = os.path.join(J, 'data', 'ui', 'levels'); Z = os.path.join(J, 'data', 'data.zip'); n = 0      # soltas na copia da Steam; dentro de data.zip nalgumas copias
+    z = None if os.path.isdir(P) else zipfile.ZipFile(Z); le = lambda f: open(os.path.join(P, f), 'rb').read() if z is None else z.read('ui/levels/' + f)
+    for f in sorted(os.listdir(P) if z is None else [x[10:] for x in z.namelist() if x.startswith('ui/levels/')]):
+        m = re.fullmatch(r'(_|small_)(\d{4})_\w+\.dds', f)
+        if m: Image.open(io.BytesIO(le(f))).convert('RGB').save(os.path.join(OUT, ('g' if m[1] == '_' else 'p') + m[2] + '.jpg'), quality=86); n += 1
     print(n, 'imagens de capitulos')
+    if not n: sys.exit('faltam as imagens dos capitulos: data/ui/levels')
 def letras():
     b = open(os.path.join(J, 'data', 'ui', 'levelselectscreen.gfx'), 'rb').read(); b = b[:8] + zlib.decompress(b[8:]) if b[:1] == b'C' else b; _, p = h.ret(b, 8)
     return {('B' if b'Bronic' in d[5:5 + d[4]] else 'T'): h.fonte(d) for t, d in h.tags(b, p + 4) if t == 75}
